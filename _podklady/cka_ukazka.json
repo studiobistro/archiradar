@@ -1,0 +1,172 @@
+{
+ "@components": {
+  "actions": {
+   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@actions"
+  },
+  "breadcrumbs": {
+   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@breadcrumbs",
+   "items": []
+  },
+  "contextnavigation": {
+   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@contextnavigation"
+  },
+  "navigation": {
+   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@navigation"
+  },
+  "types": {
+   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@types"
+  },
+  "workflow": {
+   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@workflow"
+  }
+ },
+ "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta",
+ "@type": "cka.competition",
+ "announcement_date": "2026-11-24",
+ "announcer_description": "Sokolovská 80/4, Klášterní Hradisko, 779 00 Olomouc",
+ "announcer_name": "Galerie Hradisko s.r.o.",
+ "answering_questions_date": null,
+ "appreciated_title": null,
+ "appreciated_url": null,
+ "cka_opinion": null,
+ "competing_designs_date": "2027-03-12T15:00:00",
+ "competing_designs_date2": "2027-05-07T12:00:00",
+ "competition_contractor_type": null,
+ "competition_from_date": null,
+ "competition_project_state": null,
+ "competition_regularity": {
+  "title": "Regulérní",
+  "token": "regular"
+ },
+ "competition_secretary_description": "E-mail: novacernacesta@onplanlab.com\r\nTel.: +420 732 867 897",
+ "competition_secretary_name": "Ing. Jan Martin",
+ "competition_state": {
+  "title": "Probíhající",
+  "token": "3"
+ },
+ "competition_subject": null,
+ "competition_to_date": null,
+ "country": null,
+ "created": "2026-11-03T09:05:03+00:00",
+ "decision_date": null,
+ "end_date": null,
+ "end_date_of_the_competition": null,
+ "estimated_price": 3200000,
+ "evaluation_meeting_date": null,
+ "examiner_competition_proposals_description": null,
+ "examiner_competition_proposals_name": null,
+ "expected_publication_date": "2026-11-24",
+ "fairness_approval_date": "2026-11-20",
+ "id": "olomouc-nova-cerna-cesta",
+ "identifier": null,
+ "irregular_attachments": [
+  {
+   "content-type": "application/pdf",
+   "download": "https://www.cka.cz/++api++/souteze/databaze/olomouc-nova-cerna-cesta/@@download/irregular_attachment1",
+   "filename": "Regulérnost_Olomouc_Nová Černá Cesta.pdf",
+   "size": 877450,
+   "title": "Regulérnost ČKA"
+  }
+ ],
+ "is_appreciated": false,
+ "is_foreign": false,
+ "items": [],
+ "jury": null,
+ "jury_members_dependent": [
+  {
+   "title": "Marek Zelenka, statutární město Olomouc"
+  },
+  {
+   "title": "Lubomír Šimek, o‘home"
+  },
+  {
+   "title": "Petr Nezval, o‘home"
+  }
+ ],
+ "jury_members_independent": [
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-blazek-lukas",
+   "title": "Ing. arch. MgA. Lukáš Blažek"
+  },
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-obrsalova-linda",
+   "title": "Ing. arch. Linda Obršálová"
+  },
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-simkova-radka",
+   "title": "Ing. Radka Šimková"
+  },
+  {
+   "title": "Igor Marko"
+  }
+ ],
+ "jury_president": null,
+ "jury_president_profile": null,
+ "jury_substitutes_dependent": [
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-krenkova-jana",
+   "title": "Ing. arch. Jana Křenková"
+  },
+  {
+   "title": "Aleš Prstek, statutární město Olomouc"
+  },
+  {
+   "title": "Jaroslav Jemelka, o‘home"
+  }
+ ],
+ "jury_substitutes_independent": [
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mika-jiri",
+   "title": "Ing. arch. Jiří  Mika"
+  },
+  {
+   "title": "Šárka Jahodová"
+  }
+ ],
+ "language_text": null,
+ "layout": "display",
+ "location": {
+  "lat": 49.6000511,
+  "lng": 17.2674164
+ },
+ "modified": "2026-12-03T08:20:38+00:00",
+ "more_info_url": "https://novacernacesta.cz/",
+ "more_information": null,
+ "organizer": "ONplan lab, s.r.o. Záhřebská 244/25 120 00 Praha 2-Vinohrady",
+ "organizers": [
+  {
+   "title": "ONplan lab, s.r.o. Záhřebská 244/25 120 00 Praha 2-Vinohrady"
+  }
+ ],
+ "parent": {
+  "@id": "https://www.cka.cz/souteze/databaze",
+  "@type": "cka.page",
+  "description": "",
+  "review_state": "published",
+  "title": "Databáze soutěží"
+ },
+ "participants": [],
+ "participants_custom": null,
+ "participation_requests_date": "2027-01-08T15:00:00",
+ "price_total": null,
+ "processor_competitive_conditions_description": null,
+ "processor_competitive_conditions_name": null,
+ "publication_date": null,
+ "related_city": null,
+ "report": null,
+ "results_publication_date": null,
+ "review_state": "published",
+ "submission_deadline": null,
+ "submit_questions_date": null,
+ "submitted_proposals_number": null,
+ "text": {
+  "content-type": "text/html",
+  "data": "<p><strong>Předmět soutěže: </strong>urbanisticko-architektonické řešení lokality Sokolovská 80/4 v Olomouci, které povede k revitalizaci západní části sídliště Černá Cesta po odstranění objektu „Družby“ postaveného pro rodiny okupační armády v 70. letech minulého století.</p>\n<p><strong>Soutěž proběhne formou soutěžního workshopu, urbanisticko-architektonická, projektová, dvoufázová, užší, neanonymní.</strong></p>\n<ul/>\n<p/>",
+  "encoding": "utf-8"
+ },
+ "title": "Olomouc: Nová Černá Cesta",
+ "type_by_participation": [],
+ "type_by_project": [],
+ "type_by_rounding": [],
+ "type_by_subject": []
+}
