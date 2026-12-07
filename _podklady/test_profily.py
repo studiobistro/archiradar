@@ -4,8 +4,11 @@ import csv, os, re, time, urllib.request, urllib.error
 from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-rows = list(csv.DictReader(open(os.path.join(HERE, "profily_isvz.csv"), encoding="utf-8-sig"), delimiter=";"))
-rows = [r for r in rows if int(r["zakazek_v_oboru"] or 0) > 0]
+rows = []
+for line in open(os.path.join(HERE, "profily_isvz.csv"), encoding="utf-8-sig").read().splitlines()[1:]:
+    f = line.split(";")  # some names contain ';' - take profile from the left, counts from the right
+    if len(f) >= 8 and f[-2].isdigit() and int(f[-2]) > 0:
+        rows.append({"profil": f[0]})
 pick = {"E-ZAK": [], "NEN": [], "TA": [], "jiné": []}
 for r in rows:
     u = r["profil"]
