@@ -17,6 +17,7 @@ Run:  python3 archiradar.py            (incremental)
       python3 archiradar.py --days 90  (re-fetch last 90 days)
 """
 
+import html
 import json
 import os
 import re
@@ -917,7 +918,7 @@ PROFILES_CSV = os.path.join(HERE, "profily_isvz.csv")
 PROFILE_BUDGET_S = 80 * 60          # stop starting new requests after this
 PROFILE_BACKFILL_DAYS = 45
 PROFILE_MAX_AGE_DAYS = 400          # tenders first published earlier are ignored
-HOST_LIMITS = {"nen.nipez.cz": 6, "tenderarena.cz": 4, "api.tenderarena.cz": 4}
+HOST_LIMITS = {"nen.nipez.cz": 6, "tenderarena": 2}  # Tender arena + eGORDION share one backend and rate-limit (429)
 PROFILE_PROCEDURE = [  # (regex on de-accented 'druh_zadavaciho_postupu', tag)
     (r"soutez o navrh", "Soutěž o návrh"), (r"soutezni dialog", "Soutěžní dialog"),
     (r"otevren", "Otevřené řízení"), (r"uzsi", "Užší řízení"), (r"jednaci", "Jednací řízení"),
@@ -944,30 +945,38 @@ def profile_xml_url(base, od, do):
 
 
 def fetch_profile(row, od, do, sems, dead_hosts):
-    import threading  # noqa: F401
+    import threading
     host = urllib.parse.urlsplit(row["profil"]).netloc.replace("www.", "")
+    if re.search(r"tenderarena|egordion", host):
+        host = "tenderarena"
     if dead_hosts.get(host, 0) >= 15:
         return row, "host", []
     url = profile_xml_url(row["profil"], od, do)
-    sem = sems.setdefault(host, __import__("threading").BoundedSemaphore(HOST_LIMITS.get(host, 3)))
+    sem = sems.setdefault(host, threading.BoundedSemaphore(HOST_LIMITS.get(host, 3)))
     err = ""
-    for attempt in (1, 2):
+    for attempt in range(1, 5):
         with sem:
             try:
                 st, raw = http(url, timeout=90)
             except Exception as e:  # noqa: BLE001
                 st, raw, err = 0, b"", type(e).__name__
-        if st == 200:
+            if host == "tenderarena":
+                time.sleep(1)  # stay under their rate limit
+        if 200 <= st < 300:
             dead_hosts[host] = 0
             try:
                 return row, "ok", parse_profile_xml(raw, row)
             except ET.ParseError:
                 return row, "xml", []
-        err = err or f"HTTP {st}"
-        if st in (400, 403, 404, 410):
+        err = f"HTTP {st}" if st else err
+        if st == 429:  # rate limited - back off, but it is not a dead server
+            time.sleep(20 * attempt)
+            continue
+        if st in (400, 401, 403, 404, 410) or attempt >= 2:
             break
-        time.sleep(5 * attempt)
-    dead_hosts[host] = dead_hosts.get(host, 0) + 1
+        time.sleep(5)
+    if st != 429 and st not in (400, 401, 403, 404, 410):
+        dead_hosts[host] = dead_hosts.get(host, 0) + 1
     return row, err, []
 
 
@@ -1029,7 +1038,7 @@ def parse_profile_xml(raw, row):
     out = []
     for z in root.iter("zakazka"):
         def t(path):
-            return (z.findtext(path) or "").strip()
+            return html.unescape(z.findtext(path) or "").strip()
         title = t("nazev_vz")
         oid = t("id_objektu")
         if not title or not oid:
