@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>archiradar</title>
+<meta name="description" content="Archiradar - veřejné zakázky a soutěže pro architekty, urbanisty a krajináře">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ikb: #002FA7; --blue2: #B7C0EE; --blue3: #F2F4FF;
+    --coral: #EC8054; --coral2: #FFC1A8; --coral3: #FFEFEA;
+    --bg: #ffffff;
+    --ink: var(--ikb);
+    --mute: rgba(0, 47, 167, .58);
+    --line: var(--blue2);
+    --font: "DM Sans", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-weight: 300; }
+  body { padding-bottom: 96px; -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--coral2); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 64px 0 28px; }
+  h1 { font-weight: 200; font-size: 64px; letter-spacing: -0.03em; margin: 0; line-height: 1; }
+  .meta { color: var(--mute); font-size: 14px; }
+  .metarow { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
+  .refresh { all: unset; cursor: pointer; font-size: 14px; color: var(--ikb); padding: 6px 14px; border: 1px solid var(--line); border-radius: 99px; }
+  .refresh:hover { border-color: var(--ikb); }
+  .refresh.busy { color: #fff; background: var(--coral); border-color: var(--coral); cursor: progress; }
+  .status { font-size: 13px; color: var(--coral); margin-top: 8px; min-height: 1em; }
+  .demo { display: inline-block; margin-top: 14px; font-size: 13px; padding: 4px 10px; border-radius: 99px; background: var(--coral3); color: var(--coral); }
+
+  ul.list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  li.item { display: grid; grid-template-columns: 76px 1fr auto; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .date { color: var(--mute); font-size: 13px; padding-top: 3px; }
+  .new { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); margin-right: 6px; vertical-align: middle; }
+  .title { font-size: 18px; font-weight: 400; line-height: 1.3; color: var(--ink); text-decoration: none; }
+  .title:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .cat { font-size: 12px; color: var(--mute); margin-top: 3px; }
+  .buyer { font-size: 14px; color: var(--mute); margin-top: 4px; }
+  .desc { font-size: 14px; line-height: 1.45; margin-top: 8px; color: var(--ink); opacity: .85; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tags { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 12px; padding: 3px 9px; border-radius: 99px; color: var(--ikb); background: var(--blue3); }
+  .tag[data-g="Výstup"], .tag[data-g="Kraj"] { background: var(--coral3); }
+  .tag[data-g="Řízení"] { background: var(--blue2); }
+  .tag[data-g="Hodnocení"] { background: var(--coral2); }
+  .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; }
+  .links a { color: var(--ikb); text-decoration: none; }
+  .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .links a.src { color: var(--mute); }
+  .deadline { text-align: right; font-size: 13px; color: var(--mute); white-space: nowrap; padding-top: 3px; }
+  .deadline b { display: block; font-weight: 400; color: var(--ink); font-size: 15px; }
+  .deadline.soon b { color: var(--coral); }
+  .deadline.past b { color: var(--mute); text-decoration: line-through; }
+  li.more { list-style: none; padding: 28px 0; text-align: center; }
+  li.more button { all: unset; cursor: pointer; font-size: 14px; color: var(--ikb); padding: 10px 18px; border: 1px solid var(--line); border-radius: 99px; }
+  li.more button:hover { border-color: var(--ikb); }
+  .hint { font-size: 12px; color: var(--mute); }
+  .tag[data-g="Oblast"] { background: #fff; border: 1px solid var(--line); }
+  .empty { padding: 60px 0; color: var(--mute); text-align: center; }
+
+  /* bottom bar + sheet */
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--line); z-index: 20; }
+  .bar button.toggle { all: unset; cursor: pointer; display: flex; justify-content: space-between; align-items: center; width: 100%; max-width: 880px; margin: 0 auto; padding: 18px 24px; box-sizing: border-box; font-family: var(--font); font-size: 15px; font-weight: 400; color: var(--ink); }
+  .bar .count { color: var(--mute); font-weight: 300; }
+  #active { color: var(--coral); }
+  .chev { display: inline-block; transition: transform .25s; margin-left: 10px; }
+  .open .chev { transform: rotate(180deg); }
+  .sheet { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .open .sheet { max-height: 72vh; overflow-y: auto; }
+  .sheet-inner { max-width: 880px; margin: 0 auto; padding: 4px 24px 24px; }
+  .topsearch { position: relative; margin-top: 28px; }
+  .topsearch .search { font-size: 18px; padding: 14px 120px 14px 16px; }
+  .hits { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--mute); pointer-events: none; }
+  .group:first-child { margin-top: 8px; }
+  .search { width: 100%; font-family: var(--font); font-weight: 300; font-size: 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); outline: none; }
+  .search::placeholder { color: var(--mute); }
+  .search:focus { border-color: var(--ikb); }
+  .group { margin-top: 20px; }
+  .group h3 { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 0 0 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { all: unset; cursor: pointer; font-size: 14px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 99px; background: #fff; color: var(--ink); transition: background .15s, color .15s, border-color .15s; }
+  .chip:hover { border-color: var(--ikb); }
+  .chip .n { opacity: .6; margin-left: 6px; font-size: 12px; }
+  .chip.zero { opacity: .4; }
+  /* selected chip: each group gets its own colour from the Studio Bistro palette */
+  .chip.on { --on-bg: var(--ikb); --on-fg: #fff; background: var(--on-bg); color: var(--on-fg); border-color: var(--on-bg); opacity: 1; }
+  .chip.on[data-g="Výstup"], .chip.on[data-g="Stav"] { --on-bg: var(--coral);  --on-fg: #fff; }
+  .chip.on[data-g="Řízení"]    { --on-bg: var(--blue2);  --on-fg: var(--ikb); }
+  .chip.on[data-g="Hodnocení"] { --on-bg: var(--coral2); --on-fg: var(--ikb); }
+  .chip.on[data-g="Stavba"]    { --on-bg: var(--blue3);  --on-fg: var(--ikb); border-color: var(--ikb); }
+  .chip.on[data-g="Kraj"]      { --on-bg: var(--coral3); --on-fg: var(--ikb); border-color: var(--coral); }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; gap: 12px; flex-wrap: wrap; }
+  .switch { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
+  .switch input { accent-color: var(--coral); }
+  .reset { all: unset; cursor: pointer; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; color: var(--mute); }
+
+  .foot { font-size: 12px; color: var(--mute); padding: 40px 24px 20px; }
+  .foot a { color: var(--mute); }
+  @media (max-width: 600px) {
+    h1 { font-size: 46px; }
+    li.item { grid-template-columns: 1fr; gap: 6px; }
+    .deadline { text-align: left; }
+    .deadline b { display: inline; margin-right: 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>archiradar</h1>
+    <div class="metarow">
+      <div class="meta" id="meta"></div>
+      <button class="refresh" id="refresh" title="Stáhnout nové zakázky">↻ Obnovit data</button>
+    </div>
+    <div class="status" id="status"></div>
+    <div id="demo"></div>
+    <div class="topsearch">
+      <input class="search" id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Hledat zakázky… (např. archi, náměstí, Brno)">
+      <span class="hits" id="hits"></span>
+    </div>
+  </header>
+  <ul class="list" id="list"></ul>
+</div>
+
+<div class="bar" id="bar">
+  <button class="toggle" id="toggle" aria-expanded="false">
+    <span>Filtry <span id="active"></span></span>
+    <span class="count"><span id="shown"></span><span class="chev">⌃</span></span>
+  </button>
+  <div class="sheet">
+    <div class="sheet-inner">
+      <div id="groups"></div>
+      <div class="row">
+        <span class="hint">Ve skupině platí kterýkoli z vybraných, mezi skupinami všechny zároveň.</span>
+        <button class="reset" id="reset">zrušit filtry</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="foot wrap">Data: <a href="https://ted.europa.eu" target="_blank" rel="noopener">TED</a> ·
+  <a href="https://www.hlidacstatu.cz" target="_blank" rel="noopener">Hlídač státu</a> ·
+  <a href="https://www.cka.cz/souteze" target="_blank" rel="noopener">Česká komora architektů</a> ·
+  <a href="https://ares.gov.cz" target="_blank" rel="noopener">ARES</a></footer>
+
+<script src="_podklady/data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const DATA = window.ARCHIRADAR_DATA || { items: [], updated: null };
+  const GROUP_ORDER = ["Stav", "Oblast", "Obor", "Výstup", "Řízení", "Hodnocení", "Stavba", "Kraj", "Zdroj"];
+  const KEY = "archiradar.v3";
+  // first visit: show open tenders (the source filter already keeps only our field)
+  const DEFAULT_TAGS = ["Stav:Otevřená"];
+  const PAGE = 200;
+
+  // ---- persistence (localStorage; works for file:// in Chrome & Safari) ----
+  const store = {
+    get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } },
+    set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} }
+  };
+  let saved = store.get();
+  if (!saved.tags) {  // migrate from older versions (drop the old default "Oblast" filter) + add defaults
+    let old = {};
+    try { old = JSON.parse(localStorage.getItem("archiradar.v2")) || JSON.parse(localStorage.getItem("archiradar.v1")) || {}; } catch (e) {}
+    const keep = (old.tags || []).filter(t => t !== "Oblast:Architektonické a inženýrské služby");
+    saved = { tags: [...new Set([...keep, ...DEFAULT_TAGS])], q: old.q || "", lastVisit: old.lastVisit || null };
+  }
+  const state = {
+    tags: new Set(saved.tags || []),
+    q: saved.q || "",
+    lastVisit: saved.lastVisit || null,
+    limit: PAGE
+  };
+  const save = () => store.set({ tags: [...state.tags], q: state.q, lastVisit: state.lastVisit });
+
+  // ---- prepare items ----
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const deaccent = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const items = (DATA.items || []).map(it => {
+    const tags = (it.tags || []).slice();
+    if (it.criteria === "kvalita") tags.push("Hodnocení:Kvalita");
+    if (it.criteria === "cena") tags.push("Hodnocení:Jen cena");
+    if (it.source) tags.push("Zdroj:" + it.source);
+    const deadline = it.deadline ? new Date(it.deadline + "T23:59:00") : null;
+    tags.push("Stav:" + (it.kind === "výsledek" ? "Zadaná / ukončená" : it.kind === "zrušeno" ? "Zrušená"
+      : deadline && deadline < today ? "Lhůta uplynula" : "Otevřená"));
+    return Object.assign({}, it, {
+      _tags: tags,
+      _set: new Set(tags),
+      _text: deaccent([it.title, it.description, it.buyer, it.place, it.region].join(" ")),
+      _deadline: deadline
+    });
+  });
+
+  // ---- formatting ----
+  const fmt = iso => { if (!iso) return ""; const [y, m, d] = iso.split("-"); return `${+d}. ${+m}. ${y}`; };
+  const fmtShort = iso => { if (!iso) return ""; const [, m, d] = iso.split("-"); return `${+d}. ${+m}.`; };
+  const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const label = t => t.split(":").slice(1).join(":");
+
+  // ---- links: direct page at the buyer first, then the source records ----
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  function linkRow(it) {
+    const out = [];
+    const direct = it.href && !(it.links || []).some(l => l.url === it.href);
+    if (direct) out.push(`<a href="${esc(it.href)}" target="_blank" rel="noopener">→ ${esc(host(it.href))}</a>`);
+    (it.links || [{ label: it.source, url: it.url }]).forEach(l =>
+      out.push(`<a class="src" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`));
+    return out.join("");
+  }
+
+  // ---- filtering: OR within a group, AND across groups ----
+  // active filters grouped once per render, not per item
+  let active = {}, words = [];
+  function prepare() {
+    active = {};
+    state.tags.forEach(t => { const g = t.split(":")[0]; (active[g] = active[g] || []).push(t); });
+    words = state.q ? deaccent(state.q).split(/\s+/).filter(Boolean) : [];
+  }
+  function matches(it, ignoreGroup) {
+    for (const w of words) if (!it._text.includes(w)) return false;
+    for (const g in active) {
+      if (g === ignoreGroup) continue;
+      if (!active[g].some(t => it._set.has(t))) return false;
+    }
+    return true;
+  }
+
+  // ---- render list ----
+  const $ = id => document.getElementById(id);
+  function renderList() {
+    prepare();
+    const shown = items.filter(it => matches(it));
+    $("shown").textContent = `${shown.length.toLocaleString("cs-CZ")} / ${items.length.toLocaleString("cs-CZ")} zakázek`;
+    $("hits").textContent = state.q ? `${shown.length.toLocaleString("cs-CZ")} nalezeno` : "";
+    $("active").textContent = state.tags.size || state.q ? `· ${state.tags.size + (state.q ? 1 : 0)} aktivní` : "";
+    if (!shown.length) {
+      $("list").innerHTML = `<li class="empty">${items.length ? "Žádná zakázka neodpovídá filtrům." : (location.protocol === "file:" || /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "Zatím žádná data. Klikni na Obnovit data." : "Data se připravují - první stažení ještě neproběhlo.")}</li>`;
+      return;
+    }
+    const more = shown.length - state.limit;
+    $("list").innerHTML = shown.slice(0, state.limit).map(it => {
+      let dl = "", cls = "";
+      if (it.kind === "výsledek" || it.kind === "zrušeno") {
+        cls = "past";
+        dl = `<b>${it.kind === "zrušeno" ? "zrušeno" : "zadáno"}</b>`;
+      } else if (it._deadline) {
+        const days = Math.round((it._deadline - today) / 864e5);
+        cls = days < 0 ? "past" : days <= 7 ? "soon" : "";
+        dl = `<b>${fmtShort(it.deadline)}</b>${days < 0 ? "lhůta uplynula" : days === 0 ? "lhůta dnes" : `lhůta za ${days} d`}`;
+      }
+      const isNew = state.lastVisit && it.first_seen && it.first_seen > state.lastVisit;
+      const tags = it._tags.filter(t => !/^(Kraj|Zdroj|Stav):/.test(t)).map(t => `<span class="tag" data-g="${esc(t.split(":")[0])}">${esc(label(t))}</span>`).join("");
+      const where = [it.buyer, it.region].filter(Boolean).map(esc).join(" · ");
+      return `<li class="item">
+        <div class="date">${isNew ? '<span class="new" title="nové od poslední návštěvy"></span>' : ""}${fmt(it.published || it.first_seen)}</div>
+        <div>
+          <a class="title" href="${esc(it.href || it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+          ${it.category ? `<div class="cat">${it.source === "TED" ? "Česko – " : ""}${esc(it.category)}</div>` : ""}
+          <div class="buyer">${where}</div>
+          ${it.description ? `<div class="desc">${esc(it.description)}</div>` : ""}
+          <div class="tags">${tags}</div>
+          <div class="links">${linkRow(it)}</div>
+        </div>
+        <div class="deadline ${cls}">${dl}</div>
+      </li>`;
+    }).join("") + (more > 0 ? `<li class="more"><button id="more">zobrazit dalších ${Math.min(more, PAGE)} (zbývá ${more.toLocaleString("cs-CZ")})</button></li>` : "");
+  }
+
+  // ---- render filter chips, sorted by count (biggest first) ----
+  function renderGroups() {
+    prepare();
+    const all = {};
+    items.forEach(it => it._tags.forEach(t => { all[t] = 1; }));
+    const groups = {};
+    Object.keys(all).forEach(t => { const g = t.split(":")[0]; (groups[g] = groups[g] || []).push(t); });
+    const order = Object.keys(groups).sort((a, b) => (GROUP_ORDER.indexOf(a) + 99) % 99 - (GROUP_ORDER.indexOf(b) + 99) % 99);
+    $("groups").innerHTML = order.map(g => {
+      const cnt = {};
+      items.forEach(it => { if (matches(it, g)) it._tags.forEach(t => { cnt[t] = (cnt[t] || 0) + 1; }); });
+      const counted = groups[g].map(t => [t, cnt[t] || 0])
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "cs"));
+      return `<div class="group"><h3>${esc(g)}</h3><div class="chips">${counted.map(([t, n]) =>
+        `<button class="chip${state.tags.has(t) ? " on" : ""}${n ? "" : " zero"}" data-g="${esc(g)}" data-tag="${esc(t)}">${esc(label(t))}<span class="n">${n}</span></button>`
+      ).join("")}</div></div>`;
+    }).join("");
+  }
+
+  function render(keepLimit) {
+    if (!keepLimit) state.limit = PAGE;
+    renderList();
+    if ($("bar").classList.contains("open")) renderGroups(); else groupsDirty = true;
+  }
+  let groupsDirty = true;
+
+  // ---- events ----
+  $("toggle").addEventListener("click", () => {
+    const open = $("bar").classList.toggle("open");
+    $("toggle").setAttribute("aria-expanded", open);
+    if (open && groupsDirty) { renderGroups(); groupsDirty = false; }
+  });
+  $("groups").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    const t = b.dataset.tag;
+    state.tags.has(t) ? state.tags.delete(t) : state.tags.add(t);
+    save(); render();
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "/" && document.activeElement !== $("q")) { e.preventDefault(); $("q").focus(); }
+    if (e.key === "Escape" && document.activeElement === $("q")) { $("q").value = ""; state.q = ""; save(); render(); }
+  });
+  $("q").value = state.q;
+  let qTimer = null;
+  $("q").addEventListener("input", e => {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(() => { state.q = e.target.value.trim(); save(); render(); }, 120);
+  });
+  $("list").addEventListener("click", e => {
+    if (e.target.id === "more") { state.limit += PAGE; renderList(); }
+  });
+  $("reset").addEventListener("click", () => {
+    state.tags.clear(); state.q = "";
+    $("q").value = ""; save(); render(); renderGroups();
+  });
+
+  // ---- header ----
+  const upd = DATA.updated ? new Date(DATA.updated) : null;
+  $("meta").textContent = upd
+    ? `aktualizováno ${upd.toLocaleDateString("cs-CZ")} ${upd.toLocaleTimeString("cs-CZ", { hour: "2-digit", minute: "2-digit" })} · ${items.length.toLocaleString("cs-CZ")} zakázek`
+    : "zatím bez dat";
+  if (/\.github\.io$/.test(location.hostname) && upd) $("meta").textContent += " · obnovuje se každé ráno";
+  if (DATA.demo) $("demo").innerHTML = '<span class="demo">ukázková data - spusť _podklady/spustit.command</span>';
+
+  // ---- refresh button ----
+  // 1) local app (_podklady/otevrit.command): runs the fetcher on this computer
+  // 2) web (github.io): visible only to the admin (open the page once with ?admin, hide with ?admin=0);
+  //    opens the GitHub page where the update workflow is started with "Run workflow"
+  const isLocal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  const isGithub = /\.github\.io$/.test(location.hostname);
+  const ADMIN_KEY = "archiradar.admin";
+  try {
+    const a = new URLSearchParams(location.search).get("admin");
+    if (a !== null) {
+      a === "0" ? localStorage.removeItem(ADMIN_KEY) : localStorage.setItem(ADMIN_KEY, "1");
+      history.replaceState(null, "", location.pathname);
+    }
+  } catch (e) {}
+  let isAdmin = false;
+  try { isAdmin = localStorage.getItem(ADMIN_KEY) === "1"; } catch (e) {}
+  if (!isLocal && !(isGithub && isAdmin) && location.protocol !== "file:") $("refresh").style.display = "none";
+  if (isGithub) {
+    const owner = location.hostname.split(".")[0];
+    const repo = location.pathname.split("/").filter(Boolean)[0] || "archiradar";
+    const actionsUrl = `https://github.com/${owner}/${repo}/actions/workflows/archiradar.yml`;
+    $("refresh").title = "Otevře GitHub - tam klikni na Run workflow. Data se obnoví do pár minut.";
+    $("refresh").addEventListener("click", () => window.open(actionsUrl, "_blank", "noopener"));
+  }
+
+  function showJob(st) {
+    const btn = $("refresh");
+    if (st.running) {
+      btn.classList.add("busy"); btn.textContent = "Stahuji…";
+      $("status").textContent = st.progress || "";
+    } else {
+      btn.classList.remove("busy"); btn.textContent = "↻ Obnovit data";
+      $("status").textContent = st.error ? "Chyba: " + st.error : "";
+    }
+  }
+  async function poll(wasRunning) {
+    try {
+      const st = await (await fetch("/api/status", { cache: "no-store" })).json();
+      showJob(st);
+      if (st.running) return setTimeout(() => poll(true), 1500);
+      if (wasRunning && !st.error) location.reload();
+    } catch (e) {
+      $("status").textContent = "Server Archiradaru neběží - spusť _podklady/otevrit.command";
+    }
+  }
+  if (isLocal) {
+    $("refresh").addEventListener("click", async () => {
+      try {
+        showJob(await (await fetch("/api/refresh", { method: "POST" })).json());
+        poll(true);
+      } catch (e) {
+        $("status").textContent = "Server Archiradaru neběží - spusť _podklady/otevrit.command";
+      }
+    });
+    poll(false);  // a refresh may already be running
+  } else if (location.protocol === "file:") {
+    $("refresh").addEventListener("click", () => {
+      $("status").textContent = "Tlačítko funguje, když aplikaci otevřeš dvojklikem na _podklady/otevrit.command.";
+    });
+  }
+
+  render();
+  // remember this visit (after render, so "new" dots show items since the previous visit)
+  state.lastVisit = new Date().toISOString().slice(0, 10);
+  save();
+})();
+</script>
+</body>
+</html>

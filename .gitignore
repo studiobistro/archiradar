@@ -1,0 +1,6 @@
+_podklady/hlidac_token.txt
+_podklady/hlidac_openapi.json
+_podklady/desky_seznam.json
+_podklady/diag_*
+__pycache__/
+.DS_Store

@@ -1,0 +1,65 @@
+name: Archiradar
+
+on:
+  schedule:
+    - cron: "41 5 * * *"   # every morning: 6:41 Prague in winter, 7:41 in summer (cron runs in UTC)
+  workflow_dispatch:        # manual "Run workflow" button (the page's Obnovit button opens it)
+  push:
+    branches: [main]        # code / design changes are published right away
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: archiradar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Stáhnout zakázky
+        env:
+          HLIDAC_TOKEN: ${{ secrets.HLIDAC_TOKEN }}
+        run: python3 _podklady/archiradar.py
+
+      - name: Uložit data do repozitáře
+        run: |
+          git config user.name "archiradar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A _podklady
+          git diff --cached --quiet && exit 0
+          git commit -m "Data $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin main
+          git push
+
+  deploy:
+    needs: update
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
