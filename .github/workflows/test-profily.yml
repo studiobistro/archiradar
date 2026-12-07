@@ -1,0 +1,34 @@
+name: Test profilů (XMLdataVZ)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_podklady/test_profily.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-profily
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 _podklady/test_profily.py
+      - name: Uložit výsledek
+        run: |
+          git config user.name "archiradar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _podklady/test_profily.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Test dostupnosti profilů z GitHubu"
+          git pull --rebase --autostash origin main
+          git push
