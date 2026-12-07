@@ -1,36 +1,36 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/olomouc-nova-cerna-cesta",
+ "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
  "@type": "cka.competition",
- "announcement_date": "2026-11-24",
- "announcer_description": "Sokolovská 80/4, Klášterní Hradisko, 779 00 Olomouc",
- "announcer_name": "Galerie Hradisko s.r.o.",
+ "announcement_date": "2026-12-03",
+ "announcer_description": "Mariánské náměstí 2/2, Staré Město, 110 00 Praha 1",
+ "announcer_name": "Hlavní město Praha",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
  "cka_opinion": null,
- "competing_designs_date": "2027-03-12T15:00:00",
- "competing_designs_date2": "2027-05-07T12:00:00",
+ "competing_designs_date": "2027-05-31T15:00:00",
+ "competing_designs_date2": null,
  "competition_contractor_type": null,
  "competition_from_date": null,
  "competition_project_state": null,
@@ -38,8 +38,8 @@
   "title": "Regulérní",
   "token": "regular"
  },
- "competition_secretary_description": "E-mail: novacernacesta@onplanlab.com\r\nTel.: +420 732 867 897",
- "competition_secretary_name": "Ing. Jan Martin",
+ "competition_secretary_description": "Tel.: +420723409175\r\nE-mail: zakazky@urbanlegal.cz",
+ "competition_secretary_name": "Mgr. Jan Sedláček",
  "competition_state": {
   "title": "Probíhající",
   "token": "3"
@@ -47,24 +47,24 @@
  "competition_subject": null,
  "competition_to_date": null,
  "country": null,
- "created": "2026-11-03T09:05:03+00:00",
- "decision_date": null,
+ "created": "2026-09-01T08:19:26+00:00",
+ "decision_date": "2026-11-24",
  "end_date": null,
  "end_date_of_the_competition": null,
- "estimated_price": 3200000,
+ "estimated_price": 7650000,
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2026-11-24",
- "fairness_approval_date": "2026-11-20",
- "id": "olomouc-nova-cerna-cesta",
+ "expected_publication_date": "2026-12-03",
+ "fairness_approval_date": "2026-11-24",
+ "id": "konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
  "identifier": null,
  "irregular_attachments": [
   {
    "content-type": "application/pdf",
-   "download": "https://www.cka.cz/++api++/souteze/databaze/olomouc-nova-cerna-cesta/@@download/irregular_attachment1",
-   "filename": "Regulérnost_Olomouc_Nová Černá Cesta.pdf",
-   "size": 877450,
+   "download": "https://www.cka.cz/++api++/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@@download/irregular_attachment1",
+   "filename": "Regulérnost_Konverze a dostavba nákladového Nádraží Žižkov.pdf",
+   "size": 54675,
    "title": "Regulérnost ČKA"
   }
  ],
@@ -74,68 +74,66 @@
  "jury": null,
  "jury_members_dependent": [
   {
-   "title": "Marek Zelenka, statutární město Olomouc"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-hlavacek-petr",
+   "title": "Ing. arch. Petr Hlaváček"
   },
   {
-   "title": "Lubomír Šimek, o‘home"
+   "title": "Mgr. David Bouz"
   },
   {
-   "title": "Petr Nezval, o‘home"
+   "title": "Mgr. Pavel Křeček"
   }
  ],
  "jury_members_independent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-blazek-lukas",
-   "title": "Ing. arch. MgA. Lukáš Blažek"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-halir-adam",
+   "title": "Ing. arch. Adam Halíř"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-obrsalova-linda",
-   "title": "Ing. arch. Linda Obršálová"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-zdebska-marketa",
+   "title": "MgA. Markéta Žáček Zdebská"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-simkova-radka",
-   "title": "Ing. Radka Šimková"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-fiser-michal",
+   "title": "Ing. arch. MgA. Michal Fišer"
   },
   {
-   "title": "Igor Marko"
+   "title": "Ing. arch. Filip Tittl"
   }
  ],
  "jury_president": null,
  "jury_president_profile": null,
  "jury_substitutes_dependent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-krenkova-jana",
-   "title": "Ing. arch. Jana Křenková"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kolarikova-lada",
+   "title": "Ing. arch. Lada Kolaříková"
   },
   {
-   "title": "Aleš Prstek, statutární město Olomouc"
-  },
-  {
-   "title": "Jaroslav Jemelka, o‘home"
+   "title": "Ing. Jitka Romanov"
   }
  ],
  "jury_substitutes_independent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mika-jiri",
-   "title": "Ing. arch. Jiří  Mika"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-stratil-bronislav",
+   "title": "MgA. Bronislav Stratil"
   },
   {
-   "title": "Šárka Jahodová"
+   "title": "Ing. Milota Sidorová, Ph.D."
   }
  ],
  "language_text": null,
  "layout": "display",
  "location": {
-  "lat": 49.6000511,
-  "lng": 17.2674164
+  "lat": 50.0846381,
+  "lng": 14.4726308
  },
- "modified": "2026-12-03T08:20:38+00:00",
- "more_info_url": "https://novacernacesta.cz/",
+ "modified": "2026-12-07T14:30:21+00:00",
+ "more_info_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001608",
  "more_information": null,
- "organizer": "ONplan lab, s.r.o. Záhřebská 244/25 120 00 Praha 2-Vinohrady",
+ "organizer": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno",
  "organizers": [
   {
-   "title": "ONplan lab, s.r.o. Záhřebská 244/25 120 00 Praha 2-Vinohrady"
+   "title": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno"
   }
  ],
  "parent": {
@@ -147,7 +145,7 @@
  },
  "participants": [],
  "participants_custom": null,
- "participation_requests_date": "2027-01-08T15:00:00",
+ "participation_requests_date": null,
  "price_total": null,
  "processor_competitive_conditions_description": null,
  "processor_competitive_conditions_name": null,
@@ -161,10 +159,10 @@
  "submitted_proposals_number": null,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmět soutěže: </strong>urbanisticko-architektonické řešení lokality Sokolovská 80/4 v Olomouci, které povede k revitalizaci západní části sídliště Černá Cesta po odstranění objektu „Družby“ postaveného pro rodiny okupační armády v 70. letech minulého století.</p>\n<p><strong>Soutěž proběhne formou soutěžního workshopu, urbanisticko-architektonická, projektová, dvoufázová, užší, neanonymní.</strong></p>\n<ul/>\n<p/>",
+  "data": "<p><strong>Předmětem soutěže</strong> je urbanisticko-architektonický návrh konverze a dostavby areálu Nákladového nádraží Žižkov jako nemovité kulturní památky.</p>\n<p><strong>Urbanisticko-architektonická, otevřená, anonymní dvoufázová, projektová soutěž o návrh.</strong></p>\n<h3/>",
   "encoding": "utf-8"
  },
- "title": "Olomouc: Nová Černá Cesta",
+ "title": "Konverze a dostavba Nákladového nádraží Žižkov",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],
