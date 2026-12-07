@@ -8,7 +8,7 @@ Output (in this folder):
                        number of tenders in our field (CPV 71... / design keywords), last date
   isvz_struktura.txt   key paths seen in the data (for tuning this script)
 
-Run:  python3 isvz_profily.py            (year 2025 + all published months of 2026)
+Run:  python3 isvz_profily.py            (last 6 published months)
 """
 import csv
 import io
@@ -32,12 +32,16 @@ OUT = os.path.join(HERE, "profily_isvz.csv")
 STRUCT = os.path.join(HERE, "isvz_struktura.txt")
 
 
-def files():
-    names = ["VZ-2025_rocni.zip"]
+def files(months=6):
+    """Monthly files for the last `months` published months (data are published by the 5th of next month)."""
     today = date.today()
-    for m in range(1, 13):
-        if (2026, m) < (today.year, today.month) or today.year > 2026:
-            names.append(f"VZ-{m:02d}-2026.zip")
+    y, m = today.year, today.month - (1 if today.day >= 6 else 2)
+    names = []
+    for _ in range(months):
+        if m < 1:
+            y, m = y - 1, m + 12
+        names.append(f"VZ-{m:02d}-{y}.zip")
+        m -= 1
     return names
 
 

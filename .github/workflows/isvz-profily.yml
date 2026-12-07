@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: archiradar
+  group: isvz-profily
   cancel-in-progress: false
 
 jobs:
