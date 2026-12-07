@@ -152,7 +152,10 @@
   <a href="https://www.cka.cz/souteze" target="_blank" rel="noopener">Česká komora architektů</a> ·
   <a href="https://ares.gov.cz" target="_blank" rel="noopener">ARES</a></footer>
 
-<script src="_podklady/data.js"></script>
+<script>
+  // always load the newest data (browsers and GitHub Pages cache data.js for a few minutes)
+  document.write('<script src="_podklady/data.js?t=' + Date.now() + '"><\/script>');
+</script>
 <script>
 (function () {
   "use strict";
