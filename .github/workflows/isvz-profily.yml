@@ -1,0 +1,35 @@
+name: Seznam profilů z ISVZ
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_podklady/isvz_profily.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archiradar
+  cancel-in-progress: false
+
+jobs:
+  profily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Zpracovat otevřená data ISVZ
+        run: python3 _podklady/isvz_profily.py
+      - name: Uložit seznam do repozitáře
+        run: |
+          git config user.name "archiradar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _podklady/profily_isvz.csv _podklady/isvz_struktura.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Seznam profilů zadavatelů z ISVZ"
+          git pull --rebase --autostash origin main
+          git push
