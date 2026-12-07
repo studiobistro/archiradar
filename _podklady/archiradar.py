@@ -1055,6 +1055,61 @@ def fetch_profiles(since):
 
 PROFILE_STATE = {"runs": {}}
 
+# --------------------------------------------------------------------------
+# Source 2b: Tender arena "chytré vyhledávání" - open tenders across all Tender arena /
+# eGORDION profiles. Semantic search, top 100 per query, no paging. Cheap (one request per
+# query), so it catches open tenders on the day even when the rate-limited profile lane lags.
+# It also maps the buyer's tender id (VZ0265382) to the public detail page.
+# --------------------------------------------------------------------------
+TA_SEARCH = "https://api.tenderarena.cz/ta/profil/ai/seznam-zakazek/vyhledat"
+TA_DETAIL = "https://tenderarena.cz/dodavatel/zakazka/"
+TA_IDS = {}  # idProZadavatele -> detail URL (persisted in data.json)
+TA_QUERIES = [
+    "architektura", "architektonická studie", "projektová dokumentace", "zpracování projektové dokumentace stavby",
+    "dokumentace pro povolení stavby", "dokumentace pro provádění stavby", "územní plán", "územní studie",
+    "urbanistická studie", "regulační plán", "masterplan", "krajinářská architektura", "park a zeleň",
+    "veřejné prostranství", "revitalizace náměstí", "autorský dozor", "technický dozor stavebníka",
+    "soutěž o návrh", "architektonická soutěž", "design and build", "návrh interiéru", "studie proveditelnosti",
+    "plán udržitelné mobility", "cyklostezka projekt", "rekonstrukce památky projekt", "přístavba školy projekt",
+    "projekt chodníků a komunikací", "BIM projektant",
+]
+
+
+def fetch_ta_search(since):
+    found = {}
+    for q in TA_QUERIES:
+        body = {"strankovani": {"pocetZaznamu": 100, "stranka": 1}, "filtr": {"dotaz": q}}
+        for attempt in range(3):
+            st, raw = http(TA_SEARCH, data=body, timeout=60)
+            if st != 429:
+                break
+            time.sleep(30 * (attempt + 1))
+        time.sleep(3)
+        if st != 200:
+            log(f"Tender arena hledání '{q}': HTTP {st}")
+            continue
+        for r in json.loads(raw).get("polozky", []) or []:
+            found[str(r.get("id"))] = r
+    items = []
+    for tid, r in found.items():
+        url = TA_DETAIL + tid
+        if r.get("idProZadavatele"):
+            TA_IDS[str(r["idProZadavatele"])] = url
+        summ = r.get("manazerskeShrnutiZadavaciDokumentace") or {}
+        items.append({
+            "id": "ta-" + tid, "source": "Tender arena", "kind": "výzva", "notice_type": "", "category": "",
+            "title": html.unescape(str(r.get("nazev") or "")).strip(),
+            "description": str(summ.get("predmetZakazky") or "")[:600],
+            "buyer": str(r.get("nazevZadavatele") or ""), "ico": str(r.get("idZadavatele") or ""),
+            "place": "", "region": "", "cpv": [],
+            "published": "", "deadline": iso_date(str(r.get("lhutaProPodaniNabidek") or r.get("lhutaProDoruceniZadostiOUcast") or "")),
+            "value": "", "currency": "CZK", "procedure": "", "procedure_tag": "", "criteria": "",
+            "url": url, "direct_url": url, "oid": str(r.get("idProZadavatele") or ""),
+        })
+    return items
+
+
+
 
 def parse_profile_xml(raw, row):
     root = ET.fromstring(raw)
@@ -1106,7 +1161,9 @@ def parse_profile_xml(raw, row):
         # direct link to the tender detail
         direct = base
         m = re.fullmatch(r"VZ-?(\d+)", oid)
-        if "nen.nipez.cz" in host:
+        if re.search(r"tenderarena|egordion", host):
+            direct = TA_IDS.get(oid, "")
+        elif "nen.nipez.cz" in host:
             direct = "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/" + oid.replace("/", "-")
         elif m and not re.search(r"tenderarena|egordion", host):
             direct = f"{host}/contract_display_{m.group(1)}.html"  # E-ZAK
@@ -1124,7 +1181,7 @@ def parse_profile_xml(raw, row):
             "value": t("predpokladana_hodnota") or t("predpokladana_hodnota_bez_dph"),
             "currency": "CZK",
             "procedure": druh, "procedure_tag": proc_tag, "criteria": "",
-            "url": base, "direct_url": direct,
+            "url": base, "direct_url": direct, "oid": oid,
         })
     return out
 
@@ -1174,7 +1231,8 @@ def run(days=None):
     # Hlídač státu disconnected 2026-12-07: free API quota exhausted; profiles (XMLdataVZ) cover the same
     # tenders directly. Stored Hlídač records stay in the database. Re-add ("Hlídač státu", fetch_hlidac) to use it.
     PROFILE_STATE["runs"] = store.setdefault("profile_runs", {})
-    sources = (("TED", fetch_ted), ("ČKA", fetch_cka), ("Profily", fetch_profiles))
+    TA_IDS.update(store.setdefault("ta_ids", {}))
+    sources = (("TED", fetch_ted), ("ČKA", fetch_cka), ("Tender arena", fetch_ta_search), ("Profily", fetch_profiles))
     for name, fn in sources:
         # a source that never succeeded starts with a 45-day backfill
         src_since = since if (name in runs or days is not None) else date.today() - timedelta(days=45)
@@ -1194,6 +1252,11 @@ def run(days=None):
         except Exception as e:  # noqa: BLE001
             log(f"{name}: SELHALO - {type(e).__name__}: {e}")
 
+    store["ta_ids"] = TA_IDS
+    for it in list(store["items"].values()) + new:
+        if it.get("source") == "Profil zadavatele" and it.get("oid") in TA_IDS \
+                and (not it.get("direct_url") or it["direct_url"] == it.get("url")):
+            it["direct_url"] = TA_IDS[it["oid"]]
     try:
         fill_regions(new)
     except Exception as e:  # noqa: BLE001
@@ -1237,7 +1300,7 @@ def run(days=None):
 
     # the same tender can come from several sources (and TED has both the call and the result
     # notice) - merge them: richest record first, latest status, every source link, best direct link
-    prio = {"ČKA": 0, "TED": 1, "Profil zadavatele": 2, "Hlídač státu": 3}
+    prio = {"ČKA": 0, "TED": 1, "Profil zadavatele": 2, "Tender arena": 3, "Hlídač státu": 4}
     status_rank = {"výzva": 0, "předběžné": 0, "výsledek": 1, "zrušeno": 2}
     groups, order = {}, []
     for i in sorted(store["items"].values(), key=lambda x: (prio.get(x["source"], 9), status_rank.get(x["kind"], 0))):
@@ -1256,14 +1319,15 @@ def run(days=None):
     out = []
     for grp in order:
         m = dict(grp[0])
-        links, direct = [], ""
+        links, direct, direct_own = [], "", False
         for i in grp:
             if i.get("url") and all(l["url"] != i["url"] for l in links):
                 label = i["source"] + {"výsledek": " · výsledek", "zrušeno": " · zrušení"}.get(i["kind"], "")
                 links.append({"label": label, "url": i["url"]})
-            if i["source"] == "Profil zadavatele" and i.get("direct_url"):
-                direct = i["direct_url"]  # the buyer's own tender page wins
-            elif not any(x["source"] == "Profil zadavatele" for x in grp):
+            if i["source"] in ("Profil zadavatele", "Tender arena") and i.get("direct_url"):
+                if not direct_own:
+                    direct, direct_own = i["direct_url"], True  # the tender page in the buyer's e-tool wins
+            elif not direct_own:
                 direct = direct or i.get("direct_url", "")
             if status_rank.get(i["kind"], 0) > status_rank.get(m["kind"], 0):
                 m["kind"] = i["kind"]
