@@ -5487,5 +5487,590 @@
   "kraj": "Praha",
   "obec": "Praha",
   "nazev": "Zdravotnické zařízení Ministerstva vnitra"
+ },
+ "00023698": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Ústav pro péči o matku a dítě"
+ },
+ "00023841": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Institut postgraduálního vzdělávání ve zdravotnictví"
+ },
+ "00064165": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Všeobecná fakultní nemocnice v Praze"
+ },
+ "00064173": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Fakultní nemocnice Královské Vinohrady"
+ },
+ "00064190": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Fakultní Thomayerova nemocnice"
+ },
+ "00064220": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Psychiatrická nemocnice Bohnice"
+ },
+ "00064441": {
+  "kraj": "",
+  "obec": "",
+  "nazev": "Hvězdárna a planetárium hlavního města Prahy"
+ },
+ "00064467": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Městská knihovna v Praze"
+ },
+ "00209775": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Centrum kardiovaskulární a transplantační chirurgie Brno"
+ },
+ "00231347": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Městská část Praha-Dolní Měcholupy"
+ },
+ "00234061": {
+  "kraj": "Středočeský",
+  "obec": "Zdice",
+  "nazev": "Město Zdice"
+ },
+ "00236462": {
+  "kraj": "Středočeský",
+  "obec": "Suchdol",
+  "nazev": "Městys Suchdol"
+ },
+ "00237051": {
+  "kraj": "Středočeský",
+  "obec": "Mělník",
+  "nazev": "Město Mělník"
+ },
+ "00238252": {
+  "kraj": "Středočeský",
+  "obec": "Luštěnice",
+  "nazev": "Obec Luštěnice"
+ },
+ "00238309": {
+  "kraj": "Středočeský",
+  "obec": "Mnichovo Hradiště",
+  "nazev": "Město Mnichovo Hradiště"
+ },
+ "00240524": {
+  "kraj": "Středočeský",
+  "obec": "Nehvizdy",
+  "nazev": "Městys Nehvizdy"
+ },
+ "00240559": {
+  "kraj": "Středočeský",
+  "obec": "Odolena Voda",
+  "nazev": "Město Odolena Voda"
+ },
+ "00245984": {
+  "kraj": "Jihočeský",
+  "obec": "Loučovice",
+  "nazev": "Obec Loučovice"
+ },
+ "00246433": {
+  "kraj": "Jihočeský",
+  "obec": "České Velenice",
+  "nazev": "Město České Velenice"
+ },
+ "00249998": {
+  "kraj": "Jihočeský",
+  "obec": "Písek",
+  "nazev": "Město Písek"
+ },
+ "00250023": {
+  "kraj": "Jihočeský",
+  "obec": "Protivín",
+  "nazev": "Město Protivín"
+ },
+ "00250830": {
+  "kraj": "Jihočeský",
+  "obec": "Volary",
+  "nazev": "Město Volary"
+ },
+ "00253235": {
+  "kraj": "Plzeňský",
+  "obec": "Bělá nad Radbuzou",
+  "nazev": "Město Bělá nad Radbuzou"
+ },
+ "00258024": {
+  "kraj": "Plzeňský",
+  "obec": "Kyšice",
+  "nazev": "Obec Kyšice"
+ },
+ "00260576": {
+  "kraj": "Liberecký",
+  "obec": "Jablonné v Podještědí",
+  "nazev": "Město Jablonné v Podještědí"
+ },
+ "00261289": {
+  "kraj": "Ústecký",
+  "obec": "Dolní Poustevna",
+  "nazev": "Město Dolní Poustevna"
+ },
+ "00262501": {
+  "kraj": "Liberecký",
+  "obec": "Pěnčín",
+  "nazev": "Obec Pěnčín"
+ },
+ "00263001": {
+  "kraj": "Liberecký",
+  "obec": "Mníšek",
+  "nazev": "Obec Mníšek"
+ },
+ "00265331": {
+  "kraj": "Ústecký",
+  "obec": "Peruc",
+  "nazev": "Městys Peruc"
+ },
+ "00266043": {
+  "kraj": "Ústecký",
+  "obec": "Louka u Litvínova",
+  "nazev": "Obec Louka u Litvínova"
+ },
+ "00266493": {
+  "kraj": "Ústecký",
+  "obec": "Modlany",
+  "nazev": "Obec Modlany"
+ },
+ "00266531": {
+  "kraj": "Ústecký",
+  "obec": "Novosedlice",
+  "nazev": "Obec Novosedlice"
+ },
+ "00271560": {
+  "kraj": "Královéhradecký",
+  "obec": "Hořice",
+  "nazev": "Město Hořice"
+ },
+ "00273350": {
+  "kraj": "Pardubický",
+  "obec": "Lázně Bohdaneč",
+  "nazev": "Město Lázně Bohdaneč"
+ },
+ "00274241": {
+  "kraj": "Pardubický",
+  "obec": "Sezemice",
+  "nazev": "Město Sezemice"
+ },
+ "00277711": {
+  "kraj": "Královéhradecký",
+  "obec": "Čermná",
+  "nazev": "Obec Čermná"
+ },
+ "00278041": {
+  "kraj": "Královéhradecký",
+  "obec": "Lánov",
+  "nazev": "Obec Lánov"
+ },
+ "00279447": {
+  "kraj": "Pardubický",
+  "obec": "Řetová",
+  "nazev": "Obec Řetová"
+ },
+ "00284459": {
+  "kraj": "Zlínský",
+  "obec": "Slavičín",
+  "nazev": "město Slavičín"
+ },
+ "00284556": {
+  "kraj": "Zlínský",
+  "obec": "Štítná nad Vláří-Popov",
+  "nazev": "Obec Štítná nad Vláří-Popov"
+ },
+ "00284912": {
+  "kraj": "Jihomoravský",
+  "obec": "Hroznová Lhota",
+  "nazev": "Obec Hroznová Lhota"
+ },
+ "00286753": {
+  "kraj": "Vysočina",
+  "obec": "Třešť",
+  "nazev": "Město Třešť"
+ },
+ "00290785": {
+  "kraj": "Zlínský",
+  "obec": "Bánov",
+  "nazev": "Obec Bánov"
+ },
+ "00290793": {
+  "kraj": "Zlínský",
+  "obec": "Bílovice",
+  "nazev": "Obec Bílovice"
+ },
+ "00290807": {
+  "kraj": "Zlínský",
+  "obec": "Bojkovice",
+  "nazev": "Město Bojkovice"
+ },
+ "00291072": {
+  "kraj": "Zlínský",
+  "obec": "Kudlovice",
+  "nazev": "Obec Kudlovice"
+ },
+ "00296511": {
+  "kraj": "Moravskoslezský",
+  "obec": "Baška",
+  "nazev": "Obec Baška"
+ },
+ "00297861": {
+  "kraj": "Moravskoslezský",
+  "obec": "Fulnek",
+  "nazev": "Město Fulnek"
+ },
+ "00298808": {
+  "kraj": "Olomoucký",
+  "obec": "Dolany",
+  "nazev": "Obec Dolany"
+ },
+ "00301051": {
+  "kraj": "Olomoucký",
+  "obec": "Bochoř",
+  "nazev": "Obec Bochoř"
+ },
+ "00302376": {
+  "kraj": "Olomoucký",
+  "obec": "Bohdíkov",
+  "nazev": "Obec Bohdíkov"
+ },
+ "00302759": {
+  "kraj": "Olomoucký",
+  "obec": "Kamenná",
+  "nazev": "Obec Kamenná"
+ },
+ "00303682": {
+  "kraj": "Olomoucký",
+  "obec": "Žulová",
+  "nazev": "Město Žulová"
+ },
+ "00303763": {
+  "kraj": "Zlínský",
+  "obec": "Halenkov",
+  "nazev": "Obec Halenkov"
+ },
+ "00303771": {
+  "kraj": "Zlínský",
+  "obec": "Horní Bečva",
+  "nazev": "Obec Horní Bečva"
+ },
+ "00362344": {
+  "kraj": "Zlínský",
+  "obec": "Modrá",
+  "nazev": "Obec Modrá"
+ },
+ "00419745": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Národní kulturní památka Vyšehrad"
+ },
+ "00488313": {
+  "kraj": "Jihomoravský",
+  "obec": "Sivice",
+  "nazev": "Obec Sivice"
+ },
+ "00497070": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední odborná škola automobilní, informatiky a Gymnázium"
+ },
+ "00572705": {
+  "kraj": "Karlovarský",
+  "obec": "Třebeň",
+  "nazev": "Obec Třebeň"
+ },
+ "00572756": {
+  "kraj": "Karlovarský",
+  "obec": "Velká Hleďsebe",
+  "nazev": "Obec Velká Hleďsebe"
+ },
+ "00583600": {
+  "kraj": "Jihočeský",
+  "obec": "Chvalšiny",
+  "nazev": "Psychiatrická léčebna Červený Dvůr"
+ },
+ "00600504": {
+  "kraj": "Jihomoravský",
+  "obec": "Litobratřice",
+  "nazev": "Obec Litobratřice"
+ },
+ "00600601": {
+  "kraj": "Vysočina",
+  "obec": "Jihlava",
+  "nazev": "Psychiatrická nemocnice Jihlava"
+ },
+ "00600792": {
+  "kraj": "Moravskoslezský",
+  "obec": "Mošnov",
+  "nazev": "Obec Mošnov"
+ },
+ "00829013": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Zdravotnická záchranná služba Ústeckého kraje, příspěvková organizace"
+ },
+ "00844004": {
+  "kraj": "Moravskoslezský",
+  "obec": "Opava",
+  "nazev": "Psychiatrická nemocnice v Opavě"
+ },
+ "06099581": {
+  "kraj": "Středočeský",
+  "obec": "Přezletice",
+  "nazev": "Svazková základní škola Panská pole"
+ },
+ "06231292": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Dopravní společnost Ústeckého kraje, příspěvková organizace"
+ },
+ "08697124": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Libčice on my mind s.r.o."
+ },
+ "08881545": {
+  "kraj": "Liberecký",
+  "obec": "Liberec",
+  "nazev": "Technické služby města Liberec, p.o."
+ },
+ "14891212": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední odborná škola - Centrum odborné přípravy a Gymnázium"
+ },
+ "17310431": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Energetické centrum Ústeckého kraje, příspěvková organizace"
+ },
+ "18380824": {
+  "kraj": "Ústecký",
+  "obec": "Podbořany",
+  "nazev": "Gymnázium a Střední odborná škola, Podbořany, příspěvková organizace"
+ },
+ "18385061": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Střední průmyslová škola stavební a Střední odborná škola stavební a technická, Ústí nad Labem, příspěvková organizace"
+ },
+ "19280505": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "VTSE s.r.o."
+ },
+ "21330000": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "PRO EMV, s.r.o."
+ },
+ "24009857": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Nuomy Technologies s.r.o."
+ },
+ "25649329": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Výstaviště Praha, a.s."
+ },
+ "26161516": {
+  "kraj": "Ústecký",
+  "obec": "Štětí",
+  "nazev": "Mondi Štětí a.s."
+ },
+ "26822105": {
+  "kraj": "Zlínský",
+  "obec": "Valašské Meziříčí",
+  "nazev": "Nemocnice AGEL Valašské Meziříčí a.s."
+ },
+ "27256456": {
+  "kraj": "Středočeský",
+  "obec": "Mladá Boleslav",
+  "nazev": "Oblastní nemocnice Mladá Boleslav, a.s., nemocnice Středočeského kraje"
+ },
+ "27256537": {
+  "kraj": "Středočeský",
+  "obec": "Kladno",
+  "nazev": "Oblastní nemocnice Kladno, a.s., nemocnice Středočeského kraje"
+ },
+ "45330018": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "SOFTECH, spol. s r.o."
+ },
+ "46347534": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Teplárny Brno, a.s."
+ },
+ "48549037": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Grantová agentura České republiky"
+ },
+ "49021117": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Jihočeský vodárenský svaz"
+ },
+ "49468952": {
+  "kraj": "Jihomoravský",
+  "obec": "Boskovice",
+  "nazev": ",,Svazek vodovodů a kanalizací\" měst a obcí"
+ },
+ "49624059": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední průmyslová škola stavební Josefa Gočára, Praha 4, Družstevní ochoz 3"
+ },
+ "49790480": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "Plzeňská teplárenská, a.s."
+ },
+ "49872427": {
+  "kraj": "Ústecký",
+  "obec": "Most",
+  "nazev": "Vyšší odborná škola ekonomická, sociální a zdravotnická, Obchodní akademie, Střední pedagogická škola a Střední zdravotnická škola, Most, příspěvková organizace"
+ },
+ "60193468": {
+  "kraj": "Středočeský",
+  "obec": "Kralupy nad Vltavou",
+  "nazev": "MERO ČR, a.s."
+ },
+ "60459085": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Gymnázium, Praha 4, Postupická 3150"
+ },
+ "61384534": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Obchodní akademie a Gymnázium Bubeneč"
+ },
+ "61385409": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední průmyslová škola elektrotechnická a gymnázium V Úžlabině"
+ },
+ "61389021": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Ústav fyziky plazmatu AV ČR, v. v. i."
+ },
+ "61515779": {
+  "kraj": "Ústecký",
+  "obec": "Teplice",
+  "nazev": "Konzervatoř Teplice, příspěvková organizace"
+ },
+ "61515876": {
+  "kraj": "Ústecký",
+  "obec": "Ohníč",
+  "nazev": "Dětský domov Tuchlov, příspěvková organizace"
+ },
+ "61947911": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Autogalerie spol. s r.o."
+ },
+ "63026112": {
+  "kraj": "Moravskoslezský",
+  "obec": "Vendryně",
+  "nazev": "Obec Vendryně"
+ },
+ "63787849": {
+  "kraj": "Ústecký",
+  "obec": "Dubí",
+  "nazev": "Podkrušnohorské domovy sociálních služeb Dubí - Teplice, příspěvková organizace"
+ },
+ "63787911": {
+  "kraj": "Ústecký",
+  "obec": "Háj u Duchcova",
+  "nazev": "Domovy sociálních služeb Háj a Nová Ves, příspěvková organizace"
+ },
+ "68378050": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Ústav molekulární genetiky AV ČR, v. v. i."
+ },
+ "68407700": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "České vysoké učení technické v Praze"
+ },
+ "70107050": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Obchodní akademie, Praha 3, Kubelíkova 37"
+ },
+ "70837881": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Vyšší odborná škola a Střední průmyslová škola elektrotechnická Františka Křižíka, Praha 1, Na Příkopě 16"
+ },
+ "70856508": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Státní fond dopravní infrastruktury"
+ },
+ "70872741": {
+  "kraj": "Ústecký",
+  "obec": "Krásná Lípa",
+  "nazev": "Domov se zvláštním režimem Krásná Lípa"
+ },
+ "70883521": {
+  "kraj": "Zlínský",
+  "obec": "Zlín",
+  "nazev": "Univerzita Tomáše Bati ve Zlíně"
+ },
+ "70887284": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Domov pro seniory Kociánka,příspěvková organizace"
+ },
+ "70986444": {
+  "kraj": "Středočeský",
+  "obec": "Mukařov",
+  "nazev": "Základní škola Mukařov"
+ },
+ "71173064": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Domov pro seniory Máj České Budějovice, příspěvková organizace"
+ },
+ "71180478": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "JIC, zájmové sdružení právnických osob"
+ },
+ "72556064": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "Koordinátor Integrovaného dopravního systému Olomouckého kraje, příspěvková organizace"
+ },
+ "75010330": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Státní zdravotní ústav"
+ },
+ "75081431": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Vysoká škola technická a ekonomická v Českých Budějovicích"
+ },
+ "86652036": {
+  "kraj": "Středočeský",
+  "obec": "Vestec",
+  "nazev": "Biotechnologický ústav AV ČR, v. v. i."
  }
 }

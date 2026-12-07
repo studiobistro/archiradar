@@ -1,139 +1,1731 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
+ "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti",
  "@type": "cka.competition",
- "announcement_date": "2026-12-03",
- "announcer_description": "Mariánské náměstí 2/2, Staré Město, 110 00 Praha 1",
- "announcer_name": "Hlavní město Praha",
+ "announcement_date": "2025-11-06",
+ "announcer_description": "Koželužská 2450/4, Libeň, 180 00 Praha 8",
+ "announcer_name": "Rezident Park 5 s.r.o.",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
  "cka_opinion": null,
- "competing_designs_date": "2027-05-31T15:00:00",
+ "competing_designs_date": "2026-06-05T20:00:00",
  "competing_designs_date2": null,
  "competition_contractor_type": null,
- "competition_from_date": null,
+ "competition_from_date": "2025-11-06",
  "competition_project_state": null,
  "competition_regularity": {
   "title": "Regulérní",
   "token": "regular"
  },
- "competition_secretary_description": "Tel.: +420723409175\r\nE-mail: zakazky@urbanlegal.cz",
- "competition_secretary_name": "Mgr. Jan Sedláček",
+ "competition_secretary_description": "E-mail: ask@cceamoba.cz",
+ "competition_secretary_name": "Ing. arch. Igor Kovačevič, Ph.D.",
  "competition_state": {
-  "title": "Probíhající",
-  "token": "3"
+  "title": "Výsledky",
+  "token": "4"
  },
- "competition_subject": null,
- "competition_to_date": null,
+ "competition_subject": {
+  "title": "Urbanismus",
+  "token": "80"
+ },
+ "competition_to_date": "2026-06-12",
  "country": null,
- "created": "2026-09-01T08:19:26+00:00",
- "decision_date": "2026-11-24",
- "end_date": null,
- "end_date_of_the_competition": null,
- "estimated_price": 7650000,
+ "created": "2025-11-21T14:57:37+00:00",
+ "decision_date": "2025-11-05",
+ "end_date": "2026-12-02",
+ "end_date_of_the_competition": "2026-07-17",
+ "estimated_price": 2900000,
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2026-12-03",
- "fairness_approval_date": "2026-11-24",
- "id": "konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
+ "expected_publication_date": "2025-11-06",
+ "fairness_approval_date": "2025-11-05",
+ "id": "voctarova-elsnicovo-namesti",
  "identifier": null,
+ "image": {
+  "content-type": "image/jpeg",
+  "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/@@images/0a394e7c-5ff9-4bcd-b334-fbaefc1d3649.jpeg",
+  "filename": "1.jpg",
+  "height": 5669,
+  "scales": {
+   "thumb": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/54e35874-9664-4f0c-bb7c-24564fdd920e.jpeg",
+    "height": 128,
+    "width": 90
+   },
+   "tile": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/be98babe-0bf8-4e66-853a-fc9215ede0f2.jpeg",
+    "height": 64,
+    "width": 45
+   },
+   "w1360": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/209c9888-d919-4770-bd04-f98285ee3c1e.jpeg",
+    "height": 1360,
+    "width": 951
+   },
+   "w1920": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/95305a85-e54a-473f-9018-8f1a4d164817.jpeg",
+    "height": 1920,
+    "width": 1343
+   },
+   "w2560": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/63ee90a5-7de8-41bf-8fc0-a696d03a294b.jpeg",
+    "height": 2560,
+    "width": 1792
+   },
+   "w400": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/31bb0c8f-c7db-45e6-86d3-dae7b75bbec8.jpeg",
+    "height": 400,
+    "width": 280
+   },
+   "w768": {
+    "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/@@images/9a50713d-5e9e-45f2-9d57-ad5f5815601c.jpeg",
+    "height": 768,
+    "width": 537
+   }
+  },
+  "size": 3769106,
+  "width": 3968
+ },
  "irregular_attachments": [
   {
    "content-type": "application/pdf",
-   "download": "https://www.cka.cz/++api++/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@@download/irregular_attachment1",
-   "filename": "Regulérnost_Konverze a dostavba nákladového Nádraží Žižkov.pdf",
-   "size": 54675,
+   "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/@@download/irregular_attachment1",
+   "filename": "Regulérnost_Voctářova  Elsnicovo náměstí.pdf",
+   "size": 905879,
    "title": "Regulérnost ČKA"
   }
  ],
  "is_appreciated": false,
  "is_foreign": false,
- "items": [],
+ "items": [
+  {
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1",
+   "@type": "cka.competitionresult",
+   "another_type": null,
+   "authors": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-aulik-jan",
+     "title": "Ing. arch. Jan Aulík"
+    },
+    {
+     "title": "Jakub Fišer, David Zalabák, Ondřej Černý, Boleslav Pazdziora, Juráš Lasovský, Hanna Johansson, Emma Svensson"
+    }
+   ],
+   "collaborators": [],
+   "id": "1",
+   "images": [
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/59c31c5a-856b-4943-a11f-caa9d5ff8375.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/3ded4979-d102-4af8-8a6d-f70d9a80b944.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/9250bbd7-6f0b-42a4-84fe-caca244ec020.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/b3d3bc1a-4b10-4a08-820a-83f6a2858806.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/a42df279-58b5-4dd3-8c95-b7b5979e3bf0.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/a7a5478f-fbcd-42e0-8c5a-7426ec521aff.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/c386eb73-ff12-4a2f-ac16-c5d170796b9d.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/290f8491-e040-4a4c-ac2d-0da0bdaf59a7.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3769106,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/53389b4e-0910-40a6-b0c1-ba44233bd086.jpeg",
+     "filename": "2.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/6749af16-890c-49b5-a659-ebf9f8e74145.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/a7be5971-e054-4c03-955a-67b4d22b8301.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/3903b6d5-00e8-456f-9ff4-c52de870190b.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/80716263-4ee6-438b-9197-0cf2025cf4d1.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/798bc2ea-4c53-4fe7-b4df-ae63a5f279ac.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/5a3445d3-6ed7-4dc2-b1a0-0554f2770305.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/1f821ad6-332f-4980-9308-58c5ee37ca72.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3876170,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/1633db14-e301-4f2f-9c23-26fe13ab4dc3.jpeg",
+     "filename": "3.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/0472d36a-8ac1-4641-9595-3f2e127c8bc0.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/7e6ead1f-20b0-4338-8886-461b62e2f902.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/9bc35ceb-2764-4d96-a0c5-9ed490536253.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/2972ad68-ec3f-4227-b2f1-d4c998540211.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/989faa67-4fe4-4434-8475-5290015268c5.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/ffa7252f-bb71-4d07-a768-8f3d47ece8a9.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/2be31410-8213-40e9-a9a2-d1bc4a61cd44.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3005139,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/fbd2f159-106a-4816-b84b-5f1d82e1aecb.jpeg",
+     "filename": "4.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/ece349ed-94b1-489b-820a-f07c55ffaa3b.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/e6c233d5-fa80-454c-a671-5bd6e4f5344b.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/38247b24-d07c-483e-9bb5-cbe2fb5fd00d.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/98726fc3-5639-4ba4-a3e9-0081b02a5901.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/0e2ed730-0654-45b3-aff2-a31b73c08ba1.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/8bff21b1-7bc4-4388-bac4-db4c1528e4f6.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/79f1275f-f2ff-40e8-8127-35f4fcbd3e0b.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 4178509,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/5af4df2b-934c-44d3-ab79-c25d0757e757.jpeg",
+     "filename": "5.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/09b05a64-645f-4cc7-90e3-481be7535d02.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/e45381ac-8643-496b-9d96-b160dd506ab7.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/77de124b-c0d7-4980-8468-b7dce593072a.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/d2120bec-b9ff-402b-b814-58ad70885886.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/ea840976-7efa-40e9-a704-9c0ca4ddf1c5.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/0cd4dfa1-6b0b-43de-9dfa-9af188e5540c.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/1/@@images/db7c78e6-839c-4bbc-9c92-b93593ec833b.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 4226634,
+     "width": 3968
+    }
+   ],
+   "parent": {},
+   "rating_jury": "Vítězný návrh potvrzuje základní rozvržení bloku dle územní studie Palmovka. Vytváří pevnou uliční frontu do Elsnicova náměstí, Voctářovy a Koželužské ulice a současně otevřenější strukturu směrem ke stávajícím bytovým domům v Chocholouškově ulici. Nad rámec územní studie přináší kontextuální ideu nižšího křídla v jádru bloku, které odkazuje na strukturu dvorních vestaveb libeňských bloků a zároveň člení vnitroblok na dvůr bytových domů a piazzettu administrativní části. Tento princip citlivě reaguje na výškové rozdíly v území a přispívá k celkové čitelnosti návrhu.\r\nPozitivně je hodnocena prostupnost území, zejména průchod přes piazzettu do Voctářovy ulice, který posiluje vazby v širším kontextu lokality. Návrh přináší hmotovou i sociální rozmanitost odpovídající charakteru Libně a podporuje vznik diferencovaných městských prostředí. Přínosné je také vystoupení návrhu za hranice řešeného území formou pobytového schodiště směrem k Rokytce, které rozšiřuje rekreační potenciál lokality a posiluje její vazbu na krajinný rámec.\r\nArchitektonické řešení administrativní budovy kombinuje výraznou kompozici s městotvorným zapojením do uliční fronty. Objekt vede vyvážený dialog s okolní zástavbou kampusu Metrostavu a přitom si zachovává vlastní identitu. Vnitřní uspořádání je racionální a efektivní, přesto by mohlo nabídnout větší míru prostorové invence a variability.\r\nObytné křídlo do Elsnicova náměstí hledá adekvátní formu začlenění do tradiční blokové struktury. Fasáda je velkorysá a sebevědomá, zároveň však respektuje dominantní postavení paláce Svět. Vztah mezi vnějším členěním fasády a vnitřní dispozicí domu však není zcela přesvědčivý. Pavlačové křídlo doplňuje typologickou pestrost návrhu, jeho dispoziční řešení však zůstává spíše konvenční a nevyužívá plně potenciál této typologie. Pozitivně lze hodnotit začlenění biosolárních panelů na přístupných střechách, které vhodně propojují environmentální a pobytovou funkci.\r\nNávrh přináší kvalitní práci s terénem, zejména ve směru Chocholouškova–Koželužská, kde kontinuální rampa zajišťuje bezbariérové propojení a přirozeně zapadá do celkové kompozice prostoru. Podařilo se zvýšit obytnou kvalitu ulice při zachování její funkčnosti.\r\nPiazzetta v návaznosti na parter administrativní budovy s kavárnou má potenciál stát se atraktivním pobytovým prostorem, v současné podobě však působí spíše jako tranzitní místo s doplňkovými prvky. Vzhledem k navrženým vodním prvkům lze očekávat intenzivnější využití a prostor by si proto zasloužil výraznější programové i prostorové rozpracování.\r\nUrčité rozpaky vyvolává řešení parteru rezidenční části, který je z převážné části situován na konstrukci a pouze omezeně v kontaktu s rostlým terénem, což může mít dopad na dlouhodobou udržitelnost a náročnost péče o zeleň. Soukromým předzahrádkám zároveň chybí dostatečná zelená clona zajišťující přiměřenou míru soukromí ve vztahu k veřejně přístupnému vnitrobloku.\r\nCelkově návrh představuje promyšlené a vyvážené řešení, které přes dílčí výhrady přesvědčivě pracuje s urbanistickým kontextem, hmotovou skladbou i zapojením do širších vztahů území a nabízí kvalitní základ pro další rozpracování.",
+   "result_type": "1",
+   "reward": 700000,
+   "special_payments": null,
+   "title": "1. cena",
+   "winner": "Aulík Fišer architekti + Lasovsky Johansson Architects"
+  },
+  {
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2",
+   "@type": "cka.competitionresult",
+   "another_type": null,
+   "authors": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/doc-ing-arch-kohout-michal",
+     "title": "doc. Ing. arch. Michal Kohout"
+    },
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-havelka-lukas",
+     "title": "Ing. arch. Lukáš Havelka"
+    },
+    {
+     "title": "Filip Tittl, David Tichý, Jan Chaloupek, Volodymyr Ferniuk, Anna Šrytrová, Natálie Glukman, Filip Ledvina"
+    }
+   ],
+   "collaborators": [],
+   "id": "2",
+   "images": [
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/8c85f4eb-05cd-4f70-a467-d799d9756fc2.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/82e9ff64-0530-4f9f-bdd3-7b9e448c8534.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/e9ad6f46-33ab-4dba-a173-3e9396ffca4a.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/90c99add-bd49-4900-8bc8-c54acb3bea10.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/71fc6c1a-b370-4ae6-a77a-a619dfdabd37.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/0b75f30b-f1eb-4e65-92c2-fd633a0b84d8.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/3e2fbee4-b390-4e4f-bd3f-f1d380adecf7.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/e899defa-ddfb-4a14-8f76-bb8d6931d73b.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 3063126,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/55ffcb47-43c7-46ef-ab7e-a24d44fbe62f.jpeg",
+     "filename": "2.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/848c5284-7dff-48e1-b7b6-3465ec931e96.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/4fa1458e-1e6d-47c0-9265-313f06c3d969.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/6477d7db-88ba-4b66-8ba8-e5163c109f9d.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/80760b7d-6683-41d5-9b8e-fe37c273255c.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/3482e119-4872-476b-96ee-d0ef797a65fc.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/c3066eeb-dc95-4b0b-af36-f1e06afda265.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/9a43aad3-9de7-4e83-9212-73b9c1d36fe0.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 2123690,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/1dd50bca-503a-4907-81bd-6e251e502cc6.jpeg",
+     "filename": "3.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/8844c78e-3d17-40e7-b05a-6e67e9f13db5.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/29c1fead-7d52-497f-a7c4-8d2bddebe259.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/d59b310b-18fa-4af5-9fbf-80183d467967.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/1fda55b0-04f5-4f92-b9ad-90d40e535d2c.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/3c6baa3a-09e5-448d-94f5-74e69294fc8f.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/41d410bc-a439-412f-ab20-074bc95935d4.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/b1a7f0c9-0f01-4dee-80ff-c36f2b92e275.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 2365154,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/3f2010bf-1404-43c5-9c7a-562cd70e1eb5.jpeg",
+     "filename": "4.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/ebc463d3-01fd-41a1-975f-4c11df96abf8.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/9dcd295f-103b-428a-a2ac-7ecd04501a54.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/b5ca2ed2-330f-46b9-96e3-ec28cca82969.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/91617e51-c33e-4266-927f-7cbf0d0e268c.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/c0d6f1ae-600c-4b39-924c-ca0a4f14d56b.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/12a48607-d7bf-42b7-91c2-c021bc2c7734.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/68c67a43-45fa-4b32-bab2-224161265f64.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 5240283,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/982c9506-306d-48da-9a87-a361deb43da4.jpeg",
+     "filename": "5.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/3db2e1e1-5d1b-4e00-8e1b-ca4be87af6b7.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/0a00cef1-f30e-44eb-8f8d-8837b82424a4.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/0966b5f5-7588-4817-8c26-f839f2909259.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/804d1c73-1065-406e-9514-b3c37b009e0d.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/ec0dfbdc-b590-4c1b-8253-405052e12c00.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/33ed1d89-b58a-41c5-bc75-25ac3d0d2391.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/2/@@images/9db45ebc-2c12-4d80-b65e-a92fcbf7c68c.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 3598463,
+     "width": 4008
+    }
+   ],
+   "parent": {},
+   "rating_jury": "Návrh UNIT architekti velmi kultivovaným způsobem naplnil zadání soutěže a současně přesvědčivě demonstroval kvalitu regulací územní studie Palmovka.\r\nPrávě cit pro urbanistické vazby a jejich čtení potvrzuje silné urbanistické ukotvení autorského týmu. Pochopení hierarchie a těžiště území se promítá do přirozeného a čitelného systému drobných městských prostředí, což porota vyhodnotila jako jeden z nejvýznamnějších přínosů návrhu. Různě dedikované režimy prostorů – od soukromých přes poloveřejné až po centrální piazzettu v těžišti křížení ulic Koželužská a Chocholouškova – jsou správně situovány, komunikují s architekturou a vyjadřují svou vlastní podstatu.\r\nTato kvalita je podpořena i prací s terénními rozdíly, příkladným přístupem k zeleni a respektem ke stávajícím stromům. Je zřejmé, že autoři věnovali velkou pozornost zachování maximálního podílu rostlého terénu, nezpevněných ploch a obecně habitatu „živé architektury“. O to více lze ocenit i řešení obsluhy a dopravy, která v návrhu funguje přes přirozené konflikty s pobytovou kvalitou prostředí.\r\nUrčité pochybnosti však vyvolává míra koncentrace a architektonizace některých prvků. Shluk pobytových schodů a současně charakter částečné nepřístupnosti bytového bloku u ulice Chocholouškova sice vytvářejí atraktivní a funkční řešení, zároveň však prostor místy přetěžují a konkurují komorně sdílenému předprostoru stávajících domů.\r\nArchitektonický výraz zástavby je nedominantní, místy až vědomě strohý. Tento přístup je v mnoha ohledech přesvědčivý – racionální dispozice se přirozeně propisují do fasád a domy působí archetypálně čitelně, s jemnými sémantickými odkazy k libeňské stavební historii. Porota oceňuje adaptabilitu a uvěřitelnost bytových dispozic. U administrativní budovy se však nabízí otázka, proč nebyla věnována větší pozornost její identitě a výrazové nápaditosti; zůstává spíše korektní a realistická, avšak bez výraznější přitažlivosti.\r\nVýraz bytových domů porotu zaujal i svou vazbou k určité dějinné vrstvě, odkazující mimo jiné k Paláci Svět a širšímu příběhu libeňské identity. Tento přístup však zároveň nese riziko silnějšího dopadu na fasádní krajinu a určité měřítkové dominance, která může v důsledku oslabovat jedinečnost samotného Paláce Svět.\r\nMéně přesvědčivě působí řešení vnitřního viladomu („špalíčku“), který v kontextu jinak vyváženého návrhu nepřináší odpovídající kvalitu a jeho prostorové prověření zůstává rozpačité. Koncept privátního vnitrobloku tento dojem dále posiluje, zejména ve vztahu ke kvalitě stávajících bytových domů a očekávání jejich obyvatel.\r\nCelkově návrh UNIT architekti představuje mimořádně promyšlené a citlivé řešení s vysokou úrovní propracovanosti, zejména v oblasti veřejných prostranství, jejich hierarchie a práce se zelení. Porota vnímá jeho kvalitu jako nadstandardní, současně však identifikuje dílčí slabiny, jejichž řešení by vyžadovalo více než jen kosmetické úpravy.",
+   "result_type": "2",
+   "reward": 600000,
+   "special_payments": null,
+   "title": "2. cena",
+   "winner": "UNIT architekti"
+  },
+  {
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto",
+   "@type": "cka.competitionresult",
+   "another_type": null,
+   "authors": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-chybik-ondrej",
+     "title": "Ing. arch. Ondřej Chybík"
+    },
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kristof-michal",
+     "title": "Ing. arch. Michal Krištof"
+    },
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-stolek-jan",
+     "title": "Ing. arch. Jan Stolek"
+    },
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-msc-arch-pleskacova-hana",
+     "title": "Ing. arch. MSc Arch Hana Pleskačová"
+    },
+    {
+     "title": "Vojtěch Bodlák, Katarina Kobale"
+    }
+   ],
+   "collaborators": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-sendler-zdenek",
+     "title": "Ing. Zdeněk Sendler"
+    },
+    {
+     "title": "Bohumil Rachůnek, Karel Košek, Jaroslav Miklós"
+    }
+   ],
+   "id": "3-misto",
+   "images": [
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/26024df5-1e4f-46ff-a3cd-4812649a1fc9.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/9d750cc2-228d-423f-86b2-76a5a8fc9152.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/42ee9448-f540-42c2-a680-11860672ab50.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/8fe5e584-9d13-4666-9d18-b14755710064.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/1a4bf9f3-552b-499b-a5ef-729ddfddfc4b.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/19043983-fa17-489d-b4fc-4c42aafaf8ed.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/ef4dea03-1c35-46b1-bc5e-f144374cefe6.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/8ccaf326-be1d-444d-8f34-8045444d9620.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 3464532,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/e0372463-a66f-4d84-8bbd-078828ba32bc.jpeg",
+     "filename": "2.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/07a0fcf5-68a8-4eec-8e51-bdd88fcc1a0a.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/beddd4e4-bcf3-411b-a5af-b85c996189f4.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/03785568-9deb-401e-a797-f59b00878df3.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/015aa173-2b81-4190-b49f-094ced7b4b2e.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/db4d2f83-2d95-4585-8707-3151e3b905e1.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/5cfbc090-a5be-4e4f-b2a0-66c19ea974a2.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/3c90baa4-4af2-4366-9ea9-829c70478f61.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 2754172,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/1e260d3a-9a40-400a-a2a7-11effa16a648.jpeg",
+     "filename": "3.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/dc0f2416-533a-498b-9eb6-72e947268cef.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/d1de5159-3371-4f15-bcc2-f0e977b3d6c3.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/40ebde5d-421c-4731-b695-1bf5e1689f9f.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/3a4da23a-c4a0-40b9-886b-404e68b3b805.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/f2198f0c-dd3a-4889-a8b6-74353cced392.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/bf5c599e-d5d9-470a-93e8-8fa8f8be76e4.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/26553990-4b7b-4f77-9747-f4521efb6ab9.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 2417775,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/a27e5548-5789-4c0f-b075-f608bc286ba7.jpeg",
+     "filename": "4.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/4bebb85e-ee59-4917-9776-2cb8054ee8d6.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/a696d9a9-b5b4-4fdb-af19-4a892ba75e66.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/facd8640-7115-49d0-b418-fd91b0c3505c.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/a35260a0-b99d-42e2-875d-4a4c0bd528cc.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/3e8c74fa-623d-4709-b73e-6535059c9afe.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/590b1fb3-cefb-4646-a594-19297735c2e6.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/023e21ad-3910-44e3-b514-aa06db111f93.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 2115306,
+     "width": 4008
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/3fde2948-5ea7-4748-9d46-a1b0ead2ceb7.jpeg",
+     "filename": "5.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/7e3a32da-54bf-4de2-b63e-c8716f8ee901.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/e84ae3c6-3d10-4f4e-98db-d3874329caa8.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/d8fa8811-cb96-45ee-b7df-703dd3678672.jpeg",
+       "height": 1360,
+       "width": 961
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/ca732b00-b1cf-4096-81b9-4c9568aa3640.jpeg",
+       "height": 1920,
+       "width": 1357
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/09b4a793-9fc8-4593-8809-7cefc2e01347.jpeg",
+       "height": 2560,
+       "width": 1810
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/575bde5d-2c73-4894-931c-22cff0fb78ed.jpeg",
+       "height": 400,
+       "width": 283
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/3-misto/@@images/c5b1a8ac-2e98-4bfb-a95f-76f167f3159e.jpeg",
+       "height": 768,
+       "width": 543
+      }
+     },
+     "size": 2102024,
+     "width": 4008
+    }
+   ],
+   "parent": {},
+   "rating_jury": "Návrh studia CHYBIK + KRISTOF přichází s jasně čitelným urbanistickým konceptem, který rozděluje území do dvou základních celků – obytného bloku ve tvaru písmene U na severu a solitérní administrativní budovy na jihu. Tento princip přináší srozumitelnou strukturu a zároveň umožňuje vytvoření výrazných identit obou částí. Zakončení ulice Chocholouškova formou pobytového schodiště, které plynule přechází do interiéru administrativní budovy, představuje silné gesto, jež přirozeně zapojuje budovu do parteru a současně vytváří nový pobytový prostor s potenciálem pro komunitní i pracovní aktivity v rámci kampusu Metrostavu.\r\nAdministrativní budova je jedním z nejvýraznějších aspektů návrhu. Autoři zde dokázali formulovat soudobé pracovní prostředí s důrazem na otevřenost, flexibilitu a kvalitu každodenního užívání. Velkorysé, avšak přiměřeně dimenzované terasy přirozeně rozšiřují pracovní prostory do exteriéru a posilují jejich variabilitu. Architektonické řešení, založené na práci s prefabrikovanými betonovými prvky, přesvědčivě reflektuje DNA developera jako inovativní stavební firmy a ambici být na špici technologického vývoje ve stavebnictví. Solitérní budova tak působí sebevědomě a stává se důstojným partnerem okolní zástavby. Určité pochybnosti však vyvolává efektivita dispozičního řešení, zejména s ohledem na hloubku traktu a jeho plnohodnotné využití.\r\nObytný soubor je řešen jako kompaktní blok s výrazným rastrem a profilací fasád. Měřítko členění je přiměřené a nesnaží se konkurovat paláci Svět. Tvarování hmot vhodně reaguje na světové strany a dispozice bytů odpovídají současným standardům bydlení. Přesvědčivá je i gradace objemů směrem k severozápadnímu nároží a práce s parterem orientovaným do Elsnicova náměstí.\r\nNávrh však dostatečně nereaguje na připomínky z prvního kola, zejména ve vztahu k východní hraně území. Uzavření bytového bloku směrem k sousedním domům vede k jejich částečnému zastínění a oslabuje kvalitu vzájemných vztahů. Problematická je rovněž absence diagonálního propojení napříč územím, čímž návrh vytváří bariéru a částečně potlačuje potenciál jinak srozumitelného konceptu dvou solitérních staveb.\r\nVnitroblok obytného domu je koncipován jako neveřejný, což je v souladu s rámcem soutěžního zadání. Jeho kvalitou je velký podíl rostlého terénu, který vytváří dobré předpoklady pro vznik komunitního prostředí a dlouhodobě udržitelného zeleného zázemí. Míra jeho uzavření a omezené zapojení do širší městské struktury však snižují potenciál tohoto prostoru stát se aktivnější součástí městského života.\r\nVeřejná prostranství jsou navržena v návaznosti na okolní kontext a přinášejí několik nových situací. Dominantním prvkem je pobytové schodiště – amfiteátr, které propojuje exteriér s interiérem administrativní budovy a nabízí široké možnosti využití. Tento prvek je silný a zapamatovatelný, současně však působí místy předimenzovaně a nedostatečně řeší bezbariérový přístup.\r\nNávrh je architektonicky sebevědomý a v mnoha ohledech inspirativní, především díky silnému konceptu administrativní budovy a kvalitní práci s konstrukčním a materiálovým řešením. Přes uvedené nedostatky však celek nepůsobí zcela vyváženě a v kontextu soutěže zůstává za komplexněji zvládnutými návrhy.",
+   "result_type": "3",
+   "reward": 500000,
+   "special_payments": null,
+   "title": "3. cena",
+   "winner": "CHYBIK + KRISTOF"
+  },
+  {
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4",
+   "@type": "cka.competitionresult",
+   "another_type": null,
+   "authors": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-redcenkov-boris",
+     "title": "doc. Ing. arch. Boris Redčenkov"
+    },
+    {
+     "title": "Karolína Šimonová, Jakub Krčmář, Martin Vybíral, Filip Cingel, Martin Fornůsek, Jakub Matyáš, Viktorie Šmídová, Jana Buzková, Kristýna Kolářová"
+    }
+   ],
+   "collaborators": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-simkova-radka",
+     "title": "Ing. Radka Šimková"
+    },
+    {
+     "title": "Jan Darks"
+    }
+   ],
+   "id": "4",
+   "images": [
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/71ec6e34-34a5-4321-8793-2cbc8c8677f9.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/d8406962-795c-4add-a616-3bb2c2535c46.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/16cc79ab-a377-4384-babe-51a1ea8b65d2.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/36356999-5e17-497d-8df3-9d13349dd31b.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/ffb5fc95-e5fc-4bf7-8c42-580b04fdb71c.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/8a2f60b9-2bd8-4951-9e87-aaebbbcf858a.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/0edc614f-3000-48d0-b345-43fc8556fcda.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/4f9c3b16-b04e-4711-912c-1622f206ef4f.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3491896,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/b3d0d294-606a-4a6f-a63a-0d066c95cd9d.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/c54738e1-72a5-42e1-b49f-845790b88264.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/42b8ca42-5501-4cd4-834b-2ed8d93d109a.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/d5311fb8-33d0-4053-8a7b-a17916f57b08.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/077126d8-bcc7-40aa-8846-cc2accd125b9.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/012eac59-0bc3-4ae1-9544-dfffa0fd9851.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/ade266fa-03ca-4ebf-9aa5-97e72b871935.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/0be02a97-13c3-4510-979e-07f5d9de830b.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3649623,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/88a1292f-7337-4209-86f7-ad53647d1214.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/e25a48f3-3e18-4aa1-a452-e36397816a2f.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/7c3d25af-e45f-4af8-95c9-e6f1b20a33ae.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/a6771dca-6324-44c2-b01f-1298d3d52d14.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/fb6f31ba-4ab6-4172-8dc9-aa41e545e22b.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/2625b7b3-b9df-44b5-8f11-a2a8f796136f.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/e09a1c0a-003b-4116-9f55-060de547a7f1.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/dc8585da-bb1a-46bc-93cf-18fb16aceb86.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3177707,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/1890d998-db38-40ea-acfd-93366840753d.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/3f3fa40e-9e70-4b0a-ac61-de19afe50ea5.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/1dc3a1da-688f-4a8e-b65e-4cf4d68fbc13.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/5a163081-0e10-4f59-87b5-bef24a385247.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/51aaba60-92b7-4579-a3e1-72b2ff3795e3.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/9191880c-c8fe-4d53-9cbd-4132d9f7ffa1.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/121ddaaa-717c-4941-8768-55d072fc41d3.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/8e489cfa-3ddd-4c44-8d2e-f037dca1d15b.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3534290,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/36300027-a49f-4ee4-b7b5-722b1c6595e3.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/5246cd4a-5885-4722-aec0-73542fc5d2a3.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/6e7fd313-7ca1-43a0-a133-970a3e70a064.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/09fa5716-6656-41f3-a781-a03369ab3d01.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/c1e24264-6ad3-4877-941a-d06981db1faf.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/85994a4a-9e4d-454d-99cf-151713d8abe6.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/6661c4df-d712-4db4-8c71-611c31a4569e.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/4/@@images/eeec0bdc-06e4-4aed-80a5-032d58f0a4ad.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 2233761,
+     "width": 3968
+    }
+   ],
+   "parent": {},
+   "rating_jury": "Návrh A69 představuje na první pohled výrazný a atraktivní koncept obou staveb – bytového domu i administrativního objektu. Obě budovy jsou bohaté svým propracovaným vnitřním světem a nabízejí uživatelům pestrý prostorový i provozní zážitek. Architektura působí otevřeně i tajemně zároveň, je přitažlivá a odvážná, přitom však zůstává uspořádaná a disciplinovaná. Tento vnitřní řád činí návrh obecně srozumitelným a přijatelným, zároveň však naznačuje určitou míru formální uzavřenosti.\r\nSamostatnou kvalitou návrhu je práce se zelení a terénem. Proklamované vegetační souvrství o dostatečné mocnosti na konstrukci garáží vytváří dobré podmínky pro růst plnohodnotné zeleně a naznačuje ambici vytvořit kvalitní pobytové prostředí. Současně je však patrné, že společný život obyvatel bytového domu se odehrává spíše v komunikačních prostorech, na chodbách a pavlačích, než v samotném vnitrobloku, jehož potenciál tak zůstává částečně nevyužit.\r\nVeřejný prostor je koncipován spíše jako polosoukromé prostředí na rozhraní administrativní a rezidenční části. Přesto nabízí důležité pěší propojení směrem k Voctářově ulici a vytváří nové prostorové vazby v území. Míra jeho otevřenosti a jednoznačnosti však není zcela přesvědčivá a prostor zůstává v určité ambivalenci mezi veřejným a privátním charakterem.\r\nZvolená typologie, včetně práce s pavlačemi a vnitřními komunikačními prostory, je legitimní a v rámci zadání akceptovatelná. V konkrétním řešení však její prostorové a provozní důsledky ne vždy vedou k optimálnímu využití potenciálu místa ani k plnému naplnění očekávání spojených s kvalitou bydlení a veřejného prostoru. Návrh tak v některých ohledech působí spíše jako autonomní architektonická úvaha než jako zcela přesvědčivá odpověď na konkrétní kontext.\r\nCelkově se jedná o výrazný a kultivovaný návrh s osobitou atmosférou, který nabízí řadu inspirativních momentů, avšak v rámci soutěže nepřesvědčil natolik, aby se zařadil mezi favority.",
+   "result_type": "4",
+   "reward": 400000,
+   "special_payments": null,
+   "title": "4. cena",
+   "winner": "A69 architekti"
+  },
+  {
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5",
+   "@type": "cka.competitionresult",
+   "another_type": null,
+   "authors": [
+    {
+     "title": "Patrick Lüth, Alexander Kindlen, Angelo Pezzotta, Silvia Juliana Rueda Guerrero, Jonas Längenfelder, Miroslav Hrušovský"
+    }
+   ],
+   "collaborators": [],
+   "id": "5",
+   "images": [
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/129c8748-171b-43a6-b952-c1f4261b9001.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/124304a3-243e-4f83-9c3f-fd86fc0a607f.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/a1b5d580-f87e-4b08-81ac-2cfd4c91570d.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/0185f18c-827b-4cfc-90e9-5a3ded434ccc.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/f2937d61-beab-4ee0-83aa-06a0b727e76c.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/114757da-01f6-49cf-868b-eab347721262.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/7c3bad7f-b171-4dff-a110-bcdaf7822e2f.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/35248680-4aa7-4d12-9e1f-ec22772d7f0d.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 2909943,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/b9764ede-bea2-40db-b454-f4a6edc2c405.jpeg",
+     "filename": "2.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/6f9486ce-5097-48c0-8cc1-25083909a50f.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/7180c299-82bf-469f-8e23-685a9aa1ac50.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/909840d7-23f6-427f-ada9-25dc7fcadc22.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/45ceac4a-da52-4b39-ad39-f2495fcc70a6.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/b18b5a53-1329-4811-b026-7c25448c8ece.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/a54015af-a8b2-49b5-9dca-f174fe07f9fa.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/6e1361d8-1ba7-4241-b1fa-3e37077c6fae.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3189395,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/62690cda-6ba0-412f-95f2-52763aa65aef.jpeg",
+     "filename": "3.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/ff6b80c4-24a3-412d-8a8d-9e99ccf6e942.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/59a464c9-06ee-479a-8f71-64bd6ffed690.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/d3b814b0-4e77-46ef-8f31-ac2634e328fe.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/38cc6a24-87c2-406c-a85a-f4c82e60eca8.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/e090c5dc-d3fc-4498-9fa2-4f67bb1644f1.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/461b7fc1-c57f-4b81-85fd-e8506a4c242b.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/2e52eaf6-7ea7-4fe3-a5e8-77f212e40bb7.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 2561436,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/c7152d73-a439-4885-b636-d33babc0ae08.jpeg",
+     "filename": "4.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/33a9324a-fe93-4d0d-b76f-81d3beeed77d.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/238ee027-569e-4a23-8748-0eeb3dae934b.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/2ed4f780-466a-4592-ade2-b78b71a14952.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/4942be53-1897-4c88-a337-18e86ef4011f.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/46344c76-811a-4229-b944-335a6c0761fa.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/f90fbf3f-509d-408c-9601-a02135a02127.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/2cbcc404-4a03-402e-a525-906b94c1ca92.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3134397,
+     "width": 3968
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/1d287fec-d7fe-4efc-9708-4eff84f0c36c.jpeg",
+     "filename": "5.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/3f9c2ad4-9d2a-4fbd-b93d-7928b3f9aded.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/5affd7ff-d594-4351-bc75-981ba1a457c3.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/98b01c4a-2438-415a-b354-b58318ad4c6a.jpeg",
+       "height": 1360,
+       "width": 951
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/48d54ffe-714b-4fef-b799-104f97886133.jpeg",
+       "height": 1920,
+       "width": 1343
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/e43898d7-dcc4-44dc-820d-94810c2ff683.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/725e8c8f-97b4-454c-82cd-fc5b990bff0f.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/5/@@images/49ba7c60-5d32-4d34-8633-b98ae4498bbb.jpeg",
+       "height": 768,
+       "width": 537
+      }
+     },
+     "size": 3718025,
+     "width": 3968
+    }
+   ],
+   "parent": {},
+   "rating_jury": "Návrh týmu Snøhetta a Pantograph se snaží o vytvoření výrazného a kreativního konceptu, který pracuje s reinterpretací typických pražských prvků. Tento přístup však porota vnímá spíše jako schematický a místy sklouzávající ke klišé, aniž by přinesl přesvědčivou novou kvalitu odpovídající danému místu.\r\nAdministrativní budova porotu zaujala řešením průčelí s plastickým efektem, které dodává objektu výraznou identitu. Tento architektonický motiv je však vykoupen relativně malou plochou zasklení, což vyvolává pochybnosti o kvalitě vnitřního pracovního prostředí. Přestože návrh ve druhém kole doznal úprav, dispoziční řešení se nepodařilo výrazněji zatraktivnit ani optimalizovat.\r\nRezidenční část vytváří příjemné prostředí v rámci vnitrobloku, který nabízí kvalitní komunitní zázemí s dostatkem zeleně, pobytových i herních prvků v příjemné a přiměřené míře. Pozitivně je hodnoceno také doplnění o komunitní místnost, která podporuje sousedské vztahy a každodenní využívání prostoru. Limitem tohoto řešení je však skutečnost, že veškerá zeleň je navržena na konstrukci garáží, což bude v dlouhodobém horizontu znamenat zvýšené nároky na údržbu, zejména z hlediska zavlažování a celkové péče.\r\nVnější výraz rezidenční budovy, zejména ve vztahu k Elsnicovu náměstí, nebyl porotou shledán jako adekvátní dané lokalitě a nepůsobí dostatečně přesvědčivě v kontextu okolní zástavby.\r\nNávrh přináší dílčí kvalitní momenty, zejména v oblasti komunitního bydlení a práce s vnitroblokem. Jeho zásadním problémem je však nesoulad s územní studií, stejně jako nevyhovující výsledky z hlediska oslunění a denního osvětlení. Tyto nedostatky mají přímý dopad na kvalitu navrhovaného prostředí a významně oslabují celkovou přesvědčivost návrhu.",
+   "result_type": "5",
+   "reward": 350000,
+   "special_payments": null,
+   "title": "5. cena",
+   "winner": "Snøhetta & Pantograph"
+  },
+  {
+   "@id": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena",
+   "@type": "cka.competitionresult",
+   "another_type": "6. cena",
+   "authors": [
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-sonlajtner-juraj",
+     "title": "Ing. arch. MgA. Juraj Sonlajtner"
+    },
+    {
+     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-oburka-jakub",
+     "title": "Ing. arch. Jakub Obůrka"
+    },
+    {
+     "title": "Marek Cehula"
+    }
+   ],
+   "collaborators": [],
+   "id": "6-cena",
+   "images": [
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/883135a3-e524-454a-b3ec-fa32b9d93fc1.jpeg",
+     "filename": "1.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/3fd201b8-0536-4a64-8c01-62660aad7d54.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/553968d4-6910-44f4-8e90-4854c0ee6fd2.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/7ae187a9-8507-489b-9726-5fd3bc43e54d.jpeg",
+       "height": 1360,
+       "width": 952
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/e2ac4c6f-aac2-40ad-a2a3-996d90b6c1df.jpeg",
+       "height": 1920,
+       "width": 1344
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/5934b552-0568-444c-b704-9faa14a10764.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/e3fa1225-1ebc-488a-8085-6acfe53ab97b.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/7a10cc39-d4c1-4b12-9c08-5d166660e159.jpeg",
+       "height": 768,
+       "width": 538
+      }
+     },
+     "size": 3729562,
+     "width": 3969
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/6fe5c7bb-3e04-4916-8a35-7baed57c0029.jpeg",
+     "filename": "2.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/eb866b40-1ffc-41c8-a45b-f525aedeb48c.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/27a98830-7ce8-45dc-a645-119887093e9c.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/a8490b14-9e7d-401f-8c08-0e5f2a7434fd.jpeg",
+       "height": 1360,
+       "width": 952
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/4543d849-0aa8-4314-ba4c-229af9470175.jpeg",
+       "height": 1920,
+       "width": 1344
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/1e9c6258-3c87-484d-afc9-58c5399c6386.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/60f187ff-4282-4a34-b8f5-6a6f47a66349.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/d0c60e42-0425-429b-853c-0f727ddb097a.jpeg",
+       "height": 768,
+       "width": 538
+      }
+     },
+     "size": 7296008,
+     "width": 3969
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/99bdb0d9-84b9-487f-af8f-5b698fc9850c.jpeg",
+     "filename": "3.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/fb484fb8-4881-47b1-9cb6-22c9c10b7a6b.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/5a04d458-9a18-4c1b-87ab-685637e71e8a.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/0bc33adc-e3b0-419f-bcda-1b6eccb4164b.jpeg",
+       "height": 1360,
+       "width": 952
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/d8e85f49-9321-432b-a833-7da8a5d862fd.jpeg",
+       "height": 1920,
+       "width": 1344
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/67cdb9a5-0c97-4304-9c45-db73bdfb1506.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/505e19f9-d427-4b59-bdc4-11663dddd513.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/7fe9840e-79bd-43f4-8da2-4011513a51b5.jpeg",
+       "height": 768,
+       "width": 538
+      }
+     },
+     "size": 4003766,
+     "width": 3969
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/4cba38d1-357f-478f-8252-3c7408b44008.jpeg",
+     "filename": "4.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/48c9f108-bf87-40ad-9eab-38e5bb6ee6e1.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/7fda180c-28a3-4e68-ac26-5449ce59a09c.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/ec397942-80c8-4617-8b21-8f7d4db58d79.jpeg",
+       "height": 1360,
+       "width": 952
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/a5c626d0-1b47-42b9-b023-864324aea1eb.jpeg",
+       "height": 1920,
+       "width": 1344
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/1442a260-3f75-40eb-a6a9-61990cff72db.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/fd5db25d-ef41-4a89-a127-1b29a6358e7f.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/55418b33-de44-445e-b485-d775b330f43d.jpeg",
+       "height": 768,
+       "width": 538
+      }
+     },
+     "size": 2406158,
+     "width": 3969
+    },
+    {
+     "content-type": "image/jpeg",
+     "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/af2c254d-c5d1-4937-aaf2-a7c990673e11.jpeg",
+     "filename": "5.jpg",
+     "height": 5669,
+     "scales": {
+      "thumb": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/e35c3360-117c-414c-894c-1a4d542ce54c.jpeg",
+       "height": 128,
+       "width": 90
+      },
+      "tile": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/79c674e8-5e48-49a2-9535-e81f267fa198.jpeg",
+       "height": 64,
+       "width": 45
+      },
+      "w1360": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/2847edf6-c59e-463b-9f01-62492d862840.jpeg",
+       "height": 1360,
+       "width": 952
+      },
+      "w1920": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/ba783cf6-5b36-4b3b-93d9-e3925144e43f.jpeg",
+       "height": 1920,
+       "width": 1344
+      },
+      "w2560": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/540d811b-e67f-4289-b514-70c473cfaf43.jpeg",
+       "height": 2560,
+       "width": 1792
+      },
+      "w400": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/d13a8570-c3e3-4c9b-b8ce-ccaff6049ca5.jpeg",
+       "height": 400,
+       "width": 280
+      },
+      "w768": {
+       "download": "https://www.cka.cz/souteze/databaze/voctarova-elsnicovo-namesti/6-cena/@@images/25d1409f-cb0d-41b1-a1a0-fda9524fda60.jpeg",
+       "height": 768,
+       "width": 538
+      }
+     },
+     "size": 2554164,
+     "width": 3969
+    }
+   ],
+   "parent": {},
+   "rating_jury": "Návrh studia CITY WORK ARCHITECTS prokazuje kvalitní analytickou přípravu a dobré porozumění širším souvislostem řešeného území. Pozitivně je hodnocen zejména vyvážený vztah mezi otevřeností areálu a kompaktností navržené zástavby, který umožňuje prostupnost území a současně vytváří základní rámec městských prostorů. Přínosné je rovněž objemové řešení, které ze všech předložených návrhů nejméně zatěžuje okolní zástavbu z hlediska oslunění a denního osvětlení.\r\nV architektonickém řešení však návrh nepůsobí dostatečně přesvědčivě. Nepodařilo se adekvátně reagovat na připomínky poroty z předchozí fáze soutěže, zejména ve vztahu k administrativní budově a jejímu začlenění do kontextu okolních staveb navržených Josefem Pleskotem. Navržené řešení nepřináší srozumitelnou odpověď na otázku vzájemného vztahu a architektonického dialogu těchto objektů.\r\nRozpačitě vyznívá také celkový výraz fasád, a to jak směrem do veřejného prostoru ulic, tak do vnitrobloku. Zejména vnitroblokové fasády s dominantním motivem rozměrných balkonů nepůsobí dostatečně kultivovaně a nepřispívají k vytvoření jednoznačné identity projektu.\r\nŘešení veřejných prostranství je jedním z hlavních slabých míst návrhu. Navržené prostředí nevytváří jasně artikulovaný a hierarchizovaný systém veřejných a poloveřejných prostorů, který by byl přínosný jak pro budoucí rezidenty, tak pro širší okolí. Jednotlivým prostorům chybí srozumitelné vymezení, odpovídající program i míra vybavenosti podporující jejich každodenní využívání.\r\nProblematické je především řešení vnitrobloku rezidenční části. Ten je koncipován spíše jako pohledový prostor, určený k vizuálnímu vnímání z okolních bytů, než jako plnohodnotně využitelný pobytový prostor. V důsledku absence jasně definovaných funkcí, pobytových ploch a prvků podporujících komunitní život zůstává jeho potenciál z velké části nevyužit a celek působí spíše jako dekorativní součást projektu.\r\nPrezentace návrhu byla založena převážně na verbálním výkladu, který však nebyl dostatečně podpořen grafickými podklady. Řada tvrzení tak zůstala bez jasné opory v prezentovaných materiálech, což ztížilo jejich ověření a celkově snížilo přesvědčivost návrhu.\r\nCelkově návrh nabízí racionální urbanistický základ, avšak v architektonickém a prostorovém řešení nepřináší dostatečně silnou a přesvědčivou odpověď na ambice zadání.",
+   "result_type": "100",
+   "reward": 350000,
+   "special_payments": null,
+   "title": "6. cena",
+   "winner": "City Work"
+  }
+ ],
  "jury": null,
  "jury_members_dependent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-hlavacek-petr",
-   "title": "Ing. arch. Petr Hlaváček"
+   "title": "Ondřej Buršík, za investora – místopředseda poroty"
   },
   {
-   "title": "Mgr. David Bouz"
+   "title": "Radomír Nepil, radní MČ Praha 8"
   },
   {
-   "title": "Mgr. Pavel Křeček"
+   "title": "Petr Štyler, za investora"
   }
  ],
  "jury_members_independent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-halir-adam",
-   "title": "Ing. arch. Adam Halíř"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/doc-ing-arch-kolarik-radek",
+   "title": "doc. Ing. arch. Radek Kolařík"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-zdebska-marketa",
-   "title": "MgA. Markéta Žáček Zdebská"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-forejtova-vlnasova-martina",
+   "title": "Ing. Martina Forejtová"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-fiser-michal",
-   "title": "Ing. arch. MgA. Michal Fišer"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-vacek-lukas",
+   "title": "Ing. arch. Lukáš Vacek, Ph.D."
   },
   {
-   "title": "Ing. arch. Filip Tittl"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-souckova-viktorie",
+   "title": "MgA. Viktorie Součková"
   }
  ],
  "jury_president": null,
- "jury_president_profile": null,
+ "jury_president_profile": {
+  "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/doc-ing-arch-kolarik-radek",
+  "@type": "cka.profile",
+  "contact_email": null,
+  "contact_phone": null,
+  "contact_phone_alt": null,
+  "description": "",
+  "position": null,
+  "review_state": "approved",
+  "title": "doc. Ing. arch. Radek Kolařík"
+ },
  "jury_substitutes_dependent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kolarikova-lada",
-   "title": "Ing. arch. Lada Kolaříková"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-herman-ivo",
+   "title": "Ing. arch. Ivo Herman"
   },
   {
-   "title": "Ing. Jitka Romanov"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-ales-dominik",
+   "title": "Ing. arch. Dominik Aleš"
+  },
+  {
+   "title": "Jiří Koch"
   }
  ],
  "jury_substitutes_independent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-stratil-bronislav",
-   "title": "MgA. Bronislav Stratil"
-  },
-  {
-   "title": "Ing. Milota Sidorová, Ph.D."
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-stara-martin",
+   "title": "Ing. arch. Martin Stára"
   }
  ],
  "language_text": null,
  "layout": "display",
  "location": {
-  "lat": 50.0846381,
-  "lng": 14.4726308
+  "lat": 50.1057372,
+  "lng": 14.4717108
  },
- "modified": "2026-12-07T14:30:21+00:00",
- "more_info_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001608",
+ "modified": "2026-12-07T15:00:12+00:00",
+ "more_info_url": "https://cceamoba.cz/souteze/voc",
  "more_information": null,
- "organizer": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno",
+ "organizer": "CCEA MOBA: Moba studio s.r.o. Turkmenská 1420/2, 101 00 Praha",
  "organizers": [
   {
-   "title": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno"
+   "title": "CCEA MOBA: Moba studio s.r.o. Turkmenská 1420/2, 101 00 Praha"
   }
  ],
  "parent": {
@@ -146,23 +1738,28 @@
  "participants": [],
  "participants_custom": null,
  "participation_requests_date": null,
- "price_total": null,
+ "price_total": 2900000,
  "processor_competitive_conditions_description": null,
  "processor_competitive_conditions_name": null,
  "publication_date": null,
  "related_city": null,
- "report": null,
- "results_publication_date": null,
+ "report": {
+  "content-type": "application/pdf",
+  "download": "https://www.cka.cz/++api++/souteze/databaze/voctarova-elsnicovo-namesti/@@download/report",
+  "filename": "VOC-ZPRAVA-REPORT_Redigováno.pdf",
+  "size": 2212952
+ },
+ "results_publication_date": "2026-12-02",
  "review_state": "published",
  "submission_deadline": null,
  "submit_questions_date": null,
- "submitted_proposals_number": null,
+ "submitted_proposals_number": 6,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmětem soutěže</strong> je urbanisticko-architektonický návrh konverze a dostavby areálu Nákladového nádraží Žižkov jako nemovité kulturní památky.</p>\n<p><strong>Urbanisticko-architektonická, otevřená, anonymní dvoufázová, projektová soutěž o návrh.</strong></p>\n<h3/>",
+  "data": "<p><strong>Předmětem soutěže</strong> byl návrh bloku mezi ulicemi Voctářova, Koželužská, Chocholouškova a Elsnicovo náměstí. Cílem bylo vytvořit kancelářské prostory a bydlení v této zajímavé lokalitě Palmovky s důrazem na citlivé začlenění do urbanistického kontextu, kvalitu přilehlých veřejných prostranství, podporu místní ekonomiky a kvalitních podmínek k životu.</p>\n<p><strong>Architektonicko-urbanistická soutěž s parametry soutěžního dialogu, neanonymní, vyzvaná, mezinárodní.</strong></p>",
   "encoding": "utf-8"
  },
- "title": "Konverze a dostavba Nákladového nádraží Žižkov",
+ "title": "Voctářova - Elsnicovo náměstí",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],
