@@ -9,8 +9,9 @@ Standard library only - no pip install needed.
 
 Sources (v0.1):
   1. TED Search API v3 (EU journal) - Czech above-threshold notices, keyless.
-  2. Contracting-authority profiles (experimental) - URLs listed in profily.txt,
+  2. Contracting-authority profiles - all ~5,800 profiles from ISVZ (profily_isvz.csv),
      queried via the mandatory machine-readable interface <profil>/XMLdataVZ.
+  3. ČKA competition database.  (Hlídač státu: archive only, disconnected.)
 
 Run:  python3 archiradar.py            (incremental)
       python3 archiradar.py --days 90  (re-fetch last 90 days)
@@ -906,83 +907,184 @@ def fetch_boards(since):
 
 
 # --------------------------------------------------------------------------
-# Source 2: contracting-authority profiles (experimental)
+# Source 2: contracting-authority profiles - XMLdataVZ (vyhláška 345/2023 Sb.)
+# Every profile (E-ZAK, NEN, Tender arena / eGORDION, eVEZA, ...) must answer
+# <profil>/XMLdataVZ?od=DDMMYYYY&do=DDMMYYYY with tenders changed in that window.
+# The list of profiles comes from ISVZ open data (profily_isvz.csv).
+# Profiles that ever had a tender in our field are read daily, the rest weekly.
 # --------------------------------------------------------------------------
+PROFILES_CSV = os.path.join(HERE, "profily_isvz.csv")
+PROFILE_BUDGET_S = 80 * 60          # stop starting new requests after this
+PROFILE_BACKFILL_DAYS = 45
+PROFILE_MAX_AGE_DAYS = 400          # tenders first published earlier are ignored
+HOST_LIMITS = {"nen.nipez.cz": 6, "tenderarena.cz": 4, "api.tenderarena.cz": 4}
+PROFILE_PROCEDURE = [  # (regex on de-accented 'druh_zadavaciho_postupu', tag)
+    (r"soutez o navrh", "Soutěž o návrh"), (r"soutezni dialog", "Soutěžní dialog"),
+    (r"otevren", "Otevřené řízení"), (r"uzsi", "Užší řízení"), (r"jednaci", "Jednací řízení"),
+    (r"zjednodusen\w* podlimit", "Zjednodušené podlimitní"), (r"maleho rozsahu|vzmr", "Malého rozsahu (VZMR)"),
+    (r"inovacni", "Inovační partnerství"),
+]
+
+
+def profile_list():
+    rows = []
+    with open(PROFILES_CSV, encoding="utf-8-sig") as f:
+        lines = f.read().splitlines()[1:]
+    for line in lines:
+        fl = line.split(";")  # names may contain ';' - profile from the left, counts from the right
+        if len(fl) < 8 or not fl[0].startswith("http"):
+            continue
+        rows.append({"profil": fl[0].strip(), "zadavatel": ";".join(fl[1:-6]).strip(), "ico": fl[-6].strip(),
+                     "v_oboru": int(fl[-2]) if fl[-2].isdigit() else 0})
+    return rows
+
+
+def profile_xml_url(base, od, do):
+    return base.rstrip("/") + f"/XMLdataVZ?od={od:%d%m%Y}&do={do:%d%m%Y}"
+
+
+def fetch_profile(row, od, do, sems, dead_hosts):
+    import threading  # noqa: F401
+    host = urllib.parse.urlsplit(row["profil"]).netloc.replace("www.", "")
+    if dead_hosts.get(host, 0) >= 15:
+        return row, "host", []
+    url = profile_xml_url(row["profil"], od, do)
+    sem = sems.setdefault(host, __import__("threading").BoundedSemaphore(HOST_LIMITS.get(host, 3)))
+    err = ""
+    for attempt in (1, 2):
+        with sem:
+            try:
+                st, raw = http(url, timeout=90)
+            except Exception as e:  # noqa: BLE001
+                st, raw, err = 0, b"", type(e).__name__
+        if st == 200:
+            dead_hosts[host] = 0
+            try:
+                return row, "ok", parse_profile_xml(raw, row)
+            except ET.ParseError:
+                return row, "xml", []
+        err = err or f"HTTP {st}"
+        if st in (400, 403, 404, 410):
+            break
+        time.sleep(5 * attempt)
+    dead_hosts[host] = dead_hosts.get(host, 0) + 1
+    return row, err, []
+
+
 def fetch_profiles(since):
-    if not os.path.exists(PROFILES):
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    if not os.path.exists(PROFILES_CSV):
+        log("Profily: chybí profily_isvz.csv")
         return []
-    urls = [l.strip() for l in open(PROFILES, encoding="utf-8") if l.strip() and not l.startswith("#")]
-    if not urls:
-        return []
-    od, do = since.strftime("%d%m%Y"), date.today().strftime("%d%m%Y")
-    items = []
-    for base in urls:
-        url = base.rstrip("/") + f"/XMLdataVZ?od={od}&do={do}"
-        try:
-            status, raw = http(url, timeout=45)
-        except Exception as e:  # noqa: BLE001
-            log(f"Profil {base}: chyba {e}")
-            continue
-        if status != 200:
-            log(f"Profil {base}: HTTP {status}")
-            continue
-        got = parse_profile_xml(raw, base)
-        log(f"Profil {base}: {len(got)} zakázek")
-        items += got
-        time.sleep(3)  # be polite
+    state = PROFILE_STATE["runs"]
+    today = date.today()
+    due = []
+    for row in profile_list():
+        last = state.get(row["profil"])
+        if row["v_oboru"] > 0:
+            ok = last is None or last < today.isoformat()
+        else:  # weekly, first pass spread over the week by a stable hash
+            ok = (last <= (today - timedelta(days=7)).isoformat()) if last else \
+                 (sum(row["profil"].encode()) % 7 == today.weekday())
+        if ok:
+            due.append(row)
+    due.sort(key=lambda r: -r["v_oboru"])  # most productive profiles first (matters if the budget runs out)
+    log(f"Profily: ke stažení {len(due)} profilů ({sum(1 for r in due if r['v_oboru'])} denních)")
+    sems, dead, stats, items = {}, {}, {}, []
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=32) as pool:
+        futs = []
+        for row in due:
+            last = state.get(row["profil"])
+            od = (date.fromisoformat(last) - timedelta(days=2)) if last else today - timedelta(days=PROFILE_BACKFILL_DAYS)
+            futs.append(pool.submit(lambda r=row, o=od: fetch_profile(r, o, today, sems, dead)
+                                    if time.time() - t0 < PROFILE_BUDGET_S else (r, "budget", [])))
+        for n, fut in enumerate(as_completed(futs), 1):
+            row, status, got = fut.result()
+            stats[status] = stats.get(status, 0) + 1
+            if status == "ok":
+                state[row["profil"]] = today.isoformat()
+                items += got
+            if n % 250 == 0:
+                progress(f"Profily: {n}/{len(due)}, {len(items)} zakázek, {time.time() - t0:.0f} s")
+    log("Profily: " + ", ".join(f"{k} {v}" for k, v in sorted(stats.items(), key=lambda x: -x[1]))
+        + f"; nedostupné servery: {', '.join(h for h, c in dead.items() if c >= 15) or '-'}")
     return items
 
 
-def parse_profile_xml(raw, base):
-    try:
-        root = ET.fromstring(raw)
-    except ET.ParseError as e:
-        log(f"Profil {base}: neplatné XML ({e})")
-        return []
+PROFILE_STATE = {"runs": {}}
 
-    def local(tag):
-        return tag.split("}")[-1].lower()
 
-    buyer = ""
-    for el in root.iter():
-        if local(el.tag) in ("nazev_zadavatele", "nazevzadavatele") and el.text:
-            buyer = el.text.strip()
-            break
+def parse_profile_xml(raw, row):
+    root = ET.fromstring(raw)
+    for el in root.iter():  # drop namespaces
+        if "}" in el.tag:
+            el.tag = el.tag.split("}", 1)[1]
+    base = row["profil"]
+    buyer = (root.findtext("zadavatel/nazev_zadavatele") or row.get("zadavatel") or "").strip()
+    ico = (root.findtext("zadavatel/ico_zadavatele") or row.get("ico") or "").strip()
+    parts = urllib.parse.urlsplit(base)
+    host = parts.scheme + "://" + parts.netloc
+    cut = (date.today() - timedelta(days=PROFILE_MAX_AGE_DAYS)).isoformat()
     out = []
-    for el in root.iter():
-        if local(el.tag) not in ("zakazka", "vz", "verejna_zakazka"):
+    for z in root.iter("zakazka"):
+        def t(path):
+            return (z.findtext(path) or "").strip()
+        title = t("nazev_vz")
+        oid = t("id_objektu")
+        if not title or not oid:
             continue
-        fields = {}
-        cpvs = set()
-        for ch in el.iter():
-            t, v = local(ch.tag), (ch.text or "").strip()
-            if not v:
-                continue
-            fields.setdefault(t, v)
-            cpvs.update(re.findall(r"\b\d{8}\b", v) if "cpv" in t else [])
-        title = next((v for k, v in fields.items() if k.startswith("nazev") and "zadavatel" not in k), "")
-        if not title:
+        postupy = z.findall("casti_vz/cast_zakazky/zadavaci_postup_casti") + z.findall("zadavaci_postupy/zadavaci_postup")
+        published, deadline, states, druh, cpvs, docs = "", "", [], "", set(), []
+        for pp in postupy:
+            d = iso_date(pp.findtext("datum_uverejneni") or "")
+            published = min(filter(None, [published, d])) if (published or d) else ""
+            for l in pp.findall("lhuty_zadavaciho_postupu/lhuta"):
+                if re.search(r"podani|nabid|zadost|navrh", norm(l.findtext("druh_lhuty") or "")):
+                    deadline = max(deadline, iso_date(l.findtext("datum_konce_lhuty") or ""))
+            s = norm(pp.findtext("stav_zadavaciho_postupu") or "")
+            if s:
+                states.append(s)
+            if pp.findtext("datum_zruseni_rizeni"):
+                states.append("zrusen")
+            druh = druh or (pp.findtext("druh_zadavaciho_postupu") or "").strip()
+            docs += [iso_date(x.text or "") for x in pp.iter("cas_vlozeni_na_profil") if x.text]
+        if not published and docs:
+            published = min(d for d in docs if d)
+        if published and published < cut:
             continue
-        kod = next((v for k, v in fields.items() if k.startswith("kod") and "cpv" not in k), title)
-        item = {
-            "id": "prof-" + norm(base + kod)[-120:],
+        for c in [t("hlavni_cpv")] + [x.text or "" for x in z.iter() if "cpv" in x.tag]:
+            cpvs.update(c2 for c2 in re.findall(r"\d{8}", c) if c2 != "00000000")
+        if states and all("zrus" in s for s in states):
+            kind = "zrušeno"
+        elif states and all(re.search(r"dokoncen|zadan|ukoncen|uzavren|zrus", s) for s in states):
+            kind = "výsledek"
+        else:
+            kind = "výzva"
+        proc_tag = next((tg for rx, tg in PROFILE_PROCEDURE if re.search(rx, norm(druh))), "")
+        # direct link to the tender detail
+        direct = base
+        m = re.fullmatch(r"VZ-?(\d+)", oid)
+        if "nen.nipez.cz" in host:
+            direct = "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/" + oid.replace("/", "-")
+        elif m and not re.search(r"tenderarena|egordion", host):
+            direct = f"{host}/contract_display_{m.group(1)}.html"  # E-ZAK
+        out.append({
+            "id": "prof-" + norm(parts.netloc + "|" + (ico or base) + "|" + oid)[-160:],
             "source": "Profil zadavatele",
+            "kind": kind,
+            "notice_type": ", ".join(sorted(set(states))),
+            "category": t("rezim_vz"),
             "title": title,
-            "description": next((v for k, v in fields.items() if "popis" in k or "predmet" in k), "")[:600],
-            "buyer": buyer,
-            "place": "", "region": "",
+            "description": t("predmet_vz")[:600],
+            "buyer": buyer, "ico": ico, "place": "", "region": "",
             "cpv": sorted(cpvs),
-            "published": iso_date(next((v for k, v in fields.items() if "uverejn" in k or "zahajeni" in k), "")),
-            "deadline": iso_date(next((v for k, v in fields.items() if "lhut" in k or "podani" in k), "")),
-            "value": next((v for k, v in fields.items() if "hodnot" in k or "cena" in k), ""),
+            "published": published, "deadline": deadline,
+            "value": t("predpokladana_hodnota") or t("predpokladana_hodnota_bez_dph"),
             "currency": "CZK",
-            "procedure": next((v for k, v in fields.items() if "druh" in k or "rezim" in k or "postup" in k), ""),
-            "procedure_tag": "",
-            "criteria": "",
-            "url": next((v for k, v in fields.items() if v.startswith("http")), base),
-        }
-        if True:  # no input filtering - everything is filtered in the app
-            out.append(item)
+            "procedure": druh, "procedure_tag": proc_tag, "criteria": "",
+            "url": base, "direct_url": direct,
+        })
     return out
 
 
@@ -1028,7 +1130,10 @@ def run(days=None):
             del store["items"][k]
     # "Úřední desky" (fetch_boards) disabled 2026-11-19: diagnostics over 529 boards / 90 days found
     # no tenders in our field. Add ("Úřední desky", fetch_boards) back here to re-enable.
-    sources = (("TED", fetch_ted), ("Hlídač státu", fetch_hlidac), ("ČKA", fetch_cka), ("Profily", fetch_profiles))
+    # Hlídač státu disconnected 2026-12-07: free API quota exhausted; profiles (XMLdataVZ) cover the same
+    # tenders directly. Stored Hlídač records stay in the database. Re-add ("Hlídač státu", fetch_hlidac) to use it.
+    PROFILE_STATE["runs"] = store.setdefault("profile_runs", {})
+    sources = (("TED", fetch_ted), ("ČKA", fetch_cka), ("Profily", fetch_profiles))
     for name, fn in sources:
         # a source that never succeeded starts with a 45-day backfill
         src_since = since if (name in runs or days is not None) else date.today() - timedelta(days=45)
@@ -1091,7 +1196,7 @@ def run(days=None):
 
     # the same tender can come from several sources (and TED has both the call and the result
     # notice) - merge them: richest record first, latest status, every source link, best direct link
-    prio = {"ČKA": 0, "TED": 1, "Hlídač státu": 2}
+    prio = {"ČKA": 0, "TED": 1, "Profil zadavatele": 2, "Hlídač státu": 3}
     status_rank = {"výzva": 0, "předběžné": 0, "výsledek": 1, "zrušeno": 2}
     groups, order = {}, []
     for i in sorted(store["items"].values(), key=lambda x: (prio.get(x["source"], 9), status_rank.get(x["kind"], 0))):
@@ -1115,7 +1220,10 @@ def run(days=None):
             if i.get("url") and all(l["url"] != i["url"] for l in links):
                 label = i["source"] + {"výsledek": " · výsledek", "zrušeno": " · zrušení"}.get(i["kind"], "")
                 links.append({"label": label, "url": i["url"]})
-            direct = direct or i.get("direct_url", "")
+            if i["source"] == "Profil zadavatele" and i.get("direct_url"):
+                direct = i["direct_url"]  # the buyer's own tender page wins
+            elif not any(x["source"] == "Profil zadavatele" for x in grp):
+                direct = direct or i.get("direct_url", "")
             if status_rank.get(i["kind"], 0) > status_rank.get(m["kind"], 0):
                 m["kind"] = i["kind"]
             m["deadline"] = m.get("deadline") or i.get("deadline", "")
