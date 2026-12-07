@@ -918,7 +918,8 @@ PROFILES_CSV = os.path.join(HERE, "profily_isvz.csv")
 PROFILE_BUDGET_S = 80 * 60          # stop starting new requests after this
 PROFILE_BACKFILL_DAYS = 45
 PROFILE_MAX_AGE_DAYS = 400          # tenders first published earlier are ignored
-HOST_LIMITS = {"nen.nipez.cz": 6, "tenderarena": 2}  # Tender arena + eGORDION share one backend and rate-limit (429)
+HOST_LIMITS = {"nen.nipez.cz": 6, "tenderarena": 1}  # Tender arena + eGORDION share one backend and rate-limit (429)
+TA_PACE = {"delay": 2.0}  # seconds between Tender arena requests; grows on 429, shrinks on success
 PROFILE_PROCEDURE = [  # (regex on de-accented 'druh_zadavaciho_postupu', tag)
     (r"soutez o navrh", "Soutěž o návrh"), (r"soutezni dialog", "Soutěžní dialog"),
     (r"otevren", "Otevřené řízení"), (r"uzsi", "Užší řízení"), (r"jednaci", "Jednací řízení"),
@@ -961,7 +962,11 @@ def fetch_profile(row, od, do, sems, dead_hosts):
             except Exception as e:  # noqa: BLE001
                 st, raw, err = 0, b"", type(e).__name__
             if host == "tenderarena":
-                time.sleep(1)  # stay under their rate limit
+                if st == 429:
+                    TA_PACE["delay"] = min(TA_PACE["delay"] * 1.5, 30)
+                elif 200 <= st < 300:
+                    TA_PACE["delay"] = max(TA_PACE["delay"] * 0.97, 1.0)
+                time.sleep(TA_PACE["delay"])  # one request at a time, adaptive pace
         if 200 <= st < 300:
             dead_hosts[host] = 0
             try:
@@ -970,7 +975,8 @@ def fetch_profile(row, od, do, sems, dead_hosts):
                 return row, "xml", []
         err = f"HTTP {st}" if st else err
         if st == 429:  # rate limited - back off, but it is not a dead server
-            time.sleep(20 * attempt)
+            if host != "tenderarena":
+                time.sleep(20 * attempt)
             continue
         if st in (400, 401, 403, 404, 410) or attempt >= 2:
             break
@@ -1001,23 +1007,49 @@ def fetch_profiles(since):
     log(f"Profily: ke stažení {len(due)} profilů ({sum(1 for r in due if r['v_oboru'])} denních)")
     sems, dead, stats, items = {}, {}, {}, []
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=32) as pool:
-        futs = []
-        for row in due:
-            last = state.get(row["profil"])
-            od = (date.fromisoformat(last) - timedelta(days=2)) if last else today - timedelta(days=PROFILE_BACKFILL_DAYS)
-            futs.append(pool.submit(lambda r=row, o=od: fetch_profile(r, o, today, sems, dead)
-                                    if time.time() - t0 < PROFILE_BUDGET_S else (r, "budget", [])))
-        for n, fut in enumerate(as_completed(futs), 1):
-            row, status, got = fut.result()
+
+    def lane_key(row):
+        h = urllib.parse.urlsplit(row["profil"]).netloc.replace("www.", "")
+        return "tenderarena" if re.search(r"tenderarena|egordion", h) else h
+
+    def one(row):
+        if time.time() - t0 > PROFILE_BUDGET_S:
+            return row, "budget", []
+        last = state.get(row["profil"])
+        od = (date.fromisoformat(last) - timedelta(days=2)) if last else today - timedelta(days=PROFILE_BACKFILL_DAYS)
+        return fetch_profile(row, od, today, sems, dead)
+
+    def lane(rows):  # big hosts get dedicated sequential lanes, so they never block the shared pool
+        return [one(r) for r in rows]
+
+    lanes, shared = [], []
+    for key in ("nen.nipez.cz", "tenderarena"):
+        rows = [r for r in due if lane_key(r) == key]
+        k = HOST_LIMITS[key]
+        lanes += [rows[i::k] for i in range(k) if rows[i::k]]
+    shared = [r for r in due if lane_key(r) not in HOST_LIMITS]
+    done = 0
+
+    def collect(results):
+        nonlocal done
+        for row, status, got in results:
+            done += 1
             stats[status] = stats.get(status, 0) + 1
             if status == "ok":
                 state[row["profil"]] = today.isoformat()
-                items += got
-            if n % 250 == 0:
-                progress(f"Profily: {n}/{len(due)}, {len(items)} zakázek, {time.time() - t0:.0f} s")
+                items.extend(got)
+            if done % 250 == 0:
+                progress(f"Profily: {done}/{len(due)}, {len(items)} zakázek, {time.time() - t0:.0f} s")
+
+    with ThreadPoolExecutor(max_workers=len(lanes) + 20) as pool:
+        lane_futs = [pool.submit(lane, rows) for rows in lanes]
+        for fut in as_completed([pool.submit(one, r) for r in shared]):
+            collect([fut.result()])
+        for fut in as_completed(lane_futs):
+            collect(fut.result())
     log("Profily: " + ", ".join(f"{k} {v}" for k, v in sorted(stats.items(), key=lambda x: -x[1]))
-        + f"; nedostupné servery: {', '.join(h for h, c in dead.items() if c >= 15) or '-'}")
+        + f"; nedostupné servery: {', '.join(h for h, c in dead.items() if c >= 15) or '-'}"
+        + f"; tempo Tender arena {TA_PACE['delay']:.1f} s")
     return items
 
 
