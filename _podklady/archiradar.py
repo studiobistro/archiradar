@@ -936,9 +936,18 @@ def profile_list():
         fl = line.split(";")  # names may contain ';' - profile from the left, counts from the right
         if len(fl) < 8 or not fl[0].startswith("http"):
             continue
-        rows.append({"profil": fl[0].strip(), "zadavatel": ";".join(fl[1:-6]).strip(), "ico": fl[-6].strip(),
+        url = fl[0].strip()
+        m = re.search(r"nen\.nipez\.cz/(?:.*/)?([A-Za-z0-9_.-]+)/?$", url)
+        if m and "nen.nipez.cz" in url:  # NEN profile pages come in several spellings
+            url = "https://nen.nipez.cz/profil/" + m.group(1)
+        rows.append({"profil": url, "zadavatel": ";".join(fl[1:-6]).strip(), "ico": fl[-6].strip(),
                      "v_oboru": int(fl[-2]) if fl[-2].isdigit() else 0})
-    return rows
+    best = {}
+    for r in rows:  # one row per profile URL (case-insensitive), keep the most relevant counts
+        k = r["profil"].lower().rstrip("/")
+        if k not in best or r["v_oboru"] > best[k]["v_oboru"]:
+            best[k] = r
+    return list(best.values())
 
 
 def profile_xml_url(base, od, do):
@@ -958,7 +967,7 @@ def fetch_profile(row, od, do, sems, dead_hosts):
     for attempt in range(1, 5):
         with sem:
             try:
-                st, raw = http(url, timeout=90)
+                st, raw = http(url, timeout=180 if host == "nen.nipez.cz" else 90)
             except Exception as e:  # noqa: BLE001
                 st, raw, err = 0, b"", type(e).__name__
             if host == "tenderarena":
@@ -974,6 +983,11 @@ def fetch_profile(row, od, do, sems, dead_hosts):
             except ET.ParseError:
                 return row, "xml", []
         err = f"HTTP {st}" if st else err
+        if st == 400 and host != "tenderarena" and "nen.nipez" not in host and "profile_display" not in row["profil"]:
+            got = ezak_subprofiles(row, od, do)  # E-ZAK with several profiles answers 400 on its root
+            if got is not None:
+                dead_hosts[host] = 0
+                return row, "ok", got
         if st == 429:  # rate limited - back off, but it is not a dead server
             if host != "tenderarena":
                 time.sleep(20 * attempt)
@@ -984,6 +998,29 @@ def fetch_profile(row, od, do, sems, dead_hosts):
     if st != 429 and st not in (400, 401, 403, 404, 410):
         dead_hosts[host] = dead_hosts.get(host, 0) + 1
     return row, err, []
+
+
+def ezak_subprofiles(row, od, do):
+    """E-ZAK root with several buyer profiles: list them on profile_index.html and read each."""
+    parts = urllib.parse.urlsplit(row["profil"])
+    host = parts.scheme + "://" + parts.netloc
+    st, raw = http(host + "/profile_index.html", timeout=60)
+    if st != 200:
+        return None
+    ids = list(dict.fromkeys(re.findall(r"profile_display_(\d+)\.html", raw.decode("utf-8", "replace"))))[:60]
+    if not ids:
+        return None
+    out = []
+    for i in ids:
+        sub = dict(row, profil=f"{host}/profile_display_{i}.html", zadavatel="", ico="")
+        st, raw = http(profile_xml_url(sub["profil"], od, do), timeout=90)
+        if st == 200:
+            try:
+                out += parse_profile_xml(raw, sub)
+            except ET.ParseError:
+                pass
+        time.sleep(0.5)
+    return out
 
 
 def fetch_profiles(since):
