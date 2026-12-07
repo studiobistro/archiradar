@@ -488,6 +488,10 @@ def hlidac_token():
     return open(HLIDAC_TOKEN_FILE, encoding="utf-8").read().strip()
 
 
+class HlidacQuota(Exception):
+    """Hlídač státu API quota exhausted (HTTP 429)."""
+
+
 def hlidac_query(token, base, start, end, label):
     """All results of one query in [start, end]; splits the date range when it exceeds the 5 000 cap."""
     params = dict(base, zverejnenoOd=start.isoformat(), zverejnenoDo=end.isoformat(), razeni=1)
@@ -496,6 +500,8 @@ def hlidac_query(token, base, start, end, label):
         params["strana"] = page
         st, raw = http_hlidac(HLIDAC_SEARCH + "?" + urllib.parse.urlencode(params), token)
         time.sleep(0.55)  # API limit: 2 requests / s
+        if st == 429:
+            raise HlidacQuota(raw.decode("utf-8", "replace")[:200])
         if st != 200:
             log(f"Hlídač {label}: HTTP {st}: {raw[:300]!r}")
             return out
@@ -521,9 +527,13 @@ def fetch_hlidac(since, first_run=False):
     today = date.today()
     raw_items = {}
     queries = [({"cpv": ",".join(KEEP_CPV_PREFIXES)}, "CPV")] + [({"dotaz": w}, w) for w in HLIDAC_WORDS]
-    for base, label in queries:
-        for r in hlidac_query(token, base, since, today, label):
-            raw_items[str(g(r, "id", default=""))] = r
+    try:
+        for base, label in queries:
+            for r in hlidac_query(token, base, since, today, label):
+                raw_items[str(g(r, "id", default=""))] = r
+    except HlidacQuota as e:
+        log(f"Hlídač: vyčerpaný limit API, končím - {e}")
+        return [hlidac_item(r) for r in raw_items.values()]
     # status changes (results, cancellations) of tenders we already know
     if not first_run:
         params = {"zmenaOd": (today - timedelta(days=2)).isoformat(), "razeni": 10,
