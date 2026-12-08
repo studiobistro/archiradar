@@ -995,7 +995,9 @@ def fetch_profile(row, od, do, sems, dead_hosts):
             try:
                 return row, "ok", parse_profile_xml(raw, row)
             except ET.ParseError:
-                return row, "xml", []
+                # E-ZAK answers 212 + a note when the buyer has no VVZ profile number: read its HTML list instead
+                got = ezak_html(row) if host != "tenderarena" and "nen.nipez" not in host else None
+                return (row, "ok", got) if got is not None else (row, "xml", [])
         err = f"HTTP {st}" if st else err
         if st == 400 and host != "tenderarena" and "nen.nipez" not in host and "profile_display" not in row["profil"]:
             got = ezak_subprofiles(row, od, do)  # E-ZAK with several profiles answers 400 on its root
@@ -1012,6 +1014,48 @@ def fetch_profile(row, od, do, sems, dead_hosts):
     if st != 429 and st not in (400, 401, 403, 404, 410):
         dead_hosts[host] = dead_hosts.get(host, 0) + 1
     return row, err, []
+
+
+def ezak_html(row):
+    """Fallback for E-ZAK profiles without XMLdataVZ: newest 15 tenders from the profile's HTML page."""
+    parts = urllib.parse.urlsplit(row["profil"])
+    host = parts.scheme + "://" + parts.netloc
+    page = row["profil"] if "profile_display" in row["profil"] else host + "/contract_index.html"
+    st, raw = http(page + ("&" if "?" in page else "?") + "orderby=date_start&direction=desc", timeout=60)
+    if st != 200:
+        return None
+    text = raw.decode("utf-8", "replace")
+    if "contract_display_" not in text:
+        return None
+    cut = (date.today() - timedelta(days=PROFILE_MAX_AGE_DAYS)).isoformat()
+    out = []
+    for chunk in text.split("row-separator-top")[1:]:
+        m = re.search(r'contract_display_(\d+)\.html"[^>]*>\s*(.*?)\s*</a>', chunk, re.S)
+        if not m:
+            continue
+        cid, title = m.group(1), html.unescape(re.sub(r"<[^>]+>|\s+", " ", m.group(2))).strip()
+        bm = re.search(r'class="sub-name".*?<a[^>]*>(.*?)</a>', chunk, re.S)
+        buyer = html.unescape(bm.group(1)).strip() if bm else row.get("zadavatel", "")
+        tds = [html.unescape(re.sub(r"<[^>]+>|\s+", " ", t)).strip()
+               for t in re.findall(r"<td(?![^>]*colspan)[^>]*>(.*?)</td>", chunk, re.S)][:4]
+        rezim, faze, start, lhuta = (tds + ["", "", "", ""])[:4]
+        def d(x):
+            mm = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", x)
+            return f"{mm.group(3)}-{mm.group(2)}-{mm.group(1)}" if mm else ""
+        published = d(start)
+        if published and published < cut:
+            continue
+        f = norm(faze)
+        kind = "zrušeno" if "zrus" in f else "výsledek" if re.search(r"zadan|ukoncen|uzavren|vyhodnocen", f) else "výzva"
+        out.append({
+            "id": "prof-" + norm(parts.netloc + "|" + (row.get("ico") or row["profil"]) + "|VZ-" + cid)[-160:],
+            "source": "Profil zadavatele", "kind": kind, "notice_type": faze, "category": rezim,
+            "title": title, "description": "", "buyer": buyer, "ico": row.get("ico", ""),
+            "place": "", "region": "", "cpv": [], "published": published, "deadline": d(lhuta),
+            "value": "", "currency": "CZK", "procedure": "", "procedure_tag": "", "criteria": "",
+            "url": row["profil"], "direct_url": f"{host}/contract_display_{cid}.html", "oid": "VZ-" + cid,
+        })
+    return out
 
 
 def ezak_subprofiles(row, od, do):
