@@ -916,7 +916,7 @@ def fetch_boards(since):
 # --------------------------------------------------------------------------
 PROFILES_CSV = os.path.join(HERE, "profily_isvz.csv")
 PROFILE_BUDGET_S = 80 * 60          # stop starting new requests after this
-PROFILE_BACKFILL_DAYS = 45
+PROFILE_BACKFILL_DAYS = 14
 PROFILE_MAX_AGE_DAYS = 400          # tenders first published earlier are ignored
 HOST_LIMITS = {"nen.nipez.cz": 6, "tenderarena": 1}  # Tender arena + eGORDION share one backend and rate-limit (429)
 TA_PACE = {"delay": 2.0}  # seconds between Tender arena requests; grows on 429, shrinks on success
