@@ -293,6 +293,11 @@ def tag(item):
     for c in cpvs:
         if c[:2] in CPV_DIV:
             tags.add("Oblast:" + CPV_DIV[c[:2]])
+    # design work is often filed under a construction or empty CPV - tag it by its wording too
+    if re.search(r"architekt|urbanis|uzemni (plan|studi)|regulacni plan|krajinar|soutez\w* o navrh|projektov\w* dokumentac"
+                 r"|\bpd\b|\bdsp\b|\bdps\b|\bdusp?\b|\bdpz\b|zpracovani (studie|dokumentace|projektu)|\bstudie\b|autorsk\w* dozor"
+                 r"|technick\w* dozor|\btds\b|projektant", norm(item.get("title", ""))):
+        tags.add("Oblast:Architektonické a inženýrské služby")
     if not any(t.startswith("Oblast:") for t in tags):
         tags.add("Oblast:Neuvedeno")
     tags.update(item.get("extra_tags", []))
@@ -1291,9 +1296,14 @@ def main():
     if "--server" in sys.argv:
         return serve()
     days = None
+    if "--offline" in sys.argv:  # no downloads: re-tag and re-export the stored data (after rule changes)
+        OFFLINE[0] = True
     if "--days" in sys.argv:
         days = int(sys.argv[sys.argv.index("--days") + 1])
     run(days)
+
+
+OFFLINE = [False]
 
 
 def run(days=None):
@@ -1328,6 +1338,8 @@ def run(days=None):
     PROFILE_STATE["runs"] = store.setdefault("profile_runs", {})
     TA_IDS.update(store.setdefault("ta_ids", {}))
     sources = (("TED", fetch_ted), ("ČKA", fetch_cka), ("Tender arena", fetch_ta_search), ("Profily", fetch_profiles))
+    if OFFLINE[0]:
+        sources = ()
     for name, fn in sources:
         # a source that never succeeded starts with a 45-day backfill
         src_since = since if (name in runs or days is not None) else date.today() - timedelta(days=45)
@@ -1388,7 +1400,10 @@ def run(days=None):
         if not old:
             added += 1
         store["items"][it["id"]] = it
-    store["last_run"] = datetime.now().astimezone().isoformat(timespec="seconds")  # with UTC offset
+    for it in store["items"].values():  # re-tag everything, so rule changes apply to older records too
+        tag(it)
+    if not OFFLINE[0]:
+        store["last_run"] = datetime.now().astimezone().isoformat(timespec="seconds")  # with UTC offset
 
     with open(STORE, "w", encoding="utf-8") as f:
         json.dump(store, f, ensure_ascii=False, separators=(",", ":"))

@@ -59,6 +59,9 @@
   .deadline b { display: block; font-weight: 400; color: var(--ink); font-size: 15px; }
   .deadline.soon b { color: var(--coral); }
   .deadline.past b { color: var(--mute); text-decoration: line-through; }
+  .deadline.prep b { color: var(--coral); }
+  .prep-badge { display: inline-block; margin-bottom: 6px; padding: 2px 10px; border-radius: 999px;
+    background: var(--coral); color: #fff; font-size: 12px; font-weight: 500; letter-spacing: .02em; }
   li.more { list-style: none; padding: 28px 0; text-align: center; }
   li.more button { all: unset; cursor: pointer; font-size: 14px; color: var(--ikb); padding: 10px 18px; border: 1px solid var(--line); border-radius: 99px; }
   li.more button:hover { border-color: var(--ikb); }
@@ -162,9 +165,9 @@
   "use strict";
   const DATA = window.ARCHIRADAR_DATA || { items: [], updated: null };
   const GROUP_ORDER = ["Stav", "Oblast", "Obor", "Výstup", "Řízení", "Hodnocení", "Stavba", "Kraj", "Zdroj"];
-  const KEY = "archiradar.v3";
-  // first visit: show open tenders (the source filter already keeps only our field)
-  const DEFAULT_TAGS = ["Stav:Otevřená"];
+  const KEY = "archiradar.v4";
+  // defaults: open tenders + competitions in preparation, architectural & engineering services
+  const DEFAULT_TAGS = ["Stav:Otevřená", "Stav:V přípravě", "Oblast:Architektonické a inženýrské služby"];
   const PAGE = 200;
 
   // ---- persistence (localStorage; works for file:// in Chrome & Safari) ----
@@ -173,11 +176,10 @@
     set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} }
   };
   let saved = store.get();
-  if (!saved.tags) {  // migrate from older versions (drop the old default "Oblast" filter) + add defaults
+  if (!saved.tags) {  // migrate from older versions: keep the user's filters, add the new defaults
     let old = {};
-    try { old = JSON.parse(localStorage.getItem("archiradar.v2")) || JSON.parse(localStorage.getItem("archiradar.v1")) || {}; } catch (e) {}
-    const keep = (old.tags || []).filter(t => t !== "Oblast:Architektonické a inženýrské služby");
-    saved = { tags: [...new Set([...keep, ...DEFAULT_TAGS])], q: old.q || "", lastVisit: old.lastVisit || null };
+    try { old = JSON.parse(localStorage.getItem("archiradar.v3")) || JSON.parse(localStorage.getItem("archiradar.v2")) || {}; } catch (e) {}
+    saved = { tags: [...new Set([...(old.tags || []), ...DEFAULT_TAGS])], q: old.q || "", lastVisit: old.lastVisit || null };
   }
   const state = {
     tags: new Set(saved.tags || []),
@@ -196,8 +198,9 @@
     if (it.criteria === "cena") tags.push("Hodnocení:Jen cena");
     if (it.source) tags.push("Zdroj:" + it.source);
     const deadline = it.deadline ? new Date(it.deadline + "T23:59:00") : null;
+    const prep = it.procedure_tag === "Připravovaná soutěž";
     tags.push("Stav:" + (it.kind === "výsledek" ? "Zadaná / ukončená" : it.kind === "zrušeno" ? "Zrušená"
-      : deadline && deadline < today ? "Lhůta uplynula" : "Otevřená"));
+      : prep ? "V přípravě" : deadline && deadline < today ? "Lhůta uplynula" : "Otevřená"));
     return Object.assign({}, it, {
       _tags: tags,
       _set: new Set(tags),
@@ -255,7 +258,11 @@
     const more = shown.length - state.limit;
     $("list").innerHTML = shown.slice(0, state.limit).map(it => {
       let dl = "", cls = "";
-      if (it.kind === "výsledek" || it.kind === "zrušeno") {
+      const prep = it._set.has("Stav:V přípravě");
+      if (prep) {
+        cls = "prep";
+        dl = `<b>v přípravě</b>${it._deadline ? "odhad " + fmtShort(it.deadline) : "termín zatím není"}`;
+      } else if (it.kind === "výsledek" || it.kind === "zrušeno") {
         cls = "past";
         dl = `<b>${it.kind === "zrušeno" ? "zrušeno" : "zadáno"}</b>`;
       } else if (it._deadline) {
@@ -269,6 +276,7 @@
       return `<li class="item">
         <div class="date">${isNew ? '<span class="new" title="nové od poslední návštěvy"></span>' : ""}${fmt(it.published || it.first_seen)}</div>
         <div>
+          ${prep ? '<span class="prep-badge">Soutěž v přípravě - zatím nevyhlášená</span>' : ""}
           <a class="title" href="${esc(it.href || it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
           ${it.category ? `<div class="cat">${it.source === "TED" ? "Česko – " : ""}${esc(it.category)}</div>` : ""}
           <div class="buyer">${where}</div>
