@@ -6672,5 +6672,580 @@
   "kraj": "Ústecký",
   "obec": "Ústí nad Labem",
   "nazev": "SPZ Triangle, příspěvková organizace"
+ },
+ "00020478": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Ministerstvo zemědělství"
+ },
+ "00023761": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Endokrinologický ústav"
+ },
+ "00052981": {
+  "kraj": "Královéhradecký",
+  "obec": "Dvůr Králové nad Labem",
+  "nazev": "Technické služby města Dvora Králové nad Labem"
+ },
+ "00063703": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Městská část Praha 6"
+ },
+ "00064297": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Městská divadla pražská"
+ },
+ "00081221": {
+  "kraj": "Ústecký",
+  "obec": "Teplice",
+  "nazev": "Dům kultury Teplice"
+ },
+ "00226637": {
+  "kraj": "Jihomoravský",
+  "obec": "Hodonín",
+  "nazev": "Nemocnice TGM Hodonín, příspěvková organizace"
+ },
+ "00231304": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Městská část Praha 19"
+ },
+ "00231584": {
+  "kraj": "Středočeský",
+  "obec": "Čerčany",
+  "nazev": "Obec Čerčany"
+ },
+ "00232122": {
+  "kraj": "Středočeský",
+  "obec": "Lešany",
+  "nazev": "Obec Lešany"
+ },
+ "00234770": {
+  "kraj": "Středočeský",
+  "obec": "Pavlov",
+  "nazev": "Obec Pavlov"
+ },
+ "00235334": {
+  "kraj": "Středočeský",
+  "obec": "Český Brod",
+  "nazev": "Město Český Brod"
+ },
+ "00235440": {
+  "kraj": "Středočeský",
+  "obec": "Kolín",
+  "nazev": "Město Kolín"
+ },
+ "00241181": {
+  "kraj": "Středočeský",
+  "obec": "Dobřichovice",
+  "nazev": "Město Dobřichovice"
+ },
+ "00241695": {
+  "kraj": "Středočeský",
+  "obec": "Středokluky",
+  "nazev": "Obec Středokluky"
+ },
+ "00244023": {
+  "kraj": "Středočeský",
+  "obec": "Lubná",
+  "nazev": "Obec Lubná"
+ },
+ "00245666": {
+  "kraj": "Jihočeský",
+  "obec": "Všemyslice",
+  "nazev": "Obec Všemyslice"
+ },
+ "00256650": {
+  "kraj": "Plzeňský",
+  "obec": "Chlumčany",
+  "nazev": "Obec Chlumčany"
+ },
+ "00258474": {
+  "kraj": "Plzeňský",
+  "obec": "Vejprnice",
+  "nazev": "Obec Vejprnice"
+ },
+ "00258491": {
+  "kraj": "Plzeňský",
+  "obec": "Vochov",
+  "nazev": "Obec Vochov"
+ },
+ "00261220": {
+  "kraj": "Ústecký",
+  "obec": "Česká Kamenice",
+  "nazev": "Město Česká Kamenice"
+ },
+ "00262790": {
+  "kraj": "Liberecký",
+  "obec": "Habartice",
+  "nazev": "Obec Habartice"
+ },
+ "00266256": {
+  "kraj": "Ústecký",
+  "obec": "Bystřany",
+  "nazev": "Obec Bystřany"
+ },
+ "00266337": {
+  "kraj": "Ústecký",
+  "obec": "Hrob",
+  "nazev": "Město Hrob"
+ },
+ "00267449": {
+  "kraj": "Vysočina",
+  "obec": "Havlíčkův Brod",
+  "nazev": "Město Havlíčkův Brod"
+ },
+ "00270997": {
+  "kraj": "Pardubický",
+  "obec": "Svídnice",
+  "nazev": "Obec Svídnice"
+ },
+ "00274224": {
+  "kraj": "Pardubický",
+  "obec": "Semín",
+  "nazev": "Obec Semín"
+ },
+ "00275417": {
+  "kraj": "Královéhradecký",
+  "obec": "Solnice",
+  "nazev": "MĚSTO SOLNICE"
+ },
+ "00278149": {
+  "kraj": "Královéhradecký",
+  "obec": "Mladé Buky",
+  "nazev": "Městys Mladé Buky"
+ },
+ "00281301": {
+  "kraj": "Jihomoravský",
+  "obec": "Vysočany",
+  "nazev": "Obec Vysočany"
+ },
+ "00286401": {
+  "kraj": "Vysočina",
+  "obec": "Pavlov",
+  "nazev": "Obec Pavlov"
+ },
+ "00287288": {
+  "kraj": "Zlínský",
+  "obec": "Jankovice",
+  "nazev": "Obec Jankovice"
+ },
+ "00287440": {
+  "kraj": "Zlínský",
+  "obec": "Loukov",
+  "nazev": "Obec Loukov"
+ },
+ "00287482": {
+  "kraj": "Zlínský",
+  "obec": "Martinice",
+  "nazev": "Obec Martinice"
+ },
+ "00289159": {
+  "kraj": "Vysočina",
+  "obec": "Budišov",
+  "nazev": "Městys Budišov"
+ },
+ "00290980": {
+  "kraj": "Zlínský",
+  "obec": "Jalubí",
+  "nazev": "Obec Jalubí"
+ },
+ "00291757": {
+  "kraj": "Jihomoravský",
+  "obec": "Habrovany",
+  "nazev": "Obec Habrovany"
+ },
+ "00294179": {
+  "kraj": "Vysočina",
+  "obec": "Dalečín",
+  "nazev": "Obec Dalečín"
+ },
+ "00296139": {
+  "kraj": "Moravskoslezský",
+  "obec": "Krnov",
+  "nazev": "Město Krnov"
+ },
+ "00297569": {
+  "kraj": "Moravskoslezský",
+  "obec": "Bohumín",
+  "nazev": "Město Bohumín"
+ },
+ "00303348": {
+  "kraj": "Olomoucký",
+  "obec": "Sobotín",
+  "nazev": "Obec Sobotín"
+ },
+ "00303909": {
+  "kraj": "Zlínský",
+  "obec": "Karolinka",
+  "nazev": "Město Karolinka"
+ },
+ "00361488": {
+  "kraj": "Královéhradecký",
+  "obec": "Hradec Králové",
+  "nazev": "Centrum uměleckých aktivit, příspěvková organizace"
+ },
+ "00531847": {
+  "kraj": "Vysočina",
+  "obec": "Radostín",
+  "nazev": "Obec Radostín"
+ },
+ "00542393": {
+  "kraj": "Zlínský",
+  "obec": "Tupesy",
+  "nazev": "Obec Tupesy"
+ },
+ "00543705": {
+  "kraj": "Vysočina",
+  "obec": "Hybrálec",
+  "nazev": "Obec Hybrálec"
+ },
+ "00554588": {
+  "kraj": "Ústecký",
+  "obec": "Úpohlavy",
+  "nazev": "Obec Úpohlavy"
+ },
+ "00574660": {
+  "kraj": "Karlovarský",
+  "obec": "Karlovy Vary",
+  "nazev": "Zdravotnická záchranná služba Karlovarského kraje, příspěvková organizace"
+ },
+ "00640565": {
+  "kraj": "Středočeský",
+  "obec": "Páleč",
+  "nazev": "Obec Páleč"
+ },
+ "00831417": {
+  "kraj": "Liberecký",
+  "obec": "Bílý Potok",
+  "nazev": "Obec Bílý Potok"
+ },
+ "00844853": {
+  "kraj": "Moravskoslezský",
+  "obec": "Karviná",
+  "nazev": "Moravskoslezská nemocnice Karviná - Ráj, příspěvková organizace"
+ },
+ "07334214": {
+  "kraj": "Moravskoslezský",
+  "obec": "Havířov",
+  "nazev": "ENVEZ, a. s."
+ },
+ "07460121": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Národní sportovní agentura"
+ },
+ "09389733": {
+  "kraj": "Olomoucký",
+  "obec": "Hlubočky",
+  "nazev": "Biotop Burk"
+ },
+ "09398180": {
+  "kraj": "Olomoucký",
+  "obec": "Šternberk",
+  "nazev": "Šternberská sportovní s.r.o."
+ },
+ "09996842": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "DEDICATEDLY - DDCY s.r.o."
+ },
+ "14408309": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "MVE Libštejnský mlýn, s.r.o."
+ },
+ "19638515": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Volteek solutions s.r.o."
+ },
+ "21055050": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "EG.D, s.r.o."
+ },
+ "21262527": {
+  "kraj": "Olomoucký",
+  "obec": "Mořice",
+  "nazev": "BMS Mořice s.r.o."
+ },
+ "23830735": {
+  "kraj": "Moravskoslezský",
+  "obec": "Nošovice",
+  "nazev": "Technické služby obce Nošovice, p. o."
+ },
+ "24670111": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "ČEPS Invest, a.s."
+ },
+ "25220683": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "Plzeňské městské dopravní podniky, a.s."
+ },
+ "25262238": {
+  "kraj": "Královéhradecký",
+  "obec": "Dvůr Králové nad Labem",
+  "nazev": "Městská nemocnice, a.s."
+ },
+ "25423835": {
+  "kraj": "Ústecký",
+  "obec": "Litvínov",
+  "nazev": "Technické služby Litvínov s.r.o."
+ },
+ "25968084": {
+  "kraj": "Královéhradecký",
+  "obec": "Trutnov",
+  "nazev": "Technické služby Trutnov s.r.o."
+ },
+ "26000237": {
+  "kraj": "Královéhradecký",
+  "obec": "Trutnov",
+  "nazev": "Oblastní nemocnice Trutnov a.s."
+ },
+ "26662779": {
+  "kraj": "Královéhradecký",
+  "obec": "Nepolisy",
+  "nazev": "Společná CIDLINA, z.s."
+ },
+ "26834022": {
+  "kraj": "Moravskoslezský",
+  "obec": "Bohumín",
+  "nazev": "Bohumínská městská nemocnice, a.s."
+ },
+ "26873583": {
+  "kraj": "Moravskoslezský",
+  "obec": "Ostrava",
+  "nazev": "Hotel Duo a.s."
+ },
+ "27946576": {
+  "kraj": "Středočeský",
+  "obec": "Kolín",
+  "nazev": "Správa městských sportovišť Kolín, a.s."
+ },
+ "27965911": {
+  "kraj": "Karlovarský",
+  "obec": "Cheb",
+  "nazev": "Lesy města Chebu, s.r.o."
+ },
+ "28181662": {
+  "kraj": "Královéhradecký",
+  "obec": "Hradec Králové",
+  "nazev": "Centrální zdravotnická zadavatelská s.r.o."
+ },
+ "28333187": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "RegioJet a.s."
+ },
+ "28635507": {
+  "kraj": "Moravskoslezský",
+  "obec": "Ostrava",
+  "nazev": "STAMACO engineering s.r.o."
+ },
+ "28746503": {
+  "kraj": "Liberecký",
+  "obec": "Jablonec nad Nisou",
+  "nazev": "Silnice LK a.s."
+ },
+ "45671877": {
+  "kraj": "Jihomoravský",
+  "obec": "Božice",
+  "nazev": "Domov Božice, příspěvková organizace"
+ },
+ "46356967": {
+  "kraj": "Středočeský",
+  "obec": "Kutná Hora",
+  "nazev": "Vodohospodářská společnost Vrchlice - Maleč, a.s."
+ },
+ "46937102": {
+  "kraj": "Jihomoravský",
+  "obec": "Hodonín",
+  "nazev": "Domov Na Pískách, příspěvková organizace"
+ },
+ "47114304": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Zdravotní pojišťovna ministerstva vnitra České republiky"
+ },
+ "47274484": {
+  "kraj": "Ústecký",
+  "obec": "Staré Křečany",
+  "nazev": "Domov Brtníky, příspěvková organizace"
+ },
+ "47283106": {
+  "kraj": "Liberecký",
+  "obec": "Liberec",
+  "nazev": "LIGRANIT a.s."
+ },
+ "47700009": {
+  "kraj": "Karlovarský",
+  "obec": "Ostrov",
+  "nazev": "Městský dům dětí a mládeže Ostrov, příspěvková organizace"
+ },
+ "47919779": {
+  "kraj": "Olomoucký",
+  "obec": "Hruška",
+  "nazev": "Obec Hruška"
+ },
+ "48222623": {
+  "kraj": "Jihočeský",
+  "obec": "Stožice",
+  "nazev": "Obec Stožice"
+ },
+ "49439723": {
+  "kraj": "Jihomoravský",
+  "obec": "Znojmo",
+  "nazev": "Dětský domov Znojmo, příspěvková organizace"
+ },
+ "49786709": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "Vodárenská a kanalizační a.s."
+ },
+ "60077344": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Biologické centrum AV ČR, v. v. i."
+ },
+ "60153296": {
+  "kraj": "Královéhradecký",
+  "obec": "Trutnov",
+  "nazev": "Česká lesnická akademie Trutnov - střední škola a vyšší odborná škola"
+ },
+ "60371790": {
+  "kraj": "Zlínský",
+  "obec": "Staré Město",
+  "nazev": "Střední odborná škola a Gymnázium Staré Město"
+ },
+ "60418885": {
+  "kraj": "Vysočina",
+  "obec": "Třebíč",
+  "nazev": "VODOVODY A KANALIZACE"
+ },
+ "60498005": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Tiskárna Ministerstva vnitra"
+ },
+ "60713470": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "SAKO Brno, a.s."
+ },
+ "60826843": {
+  "kraj": "Jihočeský",
+  "obec": "Strakonice",
+  "nazev": "Teplárna Strakonice, a.s."
+ },
+ "61384810": {
+  "kraj": "Středočeský",
+  "obec": "Dobřichovice",
+  "nazev": "Dětský domov se školou, středisko výchovné péče, základní škola a školní jídelna Dobřichovice"
+ },
+ "61388963": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Ústav organické chemie a biochemie AV ČR, v. v. i."
+ },
+ "61974935": {
+  "kraj": "Moravskoslezský",
+  "obec": "Karviná",
+  "nazev": "Lázně Darkov, a.s."
+ },
+ "62077465": {
+  "kraj": "Jihomoravský",
+  "obec": "Boskovice",
+  "nazev": "Dětský domov Boskovice, příspěvková organizace"
+ },
+ "62158465": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Dětský domov Dagmar Brno, příspěvková organizace"
+ },
+ "70153906": {
+  "kraj": "Královéhradecký",
+  "obec": "Trutnov",
+  "nazev": "Sociální služby města Trutnova, příspěvková organizace"
+ },
+ "70188467": {
+  "kraj": "Vysočina",
+  "obec": "Havlíčkův Brod",
+  "nazev": "Sociální služby města Havlíčkova Brodu"
+ },
+ "70285772": {
+  "kraj": "Jihomoravský",
+  "obec": "Tišnov",
+  "nazev": "Dětský domov Tišnov, příspěvková organizace"
+ },
+ "70844330": {
+  "kraj": "Vysočina",
+  "obec": "Humpolec",
+  "nazev": "Dětský domov Korálky"
+ },
+ "70875308": {
+  "kraj": "Ústecký",
+  "obec": "Terezín",
+  "nazev": "Domov Terezín"
+ },
+ "70875316": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Domov pro seniory Elišky Purkyňové"
+ },
+ "70875430": {
+  "kraj": "",
+  "obec": "",
+  "nazev": "Centrum komunitních služeb Pro život"
+ },
+ "70885222": {
+  "kraj": "Ústecký",
+  "obec": "Bílina",
+  "nazev": "Městské technické služby Bílina, příspěvková organizace"
+ },
+ "70888060": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Probační a mediační služba"
+ },
+ "70888671": {
+  "kraj": "Pardubický",
+  "obec": "Vysoké Mýto",
+  "nazev": "Technické služby Vysoké Mýto"
+ },
+ "70949565": {
+  "kraj": "Ústecký",
+  "obec": "Děčín",
+  "nazev": "Dům dětí a mládeže Děčín IV, Teplická 344/38, příspěvková organizace"
+ },
+ "72744120": {
+  "kraj": "Ústecký",
+  "obec": "Děčín",
+  "nazev": "Mateřská škola Děčín II, Riegrova 454/12, příspěvková organizace"
+ },
+ "72744138": {
+  "kraj": "Ústecký",
+  "obec": "Děčín",
+  "nazev": "Školní jídelna Děčín I, Sládkova 1300/13,  příspěvková organizace"
+ },
+ "72744529": {
+  "kraj": "Ústecký",
+  "obec": "Děčín",
+  "nazev": "Základní škola a Mateřská škola Děčín III, Březová 369/25 , příspěvková organizace"
+ },
+ "75015196": {
+  "kraj": "Vysočina",
+  "obec": "Havlíčkův Brod",
+  "nazev": "Mateřská škola Korálky Havlíčkův Brod"
+ },
+ "75107350": {
+  "kraj": "Ústecký",
+  "obec": "Děčín",
+  "nazev": "Děčínská sportovní, příspěvková organizace"
  }
 }
