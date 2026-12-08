@@ -284,6 +284,8 @@ def tag(item):
     for group, name, kws, prefixes in RULES:
         if any(re.search(k, text) for k in kws) or any(c.startswith(p) for c in cpvs for p in prefixes):
             tags.add(f"{group}:{name}")
+    if item.get("source") == "ČKA" and "priprav" in norm(item.get("notice_type", "")):
+        item["procedure_tag"] = "Připravovaná soutěž"  # ČKA state "V přípravě": announced to come, not open yet
     if item.get("procedure_tag"):
         tags.add("Řízení:" + item["procedure_tag"])
     if item.get("kind") == "předběžné":
@@ -808,7 +810,7 @@ def cka_item(c):
         "value": str(price),
         "currency": "CZK",
         "procedure": state_name,
-        "procedure_tag": "Připravovaná soutěž" if state == "2" else "Soutěž o návrh",
+        "procedure_tag": "Připravovaná soutěž" if "priprav" in norm(state_name) else "Soutěž o návrh",
         "criteria": "kvalita",
         "url": str(g(c, "@id", default="https://www.cka.cz/souteze")),
         "direct_url": str(g(c, "more_info_url", default="") or ""),

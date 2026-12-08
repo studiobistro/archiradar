@@ -115,3 +115,7 @@
 2026-12-08 12:00:13  Filtr: ponecháno 0, vyřazeno 0 (z toho 1426 stavebně znějících je ve vyrazene.csv)
 2026-12-08 12:00:14  data.js: 4347 zakázek, 4.6 MB
 2026-12-08 12:00:14  === Hotovo: 0 nových, celkem 6957 záznamů v databázi ===
+2026-12-08 12:00:38  === Start, stahuji od 2026-12-07 ===
+2026-12-08 12:00:39  Filtr: ponecháno 0, vyřazeno 0 (z toho 1426 stavebně znějících je ve vyrazene.csv)
+2026-12-08 12:00:40  data.js: 4347 zakázek, 4.6 MB
+2026-12-08 12:00:40  === Hotovo: 0 nových, celkem 6957 záznamů v databázi ===
