@@ -961,6 +961,20 @@ def fetch_profile(row, od, do, sems, dead_hosts):
         host = "tenderarena"
     if dead_hosts.get(host, 0) >= 15:
         return row, "host", []
+    if host == "nen.nipez.cz" and (do - od).days > 10:
+        # big NEN profiles (e.g. Ministry of Defence) time out on long windows - read them in 10-day slices
+        got, cur = [], od
+        while cur < do:
+            nxt = min(cur + timedelta(days=10), do)
+            _, status, part = fetch_profile(row, cur, nxt, sems, dead_hosts)
+            if status != "ok":
+                return row, status, got
+            got += part
+            cur = nxt
+        seen = {}
+        for it in got:  # a tender can appear in several slices; keep the last (newest) record
+            seen[it["id"]] = it
+        return row, "ok", list(seen.values())
     url = profile_xml_url(row["profil"], od, do)
     sem = sems.setdefault(host, threading.BoundedSemaphore(HOST_LIMITS.get(host, 3)))
     err = ""
