@@ -198,7 +198,7 @@
     if (it.criteria === "cena") tags.push("Hodnocení:Jen cena");
     if (it.source) tags.push("Zdroj:" + it.source);
     const deadline = it.deadline ? new Date(it.deadline + "T23:59:00") : null;
-    const prep = it.procedure_tag === "Připravovaná soutěž";
+    const prep = tags.includes("Řízení:Připravovaná soutěž");
     tags.push("Stav:" + (it.kind === "výsledek" ? "Zadaná / ukončená" : it.kind === "zrušeno" ? "Zrušená"
       : prep ? "V přípravě" : deadline && deadline < today ? "Lhůta uplynula" : "Otevřená"));
     return Object.assign({}, it, {
