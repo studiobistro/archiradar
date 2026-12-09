@@ -7247,5 +7247,380 @@
   "kraj": "Ústecký",
   "obec": "Děčín",
   "nazev": "Děčínská sportovní, příspěvková organizace"
+ },
+ "00020681": {
+  "kraj": "Středočeský",
+  "obec": "Brandýs nad Labem-Stará Boleslav",
+  "nazev": "Národní lesnický institut"
+ },
+ "00020729": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Státní fond životního prostředí České republiky"
+ },
+ "00026042": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Krajské státní zastupitelství Ústí nad Labem"
+ },
+ "00067881": {
+  "kraj": "Středočeský",
+  "obec": "Jílové u Prahy",
+  "nazev": "Regionální muzeum v Jílovém u Prahy, příspěvková organizace"
+ },
+ "00074811": {
+  "kraj": "Karlovarský",
+  "obec": "Karlovy Vary",
+  "nazev": "Lázeňské lesy a parky Karlovy Vary, příspěvková organizace"
+ },
+ "00081582": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Zoologická zahrada Ústí nad Labem, příspěvková organizace"
+ },
+ "00090450": {
+  "kraj": "Vysočina",
+  "obec": "Jihlava",
+  "nazev": "Krajská správa a údržba silnic Vysočiny, příspěvková organizace"
+ },
+ "00179540": {
+  "kraj": "Vysočina",
+  "obec": "Havlíčkův Brod",
+  "nazev": "Nemocnice Havlíčkův Brod, příspěvková organizace"
+ },
+ "00183024": {
+  "kraj": "Pardubický",
+  "obec": "Luže",
+  "nazev": "Hamzova odborná léčebna pro děti a dospělé"
+ },
+ "00225827": {
+  "kraj": "Jihomoravský",
+  "obec": "Ivančice",
+  "nazev": "Nemocnice Ivančice, příspěvková organizace"
+ },
+ "00231321": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Městská část Praha 18"
+ },
+ "00233811": {
+  "kraj": "Středočeský",
+  "obec": "Stašov",
+  "nazev": "Obec Stašov"
+ },
+ "00234079": {
+  "kraj": "Středočeský",
+  "obec": "Žebrák",
+  "nazev": "Město Žebrák"
+ },
+ "00250601": {
+  "kraj": "Jihočeský",
+  "obec": "Netolice",
+  "nazev": "Město Netolice"
+ },
+ "00259322": {
+  "kraj": "Karlovarský",
+  "obec": "Horní Slavkov",
+  "nazev": "Město Horní Slavkov"
+ },
+ "00273082": {
+  "kraj": "Královéhradecký",
+  "obec": "Studnice",
+  "nazev": "OBEC STUDNICE"
+ },
+ "00282707": {
+  "kraj": "Jihomoravský",
+  "obec": "Tišnov",
+  "nazev": "Město Tišnov"
+ },
+ "00287172": {
+  "kraj": "Zlínský",
+  "obec": "Holešov",
+  "nazev": "Město Holešov"
+ },
+ "00287971": {
+  "kraj": "Zlínský",
+  "obec": "Žeranovice",
+  "nazev": "Obec Žeranovice"
+ },
+ "00288195": {
+  "kraj": "Olomoucký",
+  "obec": "Doloplazy",
+  "nazev": "Obec Doloplazy"
+ },
+ "00298450": {
+  "kraj": "Moravskoslezský",
+  "obec": "Suchdol nad Odrou",
+  "nazev": "Městys Suchdol nad Odrou"
+ },
+ "00311391": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "CENDIS, s.p."
+ },
+ "00489174": {
+  "kraj": "Jihomoravský",
+  "obec": "Rajhrad",
+  "nazev": "Benediktinské opatství Rajhrad"
+ },
+ "00579025": {
+  "kraj": "Královéhradecký",
+  "obec": "Smidary",
+  "nazev": "Domov sociálních služeb Chotělice"
+ },
+ "00579181": {
+  "kraj": "Královéhradecký",
+  "obec": "Tutleky",
+  "nazev": "OBEC TUTLEKY"
+ },
+ "00673803": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Kulturní středisko města Ústí nad Labem, příspěvková organizace"
+ },
+ "00844896": {
+  "kraj": "Moravskoslezský",
+  "obec": "Havířov",
+  "nazev": "Moravskoslezská nemocnice Havířov, příspěvková organizace"
+ },
+ "00874957": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Centrum služeb pro rodinu a dítě a dětský domov Charlotty Masarykové"
+ },
+ "03467112": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "TRL Space Systems s.r.o."
+ },
+ "05792291": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Integrovaná doprava Středočeského kraje, příspěvková organizace"
+ },
+ "08122539": {
+  "kraj": "Karlovarský",
+  "obec": "Karlovy Vary",
+  "nazev": "Institut lázeňství a balneologie, v. v. i."
+ },
+ "08238359": {
+  "kraj": "Moravskoslezský",
+  "obec": "Ostrava",
+  "nazev": "Centrum sociálních služeb Jih, příspěvková organizace"
+ },
+ "17196264": {
+  "kraj": "Ústecký",
+  "obec": "Teplice",
+  "nazev": "Městská doprava Teplice, p.o."
+ },
+ "22832386": {
+  "kraj": "Moravskoslezský",
+  "obec": "Ostrava",
+  "nazev": "MIKASA z.s."
+ },
+ "25260260": {
+  "kraj": "Liberecký",
+  "obec": "Turnov",
+  "nazev": "Technické služby Turnov, s.r.o."
+ },
+ "25439022": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Metropolnet, a.s."
+ },
+ "25444565": {
+  "kraj": "Liberecký",
+  "obec": "Liberec",
+  "nazev": "IQLANDIA, o.p.s."
+ },
+ "25596314": {
+  "kraj": "Vysočina",
+  "obec": "Velké Meziříčí",
+  "nazev": "R MALEC s.r.o."
+ },
+ "25830716": {
+  "kraj": "Moravskoslezský",
+  "obec": "Třinec",
+  "nazev": "Slévárny Třinec, a.s."
+ },
+ "25908910": {
+  "kraj": "Moravskoslezský",
+  "obec": "Petřvald",
+  "nazev": "Fol-Izol s.r.o."
+ },
+ "25941640": {
+  "kraj": "Liberecký",
+  "obec": "Turnov",
+  "nazev": "Městská sportovní Turnov, s.r.o."
+ },
+ "26093804": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Jihočeské nemocnice, a.s."
+ },
+ "26095165": {
+  "kraj": "Jihočeský",
+  "obec": "Prachatice",
+  "nazev": "Nemocnice Prachatice, a.s."
+ },
+ "26095181": {
+  "kraj": "Jihočeský",
+  "obec": "Strakonice",
+  "nazev": "Nemocnice Strakonice, a.s."
+ },
+ "26095203": {
+  "kraj": "Jihočeský",
+  "obec": "Tábor",
+  "nazev": "Nemocnice Tábor, a.s."
+ },
+ "26357895": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "Daikin Industries Czech Republic s.r.o."
+ },
+ "27406911": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "BF Logistics s.r.o."
+ },
+ "27645011": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "GI BUSINESS PARKS a.s."
+ },
+ "44555334": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Domov pro seniory Krásné Březno, příspěvková organizace"
+ },
+ "45335842": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "Základní umělecká škola, Plzeň, Sokolovská 54"
+ },
+ "47558407": {
+  "kraj": "Středočeský",
+  "obec": "Beroun",
+  "nazev": "Gymnázium Joachima Barranda, Beroun, Talichova 824"
+ },
+ "48145122": {
+  "kraj": "Královéhradecký",
+  "obec": "Hradec Králové",
+  "nazev": "Zdravotnická záchranná služba Královéhradeckého kraje"
+ },
+ "48171590": {
+  "kraj": "Pardubický",
+  "obec": "Chrudim",
+  "nazev": "Vodovody a kanalizace Chrudim, a.s."
+ },
+ "48380156": {
+  "kraj": "Plzeňský",
+  "obec": "Rokycany",
+  "nazev": "Základní umělecká škola, Rokycany, Jiráskova 181"
+ },
+ "48895393": {
+  "kraj": "Vysočina",
+  "obec": "Velké Meziříčí",
+  "nazev": "Gymnázium Velké Meziříčí"
+ },
+ "49086910": {
+  "kraj": "Ústecký",
+  "obec": "Osek",
+  "nazev": "Cisterciácké opatství Osek"
+ },
+ "49455168": {
+  "kraj": "Jihomoravský",
+  "obec": "Břeclav",
+  "nazev": "Vodovody a kanalizace Břeclav, a.s."
+ },
+ "49458892": {
+  "kraj": "Jihomoravský",
+  "obec": "Ivančice",
+  "nazev": "Svazek vodovodů a kanalizací Ivančice"
+ },
+ "49709771": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Hospodářská komora hlavního města Prahy"
+ },
+ "49753771": {
+  "kraj": "Karlovarský",
+  "obec": "Ostrov",
+  "nazev": "Gymnázium Ostrov, příspěvková organizace"
+ },
+ "61100234": {
+  "kraj": "Středočeský",
+  "obec": "Příbram",
+  "nazev": "Střední průmyslová škola a Vyšší odborná škola, Příbram II, Hrabákova 271"
+ },
+ "61388939": {
+  "kraj": "Středočeský",
+  "obec": "Brandýs nad Labem-Stará Boleslav",
+  "nazev": "Gymnázium J. S. Machara, Brandýs nad Labem - Stará Boleslav, příspěvková organizace"
+ },
+ "61389005": {
+  "kraj": "Středočeský",
+  "obec": "Husinec",
+  "nazev": "Ústav jaderné fyziky AV ČR, v. v. i."
+ },
+ "62304381": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "T.S.BOHEMIA a.s."
+ },
+ "63024616": {
+  "kraj": "Moravskoslezský",
+  "obec": "Karviná",
+  "nazev": "Střední škola, Základní škola a Mateřská škola, Karviná, příspěvková organizace"
+ },
+ "63992370": {
+  "kraj": "Vysočina",
+  "obec": "Velké Meziříčí",
+  "nazev": "LACRUM Velké Meziříčí, s.r.o."
+ },
+ "68081707": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Biofyzikální ústav AV ČR, v. v. i."
+ },
+ "69459096": {
+  "kraj": "Plzeňský",
+  "obec": "Klatovy",
+  "nazev": "Dům dětí a mládeže, Klatovy, ul. 5. května 109"
+ },
+ "69977836": {
+  "kraj": "Plzeňský",
+  "obec": "Plzeň",
+  "nazev": "Středisko volného času RADOVÁNEK"
+ },
+ "70946540": {
+  "kraj": "",
+  "obec": "",
+  "nazev": "BOTANICKÁ ZAHRADA TEPLICE příspěvková organizace"
+ },
+ "71184562": {
+  "kraj": "Vysočina",
+  "obec": "Třebíč",
+  "nazev": "Domov pro seniory Třebíč - Manž. Curieových, příspěvková organizace"
+ },
+ "71196234": {
+  "kraj": "Vysočina",
+  "obec": "Žďár nad Sázavou",
+  "nazev": "Základní škola Žďár nad Sázavou, Palachova 2189/35, příspěvková organizace"
+ },
+ "71294821": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Činoherní studio města Ústí nad Labem, příspěvková organizace"
+ },
+ "75112779": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Ústav pro studium totalitních režimů"
+ },
+ "75117398": {
+  "kraj": "Moravskoslezský",
+  "obec": "Opava",
+  "nazev": "Opavská kulturní organizace, příspěvková organizace"
  }
 }
