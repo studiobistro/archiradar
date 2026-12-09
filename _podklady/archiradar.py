@@ -1098,14 +1098,15 @@ def fetch_profiles(since):
     due = []
     for row in profile_list():
         last = state.get(row["profil"])
-        if row["v_oboru"] > 0:
-            ok = last is None or last < today.isoformat()
+        is_ta = re.search(r"tenderarena|egordion", row["profil"])
+        if row["v_oboru"] > 0:  # Tender arena is rate-limited: its profiles every 3 days (open tenders come via its search)
+            ok = last is None or last <= (today - timedelta(days=3 if is_ta else 1)).isoformat()
         else:  # weekly, first pass spread over the week by a stable hash
             ok = (last <= (today - timedelta(days=7)).isoformat()) if last else \
                  (sum(row["profil"].encode()) % 7 == today.weekday())
         if ok:
             due.append(row)
-    due.sort(key=lambda r: -r["v_oboru"])  # most productive profiles first (matters if the budget runs out)
+    due.sort(key=lambda r: (r["profil"] in state, -r["v_oboru"]))  # never-read profiles first, then the most relevant  # most productive profiles first (matters if the budget runs out)
     log(f"Profily: ke stažení {len(due)} profilů ({sum(1 for r in due if r['v_oboru'])} denních)")
     sems, dead, stats, items = {}, {}, {}, []
     t0 = time.time()
