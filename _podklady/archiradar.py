@@ -288,6 +288,8 @@ def tag(item):
         item["procedure_tag"] = "Připravovaná soutěž"  # ČKA state "V přípravě": announced to come, not open yet
     if item.get("procedure_tag"):
         tags.add("Řízení:" + item["procedure_tag"])
+    if item.get("notice_type") == "can-modif":  # TED: change of an already awarded contract
+        tags.add("Stav:Změna smlouvy")
     if item.get("kind") == "předběžné":
         tags.add("Řízení:Předběžné oznámení")
     if item.get("region"):

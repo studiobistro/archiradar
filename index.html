@@ -60,6 +60,7 @@
   .deadline.soon b { color: var(--coral); }
   .deadline.past b { color: var(--mute); text-decoration: line-through; }
   .deadline.prep b { color: var(--coral); }
+  .deadline.mod b { color: var(--mute); }
   .prep-badge { display: inline-block; margin-bottom: 6px; padding: 2px 10px; border-radius: 999px;
     background: var(--coral); color: #fff; font-size: 12px; font-weight: 500; letter-spacing: .02em; }
   li.more { list-style: none; padding: 28px 0; text-align: center; }
@@ -199,7 +200,7 @@
     if (it.source) tags.push("Zdroj:" + it.source);
     const deadline = it.deadline ? new Date(it.deadline + "T23:59:00") : null;
     const prep = tags.includes("Řízení:Připravovaná soutěž");
-    tags.push("Stav:" + (it.kind === "výsledek" ? "Zadaná / ukončená" : it.kind === "zrušeno" ? "Zrušená"
+    if (!tags.includes("Stav:Změna smlouvy")) tags.push("Stav:" + (it.kind === "výsledek" ? "Zadaná / ukončená" : it.kind === "zrušeno" ? "Zrušená"
       : prep ? "V přípravě" : deadline && deadline < today ? "Lhůta uplynula" : "Otevřená"));
     return Object.assign({}, it, {
       _tags: tags,
@@ -259,7 +260,10 @@
     $("list").innerHTML = shown.slice(0, state.limit).map(it => {
       let dl = "", cls = "";
       const prep = it._set.has("Stav:V přípravě");
-      if (prep) {
+      if (it._set.has("Stav:Změna smlouvy")) {
+        cls = "mod";
+        dl = `<b>změna smlouvy</b>už zadaná zakázka`;
+      } else if (prep) {
         cls = "prep";
         dl = `<b>v přípravě</b>${it._deadline ? "odhad " + fmtShort(it.deadline) : "termín zatím není"}`;
       } else if (it.kind === "výsledek" || it.kind === "zrušeno") {
