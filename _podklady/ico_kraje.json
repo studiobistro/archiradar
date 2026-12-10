@@ -7622,5 +7622,335 @@
   "kraj": "Moravskoslezský",
   "obec": "Opava",
   "nazev": "Opavská kulturní organizace, příspěvková organizace"
+ },
+ "00100609": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "Vlastivědné muzeum v Olomouci"
+ },
+ "00196096": {
+  "kraj": "Pardubický",
+  "obec": "Žamberk",
+  "nazev": "Albertinum, odborný léčebný ústav, Žamberk"
+ },
+ "00215708": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Krajský soud v Ústí nad Labem"
+ },
+ "00215716": {
+  "kraj": "Královéhradecký",
+  "obec": "Hradec Králové",
+  "nazev": "Krajský soud v Hradci Králové"
+ },
+ "00236756": {
+  "kraj": "Středočeský",
+  "obec": "Byšice",
+  "nazev": "Obec Byšice"
+ },
+ "00239909": {
+  "kraj": "Středočeský",
+  "obec": "Vestec",
+  "nazev": "Obec Vestec"
+ },
+ "00241971": {
+  "kraj": "Středočeský",
+  "obec": "Bratkovice",
+  "nazev": "Obec Bratkovice"
+ },
+ "00244368": {
+  "kraj": "Středočeský",
+  "obec": "Řevničov",
+  "nazev": "Obec Řevničov"
+ },
+ "00244775": {
+  "kraj": "Jihočeský",
+  "obec": "Dívčice",
+  "nazev": "Obec Dívčice"
+ },
+ "00244937": {
+  "kraj": "Jihočeský",
+  "obec": "Hosín",
+  "nazev": "Obec Hosín"
+ },
+ "00245291": {
+  "kraj": "Jihočeský",
+  "obec": "Olešník",
+  "nazev": "Obec Olešník"
+ },
+ "00258059": {
+  "kraj": "Plzeňský",
+  "obec": "Líně",
+  "nazev": "Obec Líně"
+ },
+ "00270059": {
+  "kraj": "Pardubický",
+  "obec": "Hlinsko",
+  "nazev": "Město Hlinsko"
+ },
+ "00282286": {
+  "kraj": "Jihomoravský",
+  "obec": "Oslavany",
+  "nazev": "Město Oslavany"
+ },
+ "00290939": {
+  "kraj": "Zlínský",
+  "obec": "Hluk",
+  "nazev": "Město Hluk"
+ },
+ "00294471": {
+  "kraj": "Vysočina",
+  "obec": "Jimramov",
+  "nazev": "Městys Jimramov"
+ },
+ "00294845": {
+  "kraj": "Jihomoravský",
+  "obec": "Nedvědice",
+  "nazev": "Městys Nedvědice"
+ },
+ "00297437": {
+  "kraj": "Moravskoslezský",
+  "obec": "Český Těšín",
+  "nazev": "Město Český Těšín"
+ },
+ "00301809": {
+  "kraj": "Olomoucký",
+  "obec": "Prosenice",
+  "nazev": "Obec Prosenice"
+ },
+ "00303453": {
+  "kraj": "Olomoucký",
+  "obec": "Štíty",
+  "nazev": "Město Štíty"
+ },
+ "00445151": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "Arcibiskupství olomoucké"
+ },
+ "00484326": {
+  "kraj": "Královéhradecký",
+  "obec": "Hradec Králové",
+  "nazev": "TJ Slavia Hradec Králové, z.s."
+ },
+ "00488151": {
+  "kraj": "Jihomoravský",
+  "obec": "Hostěnice",
+  "nazev": "Obec Hostěnice"
+ },
+ "00488569": {
+  "kraj": "Olomoucký",
+  "obec": "Obědkovice",
+  "nazev": "Obec Obědkovice"
+ },
+ "00509701": {
+  "kraj": "Středočeský",
+  "obec": "Králův Dvůr",
+  "nazev": "Město Králův Dvůr"
+ },
+ "00515761": {
+  "kraj": "Vysočina",
+  "obec": "Olešná",
+  "nazev": "Obec Olešná"
+ },
+ "00525707": {
+  "kraj": "Liberecký",
+  "obec": "Dubnice",
+  "nazev": "OBEC DUBNICE"
+ },
+ "00534242": {
+  "kraj": "Moravskoslezský",
+  "obec": "Třinec",
+  "nazev": "Moravskoslezská nemocnice Třinec, příspěvková organizace"
+ },
+ "00566411": {
+  "kraj": "Zlínský",
+  "obec": "Zlín",
+  "nazev": "Obchodní akademie Tomáše Bati a Vyšší odborná škola ekonomická Zlín"
+ },
+ "00635782": {
+  "kraj": "Zlínský",
+  "obec": "Pržno",
+  "nazev": "Obec Pržno"
+ },
+ "00636363": {
+  "kraj": "Olomoucký",
+  "obec": "Lipová",
+  "nazev": "Obec Lipová"
+ },
+ "00667650": {
+  "kraj": "Jihočeský",
+  "obec": "Libětice",
+  "nazev": "Obec Libětice"
+ },
+ "00829137": {
+  "kraj": "Ústecký",
+  "obec": "Petrohrad",
+  "nazev": "Psychiatrická léčebna Petrohrad, příspěvková organizace"
+ },
+ "00845132": {
+  "kraj": "Olomoucký",
+  "obec": "Domaželice",
+  "nazev": "Obec Domaželice"
+ },
+ "00875295": {
+  "kraj": "Středočeský",
+  "obec": "Slaný",
+  "nazev": "Nemocnice Slaný"
+ },
+ "00883573": {
+  "kraj": "Karlovarský",
+  "obec": "Lázně Kynžvart",
+  "nazev": "Léčebné lázně Lázně Kynžvart"
+ },
+ "10896562": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Želivská rozvojová a.s."
+ },
+ "11883383": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "International Neurodegenerative Disorders Research Center, zapsaný ústav"
+ },
+ "11985691": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "AP lesnická s.r.o."
+ },
+ "14450216": {
+  "kraj": "Moravskoslezský",
+  "obec": "Karlova Studánka",
+  "nazev": "Horské lázně Karlova Studánka, státní podnik"
+ },
+ "22032461": {
+  "kraj": "Jihočeský",
+  "obec": "Dačice",
+  "nazev": "Domov pro seniory Dačice, příspěvková organizace"
+ },
+ "25013891": {
+  "kraj": "Ústecký",
+  "obec": "Ústí nad Labem",
+  "nazev": "Dopravní podnik města Ústí nad Labem a.s."
+ },
+ "25022695": {
+  "kraj": "Liberecký",
+  "obec": "Všelibice",
+  "nazev": "Ludvik Pack s.r.o."
+ },
+ "25354256": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "STERCH-INTERNATIONAL s.r.o."
+ },
+ "27516032": {
+  "kraj": "Středočeský",
+  "obec": "Kutná Hora",
+  "nazev": "Foxconn Technology CZ s.r.o."
+ },
+ "28255933": {
+  "kraj": "Středočeský",
+  "obec": "Hostivice",
+  "nazev": "ČEZ Energetické produkty, s.r.o."
+ },
+ "29038669": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Depea s.r.o."
+ },
+ "45273600": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Pražská teplárenská a.s."
+ },
+ "46276050": {
+  "kraj": "Zlínský",
+  "obec": "Rudimov",
+  "nazev": "Obec Rudimov"
+ },
+ "46347275": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Brněnské vodárny a kanalizace, a.s."
+ },
+ "46357009": {
+  "kraj": "Středočeský",
+  "obec": "Nymburk",
+  "nazev": "Vodovody a kanalizace Nymburk, a.s."
+ },
+ "47114321": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví"
+ },
+ "49453866": {
+  "kraj": "Zlínský",
+  "obec": "Uherské Hradiště",
+  "nazev": "Slovácké vodárny a kanalizace, a. s."
+ },
+ "49518917": {
+  "kraj": "Středočeský",
+  "obec": "Mělník",
+  "nazev": "Gymnázium Jana Palacha, Mělník, Pod Vrchem 3421"
+ },
+ "60252537": {
+  "kraj": "Liberecký",
+  "obec": "Jablonec nad Nisou",
+  "nazev": "Gymnázium Dr. Antona Randy, Jablonec nad Nisou, příspěvková organizace"
+ },
+ "61459445": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "ČD - Telematika a.s."
+ },
+ "61924059": {
+  "kraj": "Středočeský",
+  "obec": "Kutná Hora",
+  "nazev": "Vyšší odborná škola, Střední průmyslová škola a Jazyková škola s právem státní jazykové zkoušky, Kutná Hora, Masarykova 197"
+ },
+ "63831244": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "České sdružení Církve adventistů sedmého dne"
+ },
+ "63839407": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Česká republika - Kancelář Senátu"
+ },
+ "65759800": {
+  "kraj": "Vysočina",
+  "obec": "Žďár nad Sázavou",
+  "nazev": "SPORTIS, příspěvková organizace"
+ },
+ "70188041": {
+  "kraj": "Vysočina",
+  "obec": "Havlíčkův Brod",
+  "nazev": "Technické služby Havlíčkův Brod"
+ },
+ "70832510": {
+  "kraj": "Vysočina",
+  "obec": "Jihlava",
+  "nazev": "Pedagogicko-psychologická poradna a Speciálně pedagogické centrum Vysočina"
+ },
+ "70845425": {
+  "kraj": "Karlovarský",
+  "obec": "Ostrov",
+  "nazev": "Střední průmyslová škola Ostrov, příspěvková organizace"
+ },
+ "70875707": {
+  "kraj": "",
+  "obec": "",
+  "nazev": "Domov pro seniory Malešice"
+ },
+ "72049537": {
+  "kraj": "Královéhradecký",
+  "obec": "Trutnov",
+  "nazev": "Společenské centrum Trutnovska pro kulturu a volný čas"
+ },
+ "75030926": {
+  "kraj": "Středočeský",
+  "obec": "Kladno",
+  "nazev": "Zdravotnická záchranná služba Středočeského kraje, příspěvková organizace"
  }
 }
