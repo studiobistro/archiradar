@@ -1,1230 +1,139 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove",
+ "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
  "@type": "cka.competition",
- "announcement_date": "2026-06-02",
- "announcer_description": "Hornická 1695, 347 01 Tachov",
- "announcer_name": "Město Tachov",
+ "announcement_date": "2026-12-03",
+ "announcer_description": "Blanická 1008/28, 120 00 Praha 2",
+ "announcer_name": "TRADE CENTRE PRAHA a.s.",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
  "cka_opinion": null,
- "competing_designs_date": "2026-10-12T17:00:00",
+ "competing_designs_date": "2027-05-31T15:00:00",
  "competing_designs_date2": null,
- "competition_contractor_type": {
-  "title": "Veřejný",
-  "token": "public"
- },
- "competition_from_date": "2026-06-02",
+ "competition_contractor_type": null,
+ "competition_from_date": null,
  "competition_project_state": null,
  "competition_regularity": {
   "title": "Regulérní",
   "token": "regular"
  },
- "competition_secretary_description": "Legií 418, 375 01 Týn nad Vltavou\r\ne-mail: marketa.prazanova@seznam.cz",
- "competition_secretary_name": "PhDr. Markéta Pražanová",
+ "competition_secretary_description": "Tel.: +420723409175\r\nE-mail: zakazky@urbanlegal.cz",
+ "competition_secretary_name": "Mgr. Jan Sedláček",
  "competition_state": {
-  "title": "Výsledky",
-  "token": "4"
+  "title": "Probíhající",
+  "token": "3"
  },
- "competition_subject": {
-  "title": "Občanská stavba",
-  "token": "60"
- },
- "competition_to_date": "2026-10-12",
+ "competition_subject": null,
+ "competition_to_date": null,
  "country": null,
- "created": "2026-02-20T09:09:44+00:00",
- "decision_date": "2026-04-15",
- "end_date": "2026-12-08",
- "end_date_of_the_competition": "2026-12-07",
- "estimated_price": 1700000,
+ "created": "2026-09-01T08:19:26+00:00",
+ "decision_date": "2026-11-24",
+ "end_date": null,
+ "end_date_of_the_competition": null,
+ "estimated_price": 7650000,
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2026-06-02",
- "fairness_approval_date": "2026-04-15",
- "id": "mestsky-dum-na-namesti-republiky-v-tachove",
+ "expected_publication_date": "2026-12-03",
+ "fairness_approval_date": "2026-11-24",
+ "id": "konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
  "identifier": null,
- "image": {
-  "content-type": "image/jpeg",
-  "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/1e5ca83b-81d6-46ad-abec-32d0025a1cb5.jpeg",
-  "filename": "1.jpg",
-  "height": 5669,
-  "scales": {
-   "thumb": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/99d0b353-516b-415f-9f0e-0bca79996cca.jpeg",
-    "height": 128,
-    "width": 90
-   },
-   "tile": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/ba1b8a3d-603b-40a1-b907-afb5d8cc0ae7.jpeg",
-    "height": 64,
-    "width": 45
-   },
-   "w1360": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/1ba22a2c-66fb-42f8-bec3-4b040774d0ae.jpeg",
-    "height": 1360,
-    "width": 961
-   },
-   "w1920": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/fd21291b-b3e2-4b9f-9af7-03ab4efa80d5.jpeg",
-    "height": 1920,
-    "width": 1357
-   },
-   "w2560": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/cdebc803-b69c-4808-a0a0-9ca62125ba84.jpeg",
-    "height": 2560,
-    "width": 1810
-   },
-   "w400": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/44fc13c7-50c3-4541-a93a-ccdfaa377dc1.jpeg",
-    "height": 400,
-    "width": 283
-   },
-   "w768": {
-    "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@images/107e235f-cf86-4a96-9c2f-e95bc32100ea.jpeg",
-    "height": 768,
-    "width": 543
-   }
-  },
-  "size": 3665363,
-  "width": 4008
- },
  "irregular_attachments": [
   {
    "content-type": "application/pdf",
-   "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@download/irregular_attachment1",
-   "filename": "Regulérnost_Městský dům na náměstí Republiky v Tachově.pdf",
-   "size": 876535,
+   "download": "https://www.cka.cz/++api++/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@@download/irregular_attachment1",
+   "filename": "Regulérnost_Konverze a dostavba nákladového Nádraží Žižkov.pdf",
+   "size": 54675,
    "title": "Regulérnost ČKA"
   }
  ],
  "is_appreciated": false,
  "is_foreign": false,
- "items": [
-  {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1",
-   "@type": "cka.competitionresult",
-   "another_type": null,
-   "authors": [
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-topinka-antonin",
-     "title": "Ing. arch. Antonín Topinka"
-    },
-    {
-     "title": "Ing. arch. Pavel Haniš"
-    }
-   ],
-   "collaborators": [],
-   "id": "1",
-   "images": [
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/0f923091-1eda-4339-aa32-6f11779fca5a.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/8a2e9622-b977-4fb3-9f8a-a4048c9ba18c.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/158981b9-41b2-4a89-a363-08b7feafe52f.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/d3cbeeb0-9319-4457-9cde-c9647519fe74.jpeg",
-       "height": 1360,
-       "width": 961
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/40ef2e95-d96e-4dab-9aac-6456157c1288.jpeg",
-       "height": 1920,
-       "width": 1357
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/63c1db2e-4935-4337-89cc-8ff69e37c177.jpeg",
-       "height": 2560,
-       "width": 1810
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/8a359755-9edd-42b9-9a4d-19347d3e4d4e.jpeg",
-       "height": 400,
-       "width": 283
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/91808d50-fabd-48c9-a022-9f51ad7eeba6.jpeg",
-       "height": 768,
-       "width": 543
-      }
-     },
-     "size": 3665363,
-     "width": 4008
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/056adb30-df5c-417f-ab98-f3c6bcce1f71.jpeg",
-     "filename": "2.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/00ea603b-dd3a-4442-8a6e-e594d399d13b.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/d14708ab-7f6b-4460-8cbe-be6702b4867e.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/8eb6439f-4351-4c9f-971c-76f5bce79ce4.jpeg",
-       "height": 1360,
-       "width": 961
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/72977bac-bdb6-4ec3-a4c7-0f4801783d1d.jpeg",
-       "height": 1920,
-       "width": 1357
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/b8a7eac5-d026-406f-94d2-944cc60b07dd.jpeg",
-       "height": 2560,
-       "width": 1810
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/256513ac-2c58-4d51-9cac-5fdcab1416d1.jpeg",
-       "height": 400,
-       "width": 283
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/17a8362b-2987-4dec-8559-68c556fb9dcd.jpeg",
-       "height": 768,
-       "width": 543
-      }
-     },
-     "size": 2462430,
-     "width": 4008
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/d99debcc-ac00-4824-9759-c9b3369acd06.jpeg",
-     "filename": "3.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/97240feb-aa87-4d3e-bd7c-808213ab22a0.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/510c1767-751f-4796-9b71-f57d50c1516b.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/88d5ca29-cf93-4186-ba6f-31cae08e4399.jpeg",
-       "height": 1360,
-       "width": 961
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/3201712a-8bac-4f57-a945-f5fd5f905ed4.jpeg",
-       "height": 1920,
-       "width": 1357
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/5d4954ca-c91b-492b-8ae6-0d519bdfc39f.jpeg",
-       "height": 2560,
-       "width": 1810
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/ce374082-fb64-4eda-b2f4-136f112baeed.jpeg",
-       "height": 400,
-       "width": 283
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/9f54f2fa-d79e-4b70-8fe3-05f016d160e3.jpeg",
-       "height": 768,
-       "width": 543
-      }
-     },
-     "size": 3379756,
-     "width": 4008
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/2ecf1764-f6ce-4840-8d76-c28a91046ef1.jpeg",
-     "filename": "4.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/1a2ff931-c740-4dd6-bb35-054101a48264.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/31707db4-10be-4912-9cce-22a4a64af13e.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/ee8ee6f8-d84b-45ac-a84a-ae284e88ad74.jpeg",
-       "height": 1360,
-       "width": 961
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/96b3630c-efc9-4c77-90f1-e26dd5a2f8ac.jpeg",
-       "height": 1920,
-       "width": 1357
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/38694692-0d74-4c0d-90ac-1de422019ca6.jpeg",
-       "height": 2560,
-       "width": 1810
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/f9853200-f2aa-41f6-9b8c-88976b5782d0.jpeg",
-       "height": 400,
-       "width": 283
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/1/@@images/fd28309d-06a2-4bff-aa9a-dc63a3add27d.jpeg",
-       "height": 768,
-       "width": 543
-      }
-     },
-     "size": 3044197,
-     "width": 4008
-    }
-   ],
-   "parent": {},
-   "rating_jury": "Návrh vychází z principu historické rostlé urbánní struktury náměstí. Prostou formou na sebe navazujících domů sestavuje soubor, který individuálně reaguje na charaktery jednotlivých míst – náměstí, ulička z náměstí, Senný trh i ulice K. H. Borovského. Dvůr neotvírá a jeho prostor zůstává jako polosoukromý. Porota oceňuje uměřenost návrhu ve vztahu k místu, zdrženlivou formu, přímou návaznost na plynule se svažující terén, bez jakýchkoliv terénních zlomů. Racionalita vnitřních dispozic je kvalitou návrhu, která umožní i diverzifikaci možného využití v budoucnosti, např. ve prospěch trvalého bydlení na místo dočasného bydlení. Vnitřní dispoziční uspořádání komerčních prostor je variabilní a bude možné přizpůsobit požadavkům stavebníka. \r\nDoporučení: Porota shledává použití betonových prefabrikátů na fasádách za významově i nákladově neodpovídající a doporučuje autorovi zvážit neokázalou omítkovou fasádu. Rovněž doporučuje zvážit redukci prosklených ploch s ohledem na okolní historickou zástavbu. Hierarchická diferenciace fasádních otvorů, zejména vstupů, je rovněž žádoucí. Výšku průčelní fasády do Senného trhu se jeví vhodné redukovat, a to i v zájmu památkové péče.",
-   "result_type": "1",
-   "reward": 600000,
-   "special_payments": null,
-   "title": "1. cena",
-   "winner": "DICE25 architects s.r.o."
-  },
-  {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2",
-   "@type": "cka.competitionresult",
-   "another_type": null,
-   "authors": [
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kabelkova-tereza",
-     "title": "Ing. arch. Tereza Kabelková"
-    },
-    {
-     "title": "Ing. arch. Jiří Kabelka, Ing. arch. Sofie Lukeš, Ing. arch. Tibor Balaž, MgA. Justýna Kaislerová, MgA. Hana Sauko, Ing. arch. Kristýna Vaňková, Ing. arch. David Lašek, Ing. Vítězslav Gregar"
-    }
-   ],
-   "collaborators": [],
-   "id": "2",
-   "images": [
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/5cb87edf-8125-44d5-8039-38e70e992dd6.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/8c3d1dde-bf14-4d75-b762-daa53f55c483.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/370391f0-281e-492f-b62e-0eece7472dae.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/2461a817-d714-41f5-9f8d-20444d02229e.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/eb8fd555-76d0-450b-b001-b00998162e0e.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/c3d7c3cc-7469-4332-87fa-62e5ccecb4dc.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/5338b11d-084c-45a4-accf-1cc251eab7bc.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/55a570c4-4841-4b94-b774-72bcdfbe513a.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3380407,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/259f0892-6234-43ec-b53b-6812612d76cc.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/ccfd8653-8374-4665-86b3-eb63a237ff53.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/70817294-b69a-4a66-aa26-65d9647d4a77.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/b98c7bc3-210f-461c-874c-936e1fe32b7c.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/32cb9769-ef1e-407e-b6c3-72c05bc653ce.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/bfa082b2-c9c8-4aee-a56c-b0ac528cbb26.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/e1fba3f6-289b-440a-8cc8-0a5f593a9134.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/110e1098-6016-4f0c-983b-feabae22b16a.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3679711,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/05cccda2-9a79-4a55-858d-207478596ac8.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/0a313084-4e88-4b84-bb68-9602918805c5.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/abd44dee-bf32-4a1c-aee1-d891f40d95cd.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/9b730dc4-3aad-4e8a-8281-173364d8d969.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/81254c6e-c654-4503-beec-44409e187745.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/36e1abff-f445-441e-9217-b3cbcd3d5aca.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/160f332a-57b4-4039-928b-8877762c4876.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/12a8911b-07a0-472b-bedb-f75b6d112184.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3373568,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/f7b8354d-8c17-48d3-bbb5-02d2add92251.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/5ba779e3-e895-429a-ae16-4f1958ecde15.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/69250c00-f0b2-4c8f-8e7a-35887b67aa82.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/0cf9354a-8a3b-4e8b-bb37-6b0f4622d485.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/f996cb4e-4d28-4d7c-b98b-9d60f8813ebc.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/29b320b4-2285-49f5-84c2-64cdc2feb47a.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/8ccddd3a-d6d8-4acf-a053-c4cf8a42e9dc.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/2/@@images/40fa9105-5a3b-4ef6-aada-bd98aa6813f8.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3614051,
-     "width": 3968
-    }
-   ],
-   "parent": {},
-   "rating_jury": "Návrh dělí hmotu na menší objemy, které orientuje fasádami do náměstí Republiky, Senného trhu a ulice K. H. Borovského. Porota pozitivně vnímala drobnější měřítko budov odpovídající charakteru města. Veduta města je obohacena, drobnější hmoty vhodně doplňují kontext okolních domů a vymezují veřejné prostory – hranu Senného trhu, ulici Rokycanova a K. H. Borovského. Porota ocenila diferenciaci a kvalitu veřejných prostranství. Vnitřní dvůr je využit jako poloveřejný prostor – extenze vnitřních dispozic (terasa restaurace, vstup pro bytový dům a rozšíření multifunkčního sálu) vytváří příjemné lidské měřítko a intimní atmosféru. Vyčlenění části pro bytový dům je adekvátně artikulováno. Dům je samostatná hmota s vlastním vstupem a obchodními jednotkami v parteru. Umístění funkcí je logické, dispozice variabilní (hotelové pokoje / byty). Členění fasád je jednoduché, s důrazem na detail, což je v historickém prostředí důležité. \r\nDoporučení: Porota vnímá jako nedotažené řešení fasády do náměstí Republiky – vstupní portál ústí do zdi, asymetricky umístěné kulaté okno ve štítu působí nahodile, asymetrické dvojštíty se obtížněji sžijí s daným historickým prostředím. Otázky vyvolávaly také okenice, jejichž funkce a provedení jsou diskutabilní. Porota nebyla názorově jednotná ohledně rozvolněnosti navržené zástavby v tomto těsném místě navazujícím na náměstí.",
-   "result_type": "2",
-   "reward": 450000,
-   "special_payments": null,
-   "title": "2. cena",
-   "winner": "Studio COSMO s.r.o."
-  },
-  {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3",
-   "@type": "cka.competitionresult",
-   "another_type": null,
-   "authors": [
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-ehl-lukas",
-     "title": "Ing. arch. Lukáš Ehl"
-    },
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-koumar-tomas",
-     "title": "Ing. arch. Tomáš Koumar"
-    },
-    {
-     "title": "Ing. arch. Magdaléna Kupcová, Ing. arch. Jana Poupětová"
-    }
-   ],
-   "collaborators": [],
-   "id": "3",
-   "images": [
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/0043d9bd-cb9e-4fd3-a20a-961d09d8310c.jpeg",
-     "filename": "1.jpg",
-     "height": 5753,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/60a4f6e3-df87-4531-853d-93d601d7db18.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/9c123f26-abac-45bb-b8f8-79293697f9ae.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/d34b6876-f8ed-4dd6-8d42-5d76751cbe91.jpeg",
-       "height": 1360,
-       "width": 958
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/f2b51fa2-f426-45e8-8e07-c939a481fc14.jpeg",
-       "height": 1920,
-       "width": 1352
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/397670c5-b635-49ba-a38b-47d041d28469.jpeg",
-       "height": 2560,
-       "width": 1803
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/8c561ac8-0fc2-4818-ba66-bd72c6ffb584.jpeg",
-       "height": 400,
-       "width": 282
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/74570f2c-7a17-40cc-94a3-4dc1c1fa79da.jpeg",
-       "height": 768,
-       "width": 541
-      }
-     },
-     "size": 3448971,
-     "width": 4052
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/b568646b-1919-4565-8eee-168ce0816312.jpeg",
-     "filename": "2.jpg",
-     "height": 5753,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/bf8ea80f-f8a8-4969-aa85-9001636d1d1a.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/844c9b80-044b-4a59-ad4e-5dfe7c653358.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/87c5b163-4136-4f4f-ba7f-27e58ba3ce32.jpeg",
-       "height": 1360,
-       "width": 958
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/f43f164f-353c-45fd-b03c-8fbf8e15a97c.jpeg",
-       "height": 1920,
-       "width": 1352
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/f3b2ed39-2bd2-4ee8-b2b3-faf6ea75cabe.jpeg",
-       "height": 2560,
-       "width": 1803
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/7d17bcae-a80b-4f64-ac64-e2485c8a6692.jpeg",
-       "height": 400,
-       "width": 282
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/1b343754-bbb8-4bef-8432-018cfc256856.jpeg",
-       "height": 768,
-       "width": 541
-      }
-     },
-     "size": 2674884,
-     "width": 4052
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/c213d955-09d7-40c4-83a5-e824a79fcd1c.jpeg",
-     "filename": "3.jpg",
-     "height": 5753,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/bce04d37-ab51-4b91-bd9a-d9c45e9c174c.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/43b4bff3-77d1-42c5-88cd-3c28dabc23ff.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/3050e4c8-970f-45bd-b791-95a7a6e2f286.jpeg",
-       "height": 1360,
-       "width": 958
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/e33ff719-a737-4f50-97d9-2def7bb638d5.jpeg",
-       "height": 1920,
-       "width": 1352
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/824e7be5-c6fa-414f-9213-0d19462f5587.jpeg",
-       "height": 2560,
-       "width": 1803
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/72d0fff8-bddf-4c89-a032-cc4acb68cdfe.jpeg",
-       "height": 400,
-       "width": 282
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/1959c9fe-6d68-40cd-8395-f45b27f2782c.jpeg",
-       "height": 768,
-       "width": 541
-      }
-     },
-     "size": 3969009,
-     "width": 4052
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/06927cb1-1a71-4291-b5a1-0203f8629edb.jpeg",
-     "filename": "4.jpg",
-     "height": 5753,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/259827e1-f455-4505-bc56-15fc5dc99843.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/8a077d7d-6d9b-489f-ae7f-e189bb55eda3.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/2f4cdbe9-3b4f-42e7-8c04-2b2be84ad84e.jpeg",
-       "height": 1360,
-       "width": 958
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/4439a6db-b35c-496f-96e3-8ac52901ac01.jpeg",
-       "height": 1920,
-       "width": 1352
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/c9df2a95-73c2-489c-9cf1-c3b1b319dce3.jpeg",
-       "height": 2560,
-       "width": 1803
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/b9adb6cb-5bda-49c1-ab93-2dd4c5865553.jpeg",
-       "height": 400,
-       "width": 282
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3/@@images/cd57c338-1493-48c1-a1dd-2eef8953f42c.jpeg",
-       "height": 768,
-       "width": 541
-      }
-     },
-     "size": 3773275,
-     "width": 4052
-    }
-   ],
-   "parent": {},
-   "rating_jury": "Porota kladně hodnotí celkový urbanistický koncept, který interpretuje gotickou parcelaci. Směrem do náměstí se návrh obrací dvojicí štítů, kterými odkazuje na původní dům. Porota zvláště oceňuje atmosféru vnitřního soukromého dvora, utvářenou odstupňováním jednotlivých hmot, a rovněž kladně hodnotí práci s fyzickým modelem, který přesvědčivě prezentuje hmotový koncept. Pozitivně je hodnoceno také zapojení domu do života okolních veřejných prostranství – restaurace propojuje náměstí Republiky s vnitřním dvorem a pobytovou terasou, kavárna do Senného trhu podporuje oživení tohoto prostoru. Drobné provozovny v ulici K. H. Borovského doplňují aktivní parter domu. Pravidelné uspořádání traktů a dvojice komunikačních jader vytvářejí předpoklady pro budoucí změny využití. Jejich rozsah je však třeba ověřit s ohledem na nosný stěnový systém a mezonetové uspořádání části ubytovacích jednotek. Komunikační prostory nadzemních podlaží nabízejí různá zákoutí a výhledy a vytvářejí příjemné prostředí pro uživatele, byť za cenu mírně nižší dispoziční efektivity. Zděné obvodové stěny s omítkou odpovídají místnímu kontextu a finančnímu rámci. \r\nDoporučení: K dopracování porota i zástupci památkové péče doporučují především redukci celkové hmoty stavby s ohledem na celkový obestavěný objem a měřítko okolní zástavby. Boční průčelí je příliš vysoké a motiv štítu nadužívaný. Pozornost je třeba věnovat zejména snížení hmot směrem k Sennému trhu. Také hmoty orientované do ulice K. H. Borovského porota hodnotí jako předimenzované. Dále doporučuje konkrétně doložit možnosti přeměny hotelových jednotek na městské byty.",
-   "result_type": "3",
-   "reward": 275000,
-   "special_payments": null,
-   "title": "3. cena",
-   "winner": "EHL & KOUMAR ARCHITEKTI s.r.o."
-  },
-  {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1",
-   "@type": "cka.competitionresult",
-   "another_type": null,
-   "authors": [
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-fischer-marek",
-     "title": "Ing. arch. Marek Fischer"
-    },
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-barta-jan",
-     "title": "Ing. arch. Jan Bárta"
-    },
-    {
-     "title": "Ing. arch. Šimon Bierhanzl, MgA. Tereza Haunerová, MgA. Kamila Vaníčková, MgA. Jakub Zeman, Ing. arch. Matěj Šépka, Zuzanna Król"
-    }
-   ],
-   "collaborators": [],
-   "id": "3-1",
-   "images": [
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/b45d1348-b45b-468d-91a7-9ada242766f0.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/4caec733-6ecb-43c1-b9bb-0d3507a9bb18.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/339f8131-465b-4f01-a98a-c3ba63842c68.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/e24d2761-54e1-496e-a6f1-2d589f09f2e7.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/6d3362d7-ab96-456e-91b3-68303c00ea2a.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/8553efa4-5c4d-46de-bb9f-1d5cfa0b17ef.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/0e113061-b2bd-412f-b025-32e7b6e03987.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/0f8e3382-c35f-4280-ab1f-aaa43d973a87.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 4049419,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/4d786625-e722-48b3-87a9-86bde46e293e.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/6ebb7b7b-d502-4b07-9cb8-ec2c1b501b3c.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/463e117a-1185-41fc-85ea-b71f4efb30bb.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/b84ff4ee-fc82-4261-8d5e-cff8679ae3b0.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/1a255b42-3a55-429b-bd2f-ad4900529a44.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/4ebfe1fe-de8e-49a2-9b2b-5ae63c50ed5d.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/4647fcdb-95b0-4e4b-b3a4-77e3bf3971ca.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/bc88358c-adff-4d3c-89c5-0b508c5b9a7c.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3420369,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/bdf2cbb9-375c-47b0-b9c5-77ba8b37bb4b.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/cc101f5d-b176-4852-ab02-291f5c6f35eb.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/7b8ea45a-ae14-4a18-8d96-ba5395a0c110.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/08695496-3370-4fac-ba58-fc56a008d14f.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/7cf89ad4-7b12-4b8e-bb3c-fe080872ac09.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/ae754190-c334-45f1-813a-b78b1f527769.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/2b70bb0d-575a-4fdd-bf2b-5524079357ee.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/6f1f712a-c29b-44a9-a685-0155d1fefe4b.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 4888939,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/b21d997a-3a43-4de8-8182-a1fe9d66f1ac.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/a9f710ea-4e0f-4719-aba2-2ee42545ba02.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/54cb7331-b1e2-4752-8f73-697de42554b3.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/6994ee4a-404f-448f-90cc-9c7a74b993b7.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/54073ed0-9a1e-4869-9624-01d4bf9253a7.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/24adbc32-f9f9-4583-9679-07f726738925.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/d44f8a73-eb08-4e81-842c-acb75e47f2f0.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/3-1/@@images/f3d932ee-460d-4050-9e04-9034e98ccb19.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 4625136,
-     "width": 3968
-    }
-   ],
-   "parent": {},
-   "rating_jury": "Návrh ctí historické měřítko zástavby, působí celistvě a přesvědčivě se začleňuje do okolí, kterému nekonkuruje. Průčelí do náměstí Republiky je svébytné, a přitom pokorné v jemné citaci původního historického objektu. Členění souboru odkazuje na princip historické parcelace, působí přirozeně, přestože původní půdorysnou stopu důsledně nesleduje. Rozdrobení hmoty a vznik zákoutí a průchodů do dvora dávají intenzivně využitému parteru vlastní identitu a velký potenciál. Dvorek s pavlačemi nabízí různé možnosti využití i sociálních interakcí. Řešení ubytovací části umožňuje pružně reagovat na případnou změnu využití na dlouhodobé nájemní bydlení i na jeho souběžné fungování s hotelovým provozem. Drobnější lidské měřítko a propojení obchodního parteru s poloveřejným dvorem vytvářejí dobré předpoklady pro dlouhodobě fungující živou součást města. Soubor je pro uživatele přehledný, působí neformálně, ale přitom důstojně odpovídá svému umístění v centru města. Sdílená komunikační jádra a pavlačový přístup podporují hospodárnost řešení. Návrh je výrazově střídmý, naplňuje požadovanou ubytovací kapacitu a svůj stavební objem dokáže členit tak, aby v historickém prostředí nepůsobil předimenzovaně. \r\nDoporučení: V případě dalšího rozpracování návrhu porota doporučuje revizi uličních fasád, především průčelí do náměstí Republiky, s cílem posílit jeho reprezentativnost při zachování celkové střídmosti a přiměřeného měřítka. Porota nebyla názorově jednotná ohledně rozvolněnosti navržené zástavby v tomto těsném místě navazujícím na náměstí. Z pohledu památkové péče spodní část nenavazuje na půdorys a hmoty zaniklých domů a průčelí do Senného trhu nemá vlastnosti průčelí, která má vymezovat poměrně významný veřejný prostor.",
-   "result_type": "3",
-   "reward": 275000,
-   "special_payments": null,
-   "title": "3. cena",
-   "winner": "PAPUNDEKL ARCHITEKTI s.r.o."
-  },
-  {
-   "@id": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena",
-   "@type": "cka.competitionresult",
-   "another_type": "Odměna",
-   "authors": [
-    {
-     "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-heyworth-eva",
-     "title": "Ing. arch. Eva Heyworth"
-    },
-    {
-     "title": "Ing. arch. Adam Brich, Ing. arch. Valerie Heyworth, Ing. arch. Barbora Novotná"
-    }
-   ],
-   "collaborators": [],
-   "id": "odmena",
-   "images": [
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/ba67e159-9c62-4b4c-a40e-85902c76ad5b.jpeg",
-     "filename": "1.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/aa10cd3f-1afc-4d43-b8a3-9b51fec08723.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/553a1fa5-b597-48f0-8e5d-f154083a7418.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/9b902d86-a992-4e90-ae41-7df0ad2741c7.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/048fbda0-c66b-40ef-80e6-7fea40670c6d.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/2924021c-09a5-490e-bd83-d564ff18b24e.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/34e9186e-459e-4bd6-a7c6-4587f3721695.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/17e43155-24e8-4276-b6ea-d5a22da0f87b.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3345785,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/b5758897-3f28-4723-865d-9a779d41a630.jpeg",
-     "filename": "2.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/e8c83fea-8dee-4cae-87b0-052d9a79b3a7.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/bc4ca169-c82f-4b5d-8b02-519844d9d35e.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/31bd1cef-fe76-41b0-99ab-94c1a0363e65.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/dfe1016d-6613-433f-b795-eadbe6a3d55d.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/9f22e2f4-75f1-40b4-a0b9-2a049d6e9111.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/101e3c4d-833b-483c-b163-a35175fa00e9.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/467946ca-9408-4861-aae9-e3e21dfff726.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 2597999,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/04547c2c-a6ce-42ad-896b-d5c189b1df1b.jpeg",
-     "filename": "3.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/8d798fe3-df34-4493-a8dd-4f08355ba2d0.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/15679b55-415c-483a-8d0d-1d4b23c4d169.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/332a5b2f-68f7-46cf-9d21-b514ba340f17.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/3d3270dc-3a2a-4f3a-bc8c-49c2665cc7ed.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/382b1c98-394c-4f14-8242-24a34ee9b223.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/c94eace1-6815-4c24-85a7-9000001bf3a3.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/cfa03ec8-5759-4895-ac40-f87516b7de9b.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 3674213,
-     "width": 3968
-    },
-    {
-     "content-type": "image/jpeg",
-     "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/f9ae6111-643a-40bc-9f96-62508f67d48a.jpeg",
-     "filename": "4.jpg",
-     "height": 5669,
-     "scales": {
-      "thumb": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/fdc20767-ec22-4f8b-9f4a-3e9ce905e584.jpeg",
-       "height": 128,
-       "width": 90
-      },
-      "tile": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/c22dc66b-4e0f-431f-b4dd-d804fee05c8e.jpeg",
-       "height": 64,
-       "width": 45
-      },
-      "w1360": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/0ac0276e-fa1c-4b87-b5aa-ae947168a864.jpeg",
-       "height": 1360,
-       "width": 951
-      },
-      "w1920": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/4a0fcb15-4941-4792-a97b-c3c93d4b50c3.jpeg",
-       "height": 1920,
-       "width": 1343
-      },
-      "w2560": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/dd3ae4ed-7eec-4075-9a6b-f53e1ded5449.jpeg",
-       "height": 2560,
-       "width": 1792
-      },
-      "w400": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/df2733d7-827a-494a-9243-795abe8747bd.jpeg",
-       "height": 400,
-       "width": 280
-      },
-      "w768": {
-       "download": "https://www.cka.cz/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/odmena/@@images/6764f2a1-cc18-4fb4-af48-79744d42a8db.jpeg",
-       "height": 768,
-       "width": 537
-      }
-     },
-     "size": 2883167,
-     "width": 3968
-    }
-   ],
-   "parent": {},
-   "rating_jury": "Návrh představuje jeden z přístupů k soutěžním návrhům, kdy se schematicky replikuje původní ikonický dvojštít. Do této repliky vstupuje abstraktní kompozice oken. Fasáda do náměstí je hlavní část hotelu, pokoje jsou umístěny v klidové části ve dvoře. Druhá hmota návrhu je solitérní objekt, který uzavírá Senný trh. Porota kladně hodnotí přehlednou dispozici a umírněné hmotové řešení, stejně jako urbanistické rozvržení. Samostatná hmota umožňuje případný provoz městských bytů. Nevýhodou návrhu je vytváření nových veřejných a poloveřejných prostorů. Porota nebyla jednotná v názoru na vhodnost řešení fasády směrem do náměstí. Z pohledu památkové péče chybí vymezení ulice K. H. Borovského, u spodní části chybí městský parter a opakování dvojice štítů na druhém objektu je považováno za méně vhodné.",
-   "result_type": "100",
-   "reward": 100000,
-   "special_payments": null,
-   "title": "Odměna",
-   "winner": "Ing. arch. Adam Brich, Ing. arch. Valerie Heyworth, Ing. arch. Barbora Novotná, Ing. arch. Eva Heyworth"
-  }
- ],
+ "items": [],
  "jury": null,
  "jury_members_dependent": [
   {
-   "title": "Mgr. Petr Vrána, starosta města Tachov"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-hlavacek-petr",
+   "title": "Ing. arch. Petr Hlaváček"
   },
   {
-   "title": "Mgr. et Mgr. Jan Straka, místostarosta pro finance města"
+   "title": "Mgr. David Bouz"
   },
   {
-   "title": "Ing. Helena Červinková, Odbor rozvoje a investic"
+   "title": "Mgr. Pavel Křeček"
   }
  ],
  "jury_members_independent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-chalupa-marek",
-   "title": "Ing. arch. Marek Chalupa"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-halir-adam",
+   "title": "Ing. arch. Adam Halíř"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-zabran-jiri",
-   "title": "Ing. arch. Jiří Zábran"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-zdebska-marketa",
+   "title": "MgA. Markéta Žáček Zdebská"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-chmel-zdenek",
-   "title": "Ing. arch. Zdeněk Chmel"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-fiser-michal",
+   "title": "Ing. arch. MgA. Michal Fišer"
   },
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-ricny-jan",
-   "title": "MgA. Jan Říčný"
+   "title": "Ing. arch. Filip Tittl"
   }
  ],
  "jury_president": null,
- "jury_president_profile": {
-  "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-chalupa-marek",
-  "@type": "cka.profile",
-  "contact_email": "office@chaa.cz",
-  "contact_phone": "603 237 877",
-  "contact_phone_alt": null,
-  "description": "",
-  "position": null,
-  "review_state": "approved",
-  "title": "Ing. arch. Marek Chalupa"
- },
+ "jury_president_profile": null,
  "jury_substitutes_dependent": [
   {
-   "title": "Pavel Bluma, Odbor rozvoje a investic"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kolarikova-lada",
+   "title": "Ing. arch. Lada Kolaříková"
   },
   {
-   "title": "Ing. Vít Rožmberský, M. A., radní pro rozvoj"
+   "title": "Ing. Jitka Romanov"
   }
  ],
  "jury_substitutes_independent": [
   {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kommova-veronika",
-   "title": "Ing. arch. Veronika Kommová"
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-stratil-bronislav",
+   "title": "MgA. Bronislav Stratil"
+  },
+  {
+   "title": "Ing. Milota Sidorová, Ph.D."
   }
  ],
  "language_text": null,
  "layout": "display",
  "location": {
-  "lat": 49.7952144,
-  "lng": 12.6335239
+  "lat": 50.0846381,
+  "lng": 14.4726308
  },
- "modified": "2026-12-08T10:49:22+00:00",
- "more_info_url": "https://zakazky.tachov-mesto.cz/contract_display_320.html",
+ "modified": "2026-12-10T09:31:06+00:00",
+ "more_info_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001608",
  "more_information": null,
- "organizer": "Advokátní kancelář Dohnal & Bernard, s. r. o., Klokotská 103, 390 01 Tábor",
+ "organizer": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno",
  "organizers": [
   {
-   "title": "Advokátní kancelář Dohnal & Bernard, s. r. o., Klokotská 103, 390 01 Tábor"
+   "title": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno"
   }
  ],
  "parent": {
@@ -1237,28 +146,23 @@
  "participants": [],
  "participants_custom": null,
  "participation_requests_date": null,
- "price_total": 1700000,
+ "price_total": null,
  "processor_competitive_conditions_description": null,
  "processor_competitive_conditions_name": null,
  "publication_date": null,
  "related_city": null,
- "report": {
-  "content-type": "application/pdf",
-  "download": "https://www.cka.cz/++api++/souteze/databaze/mestsky-dum-na-namesti-republiky-v-tachove/@@download/report",
-  "filename": "2026-10-22-protokol-posouzeni-navrhu-tachov_verse 3.pdf",
-  "size": 981398
- },
- "results_publication_date": "2026-12-08",
+ "report": null,
+ "results_publication_date": null,
  "review_state": "published",
  "submission_deadline": null,
  "submit_questions_date": null,
- "submitted_proposals_number": 32,
+ "submitted_proposals_number": null,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmětem soutěže</strong> byl návrh novostavby polyfunkčního městského domu na náměstí Republiky v Tachově. Nový objekt nahradí stávající Dům potravin, jehož technický stav, dispoziční řešení a architektonická kvalita již nevyhovují současným požadavkům a bude demolován. Cílem soutěže bylo nalézt kvalitní, soudobý, realistický architektonický návrh, který bude mít společenský a kulturní přínos, dodá nové impulzy do centra města, posílí jeho atraktivitu, přispěje ke kultivaci prostoru a přirozeně naváže na charakter historického prostředí městské památkové zóny. Návrh měl přirozeně doplnit městskou strukturu historického jádra a kultivovaně navázat na charakter místa. Dům by měl být sebevědomý a zároveň pokorný, vyjadřovat svým jazykem současnost, ale zároveň respekt k městské památkové zóně, do níž vstupuje, a vytvořit přirozenou součást kulturní paměťové vrstvy Tachova. </p>\n<p><strong>Architektonická soutěž o návrh, otevřená, jednofázová, projektová.</strong></p>",
+  "data": "<p><strong>Předmětem soutěže</strong> je urbanisticko-architektonický návrh konverze a dostavby areálu Nákladového nádraží Žižkov jako nemovité kulturní památky.</p>\n<p><strong>Urbanisticko-architektonická, otevřená, anonymní dvoufázová, projektová soutěž o návrh.</strong></p>\n<h3/>",
   "encoding": "utf-8"
  },
- "title": "Městský dům na náměstí Republiky v Tachově",
+ "title": "Konverze a dostavba Nákladového nádraží Žižkov",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],

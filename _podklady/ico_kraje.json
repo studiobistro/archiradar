@@ -7952,5 +7952,200 @@
   "kraj": "Středočeský",
   "obec": "Kladno",
   "nazev": "Zdravotnická záchranná služba Středočeského kraje, příspěvková organizace"
+ },
+ "00056324": {
+  "kraj": "Jihomoravský",
+  "obec": "Boskovice",
+  "nazev": "Střední škola André Citroëna Boskovice, příspěvková organizace"
+ },
+ "00193895": {
+  "kraj": "Pardubický",
+  "obec": "Moravská Třebová",
+  "nazev": "Nemocnice následné péče Moravská Třebová"
+ },
+ "00219321": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Integrovaná střední škola automobilní Brno, příspěvková organizace"
+ },
+ "00236624": {
+  "kraj": "Středočeský",
+  "obec": "Záboří nad Labem",
+  "nazev": "Obec Záboří nad Labem"
+ },
+ "00250074": {
+  "kraj": "Jihočeský",
+  "obec": "Ražice",
+  "nazev": "Obec Ražice"
+ },
+ "00260771": {
+  "kraj": "Liberecký",
+  "obec": "Nový Bor",
+  "nazev": "Město Nový Bor"
+ },
+ "00263061": {
+  "kraj": "Liberecký",
+  "obec": "Osečná",
+  "nazev": "Město Osečná"
+ },
+ "00267279": {
+  "kraj": "Vysočina",
+  "obec": "Česká Bělá",
+  "nazev": "Městys Česká Bělá"
+ },
+ "00283347": {
+  "kraj": "Jihomoravský",
+  "obec": "Mikulov",
+  "nazev": "Město Mikulov"
+ },
+ "00283444": {
+  "kraj": "Jihomoravský",
+  "obec": "Novosedly",
+  "nazev": "Obec Novosedly"
+ },
+ "00296252": {
+  "kraj": "Olomoucký",
+  "obec": "Norberčany",
+  "nazev": "Obec Norberčany"
+ },
+ "00299456": {
+  "kraj": "Olomoucký",
+  "obec": "Slatinice",
+  "nazev": "Obec Slatinice"
+ },
+ "00304352": {
+  "kraj": "Zlínský",
+  "obec": "Valašská Bystřice",
+  "nazev": "Obec Valašská Bystřice"
+ },
+ "00492868": {
+  "kraj": "Moravskoslezský",
+  "obec": "Nýdek",
+  "nazev": "Obec Nýdek"
+ },
+ "00556432": {
+  "kraj": "Ústecký",
+  "obec": "Staňkovice",
+  "nazev": "Obec Staňkovice"
+ },
+ "00637530": {
+  "kraj": "Jihomoravský",
+  "obec": "Nová Ves",
+  "nazev": "Obec Nová Ves"
+ },
+ "00638013": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Střední škola polytechnická Brno, Jílová, příspěvková organizace"
+ },
+ "00638765": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední zdravotnická škola"
+ },
+ "00639133": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední škola elektrotechniky a strojírenství"
+ },
+ "00842001": {
+  "kraj": "Vysočina",
+  "obec": "Nové Město na Moravě",
+  "nazev": "Nemocnice Nové Město na Moravě, příspěvková organizace"
+ },
+ "00879444": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Nemocnice Na Františku"
+ },
+ "04521811": {
+  "kraj": "Olomoucký",
+  "obec": "Kozlov",
+  "nazev": "Obec Kozlov"
+ },
+ "14891522": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Akademie řemesel Praha - Střední škola technická"
+ },
+ "17496578": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "DORADO invest a.s."
+ },
+ "18383696": {
+  "kraj": "Ústecký",
+  "obec": "Chomutov",
+  "nazev": "Střední škola technická, gastronomická a automobilní, Chomutov, příspěvková organizace"
+ },
+ "26360870": {
+  "kraj": "Plzeňský",
+  "obec": "Horažďovice",
+  "nazev": "Nemocnice následné péče LDN Horažďovice, s.r.o."
+ },
+ "44164122": {
+  "kraj": "Jihomoravský",
+  "obec": "Veselí nad Moravou",
+  "nazev": "Římskokatolická farnost Veselí nad Moravou"
+ },
+ "44947909": {
+  "kraj": "Jihomoravský",
+  "obec": "Tišnov",
+  "nazev": "Nemocnice Tišnov, příspěvková organizace"
+ },
+ "47274654": {
+  "kraj": "Ústecký",
+  "obec": "Děčín",
+  "nazev": "Střední škola zahradnická a zemědělská Antonína Emanuela Komerse, Děčín-Libverda, příspěvková organizace"
+ },
+ "47366630": {
+  "kraj": "Vysočina",
+  "obec": "Jihlava",
+  "nazev": "Zdravotnická záchranná služba Kraje Vysočina, příspěvková organizace"
+ },
+ "47672315": {
+  "kraj": "Moravskoslezský",
+  "obec": "Bohumín",
+  "nazev": "BM servis a.s."
+ },
+ "49370227": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Nejvyšší kontrolní úřad"
+ },
+ "60071397": {
+  "kraj": "Jihočeský",
+  "obec": "Tábor",
+  "nazev": "COMETT PLUS, spol. s r.o."
+ },
+ "61357294": {
+  "kraj": "Ústecký",
+  "obec": "Žatec",
+  "nazev": "Obchodní akademie a Střední odborná škola zemědělská a ekologická, Žatec, příspěvková organizace"
+ },
+ "61386855": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Smíchovská střední škola, příspěvková organizace"
+ },
+ "62157124": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Veterinární univerzita Brno"
+ },
+ "64827500": {
+  "kraj": "Pardubický",
+  "obec": "Česká Třebová",
+  "nazev": "Eko Bi s.r.o."
+ },
+ "70631832": {
+  "kraj": "Moravskoslezský",
+  "obec": "Ostrava",
+  "nazev": "Domov Sluníčko, Ostrava-Vítkovice, příspěvková organizace"
+ },
+ "71154639": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "VICTORIA Vysokoškolské sportovní centrum Ministerstva školství, mládeže a tělovýchovy"
  }
 }
