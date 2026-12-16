@@ -1,141 +1,81 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
+ "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska",
  "@type": "cka.competition",
- "announcement_date": "2026-12-03",
- "announcer_description": "Blanická 1008/28, 120 00 Praha 2",
- "announcer_name": "TRADE CENTRE PRAHA a.s.",
+ "announcement_date": null,
+ "announcer_description": "Náměstí Na Městečku 72, 664 71, Veverská Bítýška",
+ "announcer_name": "Město Veverská Bitýška",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
  "cka_opinion": null,
- "competing_designs_date": "2027-05-31T15:00:00",
+ "competing_designs_date": null,
  "competing_designs_date2": null,
  "competition_contractor_type": null,
  "competition_from_date": null,
  "competition_project_state": null,
  "competition_regularity": {
-  "title": "Regulérní",
-  "token": "regular"
+  "title": "Nevyžadující regulérnost",
+  "token": "unverified"
  },
- "competition_secretary_description": "Tel.: +420723409175\r\nE-mail: zakazky@urbanlegal.cz",
- "competition_secretary_name": "Mgr. Jan Sedláček",
+ "competition_secretary_description": null,
+ "competition_secretary_name": null,
  "competition_state": {
-  "title": "Probíhající",
-  "token": "3"
+  "title": "V přípravě",
+  "token": "2"
  },
  "competition_subject": null,
  "competition_to_date": null,
  "country": null,
- "created": "2026-09-01T08:19:26+00:00",
- "decision_date": "2026-11-24",
+ "created": "2026-10-09T11:57:23+00:00",
+ "decision_date": null,
  "end_date": null,
  "end_date_of_the_competition": null,
- "estimated_price": 7650000,
+ "estimated_price": null,
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2026-12-03",
- "fairness_approval_date": "2026-11-24",
- "id": "konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1",
+ "expected_publication_date": "2027-01-15",
+ "fairness_approval_date": null,
+ "id": "namesti-na-mestecku-veverska-bityska",
  "identifier": null,
- "irregular_attachments": [
-  {
-   "content-type": "application/pdf",
-   "download": "https://www.cka.cz/++api++/souteze/databaze/konverze-a-dostavba-nizkonakladoveho-nadrazi-zizkov-1/@@download/irregular_attachment1",
-   "filename": "Regulérnost_Konverze a dostavba nákladového Nádraží Žižkov.pdf",
-   "size": 54675,
-   "title": "Regulérnost ČKA"
-  }
- ],
+ "irregular_attachments": [],
  "is_appreciated": false,
  "is_foreign": false,
  "items": [],
  "jury": null,
- "jury_members_dependent": [
-  {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-hlavacek-petr",
-   "title": "Ing. arch. Petr Hlaváček"
-  },
-  {
-   "title": "Mgr. David Bouz"
-  },
-  {
-   "title": "Mgr. Pavel Křeček"
-  }
- ],
- "jury_members_independent": [
-  {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-halir-adam",
-   "title": "Ing. arch. Adam Halíř"
-  },
-  {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-zdebska-marketa",
-   "title": "MgA. Markéta Žáček Zdebská"
-  },
-  {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-mga-fiser-michal",
-   "title": "Ing. arch. MgA. Michal Fišer"
-  },
-  {
-   "title": "Ing. arch. Filip Tittl"
-  }
- ],
+ "jury_members_dependent": [],
+ "jury_members_independent": [],
  "jury_president": null,
  "jury_president_profile": null,
- "jury_substitutes_dependent": [
-  {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-kolarikova-lada",
-   "title": "Ing. arch. Lada Kolaříková"
-  },
-  {
-   "title": "Ing. Jitka Romanov"
-  }
- ],
- "jury_substitutes_independent": [
-  {
-   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/mga-stratil-bronislav",
-   "title": "MgA. Bronislav Stratil"
-  },
-  {
-   "title": "Ing. Milota Sidorová, Ph.D."
-  }
- ],
+ "jury_substitutes_dependent": [],
+ "jury_substitutes_independent": [],
  "language_text": null,
  "layout": "display",
- "location": {
-  "lat": 50.0846381,
-  "lng": 14.4726308
- },
- "modified": "2026-12-10T09:31:06+00:00",
- "more_info_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001608",
+ "modified": "2026-12-15T09:37:36+00:00",
+ "more_info_url": null,
  "more_information": null,
- "organizer": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno",
- "organizers": [
-  {
-   "title": "Urban legal, advokátní kancelář s.r.o. Sídlo: Slovákova 279/11, Veveří, 602 00 Brno"
-  }
- ],
+ "organizer": null,
  "parent": {
   "@id": "https://www.cka.cz/souteze/databaze",
   "@type": "cka.page",
@@ -159,10 +99,10 @@
  "submitted_proposals_number": null,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmětem soutěže</strong> je urbanisticko-architektonický návrh konverze a dostavby areálu Nákladového nádraží Žižkov jako nemovité kulturní památky.</p>\n<p><strong>Urbanisticko-architektonická, otevřená, anonymní dvoufázová, projektová soutěž o návrh.</strong></p>\n<h3/>",
+  "data": "<p><strong>Předmětem soutěže </strong>je obnova a revitalizace náměstí Na městečku a jeho okolí ve Veverské Bítýšce.</p>\n<p><strong>Architektonicko-urbanistická, otevřená, jednofázová, projektová, anonymní soutěž.</strong></p>",
   "encoding": "utf-8"
  },
- "title": "Konverze a dostavba Nákladového nádraží Žižkov",
+ "title": "Náměstí Na městečku - Veverská Bitýška",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],
