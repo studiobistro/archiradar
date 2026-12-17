@@ -1,30 +1,30 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/namesti-na-mestecku-veverska-bityska",
+ "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up",
  "@type": "cka.competition",
  "announcement_date": null,
- "announcer_description": "Náměstí Na Městečku 72, 664 71, Veverská Bítýška",
- "announcer_name": "Město Veverská Bitýška",
+ "announcer_description": "Křížkovského 511/8, 779 00 Olomouc",
+ "announcer_name": "Univerzita Palackého v Olomouci",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
@@ -47,7 +47,7 @@
  "competition_subject": null,
  "competition_to_date": null,
  "country": null,
- "created": "2026-10-09T11:57:23+00:00",
+ "created": "2026-12-16T13:36:59+00:00",
  "decision_date": null,
  "end_date": null,
  "end_date_of_the_competition": null,
@@ -55,9 +55,9 @@
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2027-01-15",
+ "expected_publication_date": "2027-01-20",
  "fairness_approval_date": null,
- "id": "namesti-na-mestecku-veverska-bityska",
+ "id": "education-conference-center-up-edcon-up",
  "identifier": null,
  "irregular_attachments": [],
  "is_appreciated": false,
@@ -72,7 +72,7 @@
  "jury_substitutes_independent": [],
  "language_text": null,
  "layout": "display",
- "modified": "2026-12-15T09:37:36+00:00",
+ "modified": "2026-12-16T13:37:08+00:00",
  "more_info_url": null,
  "more_information": null,
  "organizer": null,
@@ -99,10 +99,10 @@
  "submitted_proposals_number": null,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmětem soutěže </strong>je obnova a revitalizace náměstí Na městečku a jeho okolí ve Veverské Bítýšce.</p>\n<p><strong>Architektonicko-urbanistická, otevřená, jednofázová, projektová, anonymní soutěž.</strong></p>",
+  "data": "<p><strong>Předmětem soutěže o návrh</strong> je zpracování řešení celouniverzitního konferenčního centra a nového výukového objektu Právnické fakulty. Záměrem zadavatele je rozvoj lokality v těsné návaznosti na historické městské centrum.</p>\n<p><strong>Architektonická, otevřená, dvoufázová, anonymní, projektová soutěž o návrh.</strong></p>\n<ol/>",
   "encoding": "utf-8"
  },
- "title": "Náměstí Na městečku - Veverská Bitýška",
+ "title": "Education & Conference Center UP (EDCON UP)",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],
