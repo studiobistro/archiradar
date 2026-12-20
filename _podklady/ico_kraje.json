@@ -9352,5 +9352,65 @@
   "kraj": "Praha",
   "obec": "Praha",
   "nazev": "Agentura pro podporu podnikání a investic CzechInvest"
+ },
+ "00025267": {
+  "kraj": "Moravskoslezský",
+  "obec": "Ostrava",
+  "nazev": "Okresní soud v Ostravě"
+ },
+ "00226220": {
+  "kraj": "Zlínský",
+  "obec": "Návojná",
+  "nazev": "Obec Návojná"
+ },
+ "00234745": {
+  "kraj": "Středočeský",
+  "obec": "Otvovice",
+  "nazev": "Obec Otvovice"
+ },
+ "00240834": {
+  "kraj": "Středočeský",
+  "obec": "Svojetice",
+  "nazev": "Obec Svojetice"
+ },
+ "00246905": {
+  "kraj": "Jihočeský",
+  "obec": "Kardašova Řečice",
+  "nazev": "Město Kardašova Řečice"
+ },
+ "00256536": {
+  "kraj": "Plzeňský",
+  "obec": "Čížkov",
+  "nazev": "Obec Čížkov"
+ },
+ "00264466": {
+  "kraj": "Ústecký",
+  "obec": "Štětí",
+  "nazev": "Město Štětí"
+ },
+ "00294730": {
+  "kraj": "Vysočina",
+  "obec": "Lísek",
+  "nazev": "Obec Lísek"
+ },
+ "00509728": {
+  "kraj": "Středočeský",
+  "obec": "Lhotka",
+  "nazev": "Obec Lhotka"
+ },
+ "00639966": {
+  "kraj": "Středočeský",
+  "obec": "Roztoky",
+  "nazev": "Obec Roztoky"
+ },
+ "70948062": {
+  "kraj": "Ústecký",
+  "obec": "Snědovice",
+  "nazev": "Ústav sociální péče pro tělesně postižené dospělé Snědovice, příspěvková organizace"
+ },
+ "75008271": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "Archeologické centrum Olomouc, příspěvková organizace"
  }
 }
