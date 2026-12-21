@@ -1101,8 +1101,8 @@ def fetch_profiles(since):
     for row in profile_list():
         last = state.get(row["profil"])
         is_ta = re.search(r"tenderarena|egordion", row["profil"])
-        if row["v_oboru"] > 0:  # Tender arena is rate-limited: its profiles every 3 days (open tenders come via its search)
-            ok = last is None or last <= (today - timedelta(days=3 if is_ta else 1)).isoformat()
+        if row["v_oboru"] > 0:  # Tender arena is rate-limited (~400 reads/run): its profiles every 5 days (open tenders come via its search)
+            ok = last is None or last <= (today - timedelta(days=5 if is_ta else 1)).isoformat()
         else:  # weekly, first pass spread over the week by a stable hash
             ok = (last <= (today - timedelta(days=7)).isoformat()) if last else \
                  (sum(row["profil"].encode()) % 7 == today.weekday())
