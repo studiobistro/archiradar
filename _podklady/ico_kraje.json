@@ -9412,5 +9412,35 @@
   "kraj": "Olomoucký",
   "obec": "Olomouc",
   "nazev": "Archeologické centrum Olomouc, příspěvková organizace"
+ },
+ "00002542": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Puncovní úřad"
+ },
+ "00027073": {
+  "kraj": "Středočeský",
+  "obec": "Průhonice",
+  "nazev": "Výzkumný ústav pro krajinu, v. v. i."
+ },
+ "00215686": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Krajský soud v Českých Budějovicích"
+ },
+ "00246221": {
+  "kraj": "Jihočeský",
+  "obec": "Zubčice",
+  "nazev": "Obec Zubčice"
+ },
+ "00269379": {
+  "kraj": "Královéhradecký",
+  "obec": "Předměřice nad Labem",
+  "nazev": "Obec Předměřice nad Labem"
+ },
+ "48133035": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Základní škola a mateřská škola ZRAK, Praha 2, nám. Míru 19"
  }
 }
