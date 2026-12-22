@@ -460,10 +460,10 @@
 })();
 </script>
 <script>
-// Feedback: posted to a Google Apps Script web app (stores to a Google Sheet + e-mails a notification).
-// Until FEEDBACK_URL is set, the button is hidden.
+// Feedback: posted straight into a Google Form (responses + e-mail notifications live in the form).
 (function () {
-  const FEEDBACK_URL = "";
+  const FEEDBACK_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfC50KlZA0JswSLWDLKcRN3jF4Zh4ISAafX4E8wq9OuyX5ICw/formResponse";
+  const F_TEXT = "entry.930036865", F_CONTACT = "entry.1286831387";
   const $ = id => document.getElementById(id);
   const back = $("fbBack"), form = $("fbForm"), text = $("fbText"), msg = $("fbMsg"), send = $("fbSend");
   if (!FEEDBACK_URL) { $("fbOpen").style.display = "none"; return; }
@@ -480,9 +480,11 @@
     if (body.length < 3) { msg.textContent = "Napište prosím pár slov."; return; }
     send.disabled = true; msg.textContent = "Odesílám…";
     try {
-      // text/plain + no-cors: no preflight, Apps Script reads e.postData.contents
-      await fetch(FEEDBACK_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" },
-        body: JSON.stringify({ text: body, contact: $("fbContact").value.trim(), page: location.href.split("?")[0] }) });
+      // no-cors form post: the response is opaque, Google Forms stores it like a manual submission
+      const data = new URLSearchParams();
+      data.append(F_TEXT, body);
+      data.append(F_CONTACT, $("fbContact").value.trim());
+      await fetch(FEEDBACK_URL, { method: "POST", mode: "no-cors", body: data });
       text.value = ""; $("fbContact").value = "";
       msg.textContent = "Díky! Námět jsme dostali.";
       setTimeout(close, 1800);
