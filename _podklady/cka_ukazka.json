@@ -1,30 +1,30 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/education-conference-center-up-edcon-up",
+ "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska",
  "@type": "cka.competition",
  "announcement_date": null,
- "announcer_description": "Křížkovského 511/8, 779 00 Olomouc",
- "announcer_name": "Univerzita Palackého v Olomouci",
+ "announcer_description": "Dominikánské nám. 196/1, 602 00 Brno",
+ "announcer_name": "Statutární město Brno",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
@@ -47,7 +47,7 @@
  "competition_subject": null,
  "competition_to_date": null,
  "country": null,
- "created": "2026-12-16T13:36:59+00:00",
+ "created": "2026-07-28T08:50:48+00:00",
  "decision_date": null,
  "end_date": null,
  "end_date_of_the_competition": null,
@@ -55,9 +55,9 @@
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2027-01-20",
+ "expected_publication_date": "2027-01-13",
  "fairness_approval_date": null,
- "id": "education-conference-center-up-edcon-up",
+ "id": "umelecke-dilo-s-vodnim-prvkem-ceska",
  "identifier": null,
  "irregular_attachments": [],
  "is_appreciated": false,
@@ -72,7 +72,7 @@
  "jury_substitutes_independent": [],
  "language_text": null,
  "layout": "display",
- "modified": "2026-12-16T13:37:08+00:00",
+ "modified": "2026-12-21T13:50:09+00:00",
  "more_info_url": null,
  "more_information": null,
  "organizer": null,
@@ -99,10 +99,10 @@
  "submitted_proposals_number": null,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmětem soutěže o návrh</strong> je zpracování řešení celouniverzitního konferenčního centra a nového výukového objektu Právnické fakulty. Záměrem zadavatele je rozvoj lokality v těsné návaznosti na historické městské centrum.</p>\n<p><strong>Architektonická, otevřená, dvoufázová, anonymní, projektová soutěž o návrh.</strong></p>\n<ol/>",
+  "data": "<p><strong>Předmětem soutěže</strong> je návrh na vytvoření autorského uměleckého díla s vodním prvkem (dále také „dílo“), v zadavatelem vymezeném prostoru rozdvojení ulice Česká a ulice Veselá v centru města Brna. Návrh musí respektovat významnost místa (Česká ulice jako hlavní městské korzo je jednou z nejvýznamnějších a nejrušnějších pěších zón v centru města Brna s bohatou historií kulturního dění, viz příloha č. 01). Nový prvek musí být uměleckým dílem, od kterého se očekává vysoká výtvarná úroveň. Návrh musí splňovat požadavek na zachování výtvarné kvality i v zimním období, kdy bude objekt od vodního média odpojen. Je nutné respektovat požadavek trvanlivosti a odolnosti vůči klimatickým vlivům a možným vandalským zásahům. Pojetí včetně materiálové skladby bude ponecháno na kreativitě autora. Mezi funkční požadavky na řešení návrhu/díla patří chlazení okolí, vzduchu a dlážděného povrchu v letních měsících včetně vyvolání efektu vodní mlhy.</p>\n<p><strong>Umělecko-architektonická, otevřená, dvoufázová, projektová soutěž o návrh.</strong></p>\n<p><strong> </strong></p>\n<p/>",
   "encoding": "utf-8"
  },
- "title": "Education & Conference Center UP (EDCON UP)",
+ "title": "Umělecké dílo s vodním prvkem - Česká",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],
