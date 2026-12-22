@@ -1,3 +1,4 @@
+/** @OnlyCurrentDoc */
 // Archiradar - zpětná vazba. Vložit do Google Sheetu "Archiradar – zpětná vazba"
 // (Rozšíření → Apps Script), nasadit jako webovou aplikaci: spouštět jako já, přístup kdokoli.
 const NOTIFY = Session.getEffectiveUser().getEmail();
