@@ -34,6 +34,23 @@
   .refresh { all: unset; cursor: pointer; font-size: 14px; color: var(--ikb); padding: 6px 14px; border: 1px solid var(--line); border-radius: 99px; }
   .refresh:hover { border-color: var(--ikb); }
   .refresh.busy { color: #fff; background: var(--coral); border-color: var(--coral); cursor: progress; }
+  .feedback-btn { all: unset; cursor: pointer; font-size: 14px; color: #fff; background: var(--coral); padding: 6px 14px; border-radius: 99px; }
+  .feedback-btn:hover { background: var(--ikb); }
+  .fb-back { position: fixed; inset: 0; background: rgba(0,47,167,.18); display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+  .fb-back.open { display: flex; }
+  .fb { background: #fff; border-radius: 16px; padding: 24px; width: 100%; max-width: 520px; box-shadow: 0 12px 40px rgba(0,47,167,.18); }
+  .fb h2 { font-weight: 400; font-size: 24px; margin: 0 0 6px; }
+  .fb p { margin: 0 0 14px; color: var(--mute); font-size: 14px; }
+  .fb textarea, .fb input { box-sizing: border-box; width: 100%; font: inherit; font-size: 15px; color: var(--ikb); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; outline: none; }
+  .fb textarea { min-height: 140px; resize: vertical; }
+  .fb input { margin-top: 10px; }
+  .fb textarea:focus, .fb input:focus { border-color: var(--ikb); }
+  .fb .hp { position: absolute; left: -9999px; }
+  .fb .row { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 14px; }
+  .fb .msg { margin-right: auto; font-size: 13px; color: var(--coral); }
+  .fb .cancel { all: unset; cursor: pointer; font-size: 14px; color: var(--mute); padding: 6px 10px; }
+  .fb .send { all: unset; cursor: pointer; font-size: 14px; color: #fff; background: var(--ikb); padding: 8px 18px; border-radius: 99px; }
+  .fb .send[disabled] { opacity: .5; cursor: progress; }
   .status { font-size: 13px; color: var(--coral); margin-top: 8px; min-height: 1em; }
   .demo { display: inline-block; margin-top: 14px; font-size: 13px; padding: 4px 10px; border-radius: 99px; background: var(--coral3); color: var(--coral); }
 
@@ -122,7 +139,10 @@
     <h1>archiradar</h1>
     <div class="metarow">
       <div class="meta" id="meta"></div>
-      <button class="refresh" id="refresh" title="Stáhnout nové zakázky">↻ Obnovit data</button>
+      <span>
+        <button class="feedback-btn" id="fbOpen" title="Napište nám, co vylepšit">Zpětná vazba</button>
+        <button class="refresh" id="refresh" title="Stáhnout nové zakázky">↻ Obnovit data</button>
+      </span>
     </div>
     <div class="status" id="status"></div>
     <div id="demo"></div>
@@ -133,6 +153,21 @@
     </div>
   </header>
   <ul class="list" id="list"></ul>
+</div>
+
+<div class="fb-back" id="fbBack" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <form class="fb" id="fbForm">
+    <h2 id="fbTitle">Můžeme archiradar vylepšit?</h2>
+    <p>Řekněte nám jak. Co vám chybí, co nefunguje, jaký zdroj nebo filtr přidat.</p>
+    <textarea id="fbText" maxlength="5000" required placeholder="Váš námět…"></textarea>
+    <input id="fbContact" type="text" maxlength="200" placeholder="E-mail pro odpověď (nepovinné)">
+    <input class="hp" id="fbHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row">
+      <span class="msg" id="fbMsg"></span>
+      <button type="button" class="cancel" id="fbCancel">Zavřít</button>
+      <button type="submit" class="send" id="fbSend">Odeslat</button>
+    </div>
+  </form>
 </div>
 
 <div class="bar" id="bar">
@@ -422,6 +457,39 @@
   // remember this visit (after render, so "new" dots show items since the previous visit)
   state.lastVisit = new Date().toISOString().slice(0, 10);
   save();
+})();
+</script>
+<script>
+// Feedback: posted to a Google Apps Script web app (stores to a Google Sheet + e-mails a notification).
+// Until FEEDBACK_URL is set, the button is hidden.
+(function () {
+  const FEEDBACK_URL = "";
+  const $ = id => document.getElementById(id);
+  const back = $("fbBack"), form = $("fbForm"), text = $("fbText"), msg = $("fbMsg"), send = $("fbSend");
+  if (!FEEDBACK_URL) { $("fbOpen").style.display = "none"; return; }
+  const open = () => { back.classList.add("open"); msg.textContent = ""; setTimeout(() => text.focus(), 0); };
+  const close = () => back.classList.remove("open");
+  $("fbOpen").onclick = open;
+  $("fbCancel").onclick = close;
+  back.addEventListener("click", e => { if (e.target === back) close(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  form.onsubmit = async e => {
+    e.preventDefault();
+    if ($("fbHp").value) return close();  // bot
+    const body = text.value.trim();
+    if (body.length < 3) { msg.textContent = "Napište prosím pár slov."; return; }
+    send.disabled = true; msg.textContent = "Odesílám…";
+    try {
+      // text/plain + no-cors: no preflight, Apps Script reads e.postData.contents
+      await fetch(FEEDBACK_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ text: body, contact: $("fbContact").value.trim(), page: location.href.split("?")[0] }) });
+      text.value = ""; $("fbContact").value = "";
+      msg.textContent = "Díky! Námět jsme dostali.";
+      setTimeout(close, 1800);
+    } catch (err) {
+      msg.textContent = "Nepodařilo se odeslat, zkuste to prosím znovu.";
+    } finally { send.disabled = false; }
+  };
 })();
 </script>
 </body>
