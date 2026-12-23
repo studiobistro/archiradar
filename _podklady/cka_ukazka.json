@@ -1,81 +1,142 @@
 {
  "@components": {
   "actions": {
-   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@actions"
+   "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429/@actions"
   },
   "breadcrumbs": {
-   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@breadcrumbs",
+   "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429/@breadcrumbs",
    "items": []
   },
   "contextnavigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@contextnavigation"
+   "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429/@contextnavigation"
   },
   "navigation": {
-   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@navigation"
+   "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429/@navigation"
   },
   "types": {
-   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@types"
+   "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429/@types"
   },
   "workflow": {
-   "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska/@workflow"
+   "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429/@workflow"
   }
  },
- "@id": "https://www.cka.cz/souteze/databaze/umelecke-dilo-s-vodnim-prvkem-ceska",
+ "@id": "https://www.cka.cz/souteze/databaze/vrsovicka-1429",
  "@type": "cka.competition",
- "announcement_date": null,
- "announcer_description": "Dominikánské nám. 196/1, 602 00 Brno",
- "announcer_name": "Statutární město Brno",
+ "announcement_date": "2026-12-22",
+ "announcer_description": "Hanusova 496/6, 140 00 Praha 4 – Michle",
+ "announcer_name": "EPRE Vršovická s.r.o",
  "answering_questions_date": null,
  "appreciated_title": null,
  "appreciated_url": null,
  "cka_opinion": null,
- "competing_designs_date": null,
- "competing_designs_date2": null,
+ "competing_designs_date": "2027-04-09T15:00:00",
+ "competing_designs_date2": "2027-06-09T15:00:00",
  "competition_contractor_type": null,
  "competition_from_date": null,
  "competition_project_state": null,
  "competition_regularity": {
-  "title": "Nevyžadující regulérnost",
-  "token": "unverified"
+  "title": "Regulérní",
+  "token": "regular"
  },
- "competition_secretary_description": null,
- "competition_secretary_name": null,
+ "competition_secretary_description": "Onplan lab, s.r.o.",
+ "competition_secretary_name": "Jan Martin",
  "competition_state": {
-  "title": "V přípravě",
-  "token": "2"
+  "title": "Probíhající",
+  "token": "3"
  },
  "competition_subject": null,
  "competition_to_date": null,
  "country": null,
- "created": "2026-07-28T08:50:48+00:00",
+ "created": "2026-12-02T13:40:06+00:00",
  "decision_date": null,
  "end_date": null,
  "end_date_of_the_competition": null,
- "estimated_price": null,
+ "estimated_price": 4800000,
  "evaluation_meeting_date": null,
  "examiner_competition_proposals_description": null,
  "examiner_competition_proposals_name": null,
- "expected_publication_date": "2027-01-13",
- "fairness_approval_date": null,
- "id": "umelecke-dilo-s-vodnim-prvkem-ceska",
+ "expected_publication_date": "2026-12-22",
+ "fairness_approval_date": "2026-12-22",
+ "id": "vrsovicka-1429",
  "identifier": null,
- "irregular_attachments": [],
+ "irregular_attachments": [
+  {
+   "content-type": "application/pdf",
+   "download": "https://www.cka.cz/++api++/souteze/databaze/vrsovicka-1429/@@download/irregular_attachment1",
+   "filename": "Regulérnost_Vršovická 1429.pdf",
+   "size": 879967,
+   "title": "Regulérnost ČKA"
+  }
+ ],
  "is_appreciated": false,
  "is_foreign": false,
  "items": [],
  "jury": null,
- "jury_members_dependent": [],
- "jury_members_independent": [],
+ "jury_members_dependent": [
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-valovic-martin",
+   "title": "Ing. arch. Martin Valovič"
+  },
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-petr-tesar",
+   "title": "Ing. arch. Petr Tesař"
+  },
+  {
+   "title": "Jiří Ochetz (EPRE Vršovická)"
+  }
+ ],
+ "jury_members_independent": [
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-opocensky-jiri",
+   "title": "Ing. arch. Jiří Opočenský"
+  },
+  {
+   "@id": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/ing-arch-obrsalova-linda",
+   "title": "Ing. arch. Linda Obršálová"
+  },
+  {
+   "title": "Filip Tittl "
+  },
+  {
+   "title": "Cyril Pavlů"
+  }
+ ],
  "jury_president": null,
  "jury_president_profile": null,
- "jury_substitutes_dependent": [],
- "jury_substitutes_independent": [],
+ "jury_substitutes_dependent": [
+  {
+   "title": "David Kašpar (MČ Praha 10)"
+  },
+  {
+   "title": "Luboš Križan (IPR Praha)"
+  },
+  {
+   "title": "Václav Bezděkovský (EPRE Vršovická)"
+  }
+ ],
+ "jury_substitutes_independent": [
+  {
+   "title": "Matěj Čunát"
+  },
+  {
+   "title": "Barbora Buryšková"
+  }
+ ],
  "language_text": null,
  "layout": "display",
- "modified": "2026-12-21T13:50:09+00:00",
- "more_info_url": null,
+ "location": {
+  "lat": 50.0678353,
+  "lng": 14.4641511
+ },
+ "modified": "2026-12-22T13:02:09+00:00",
+ "more_info_url": "https://vrsovicka1429.cz/#kontakt",
  "more_information": null,
- "organizer": null,
+ "organizer": "ONplan lab, s.r.o. Záhřebská 244/25 120 00 Praha 2 - Vinohrady",
+ "organizers": [
+  {
+   "title": "ONplan lab, s.r.o. Záhřebská 244/25 120 00 Praha 2 - Vinohrady"
+  }
+ ],
  "parent": {
   "@id": "https://www.cka.cz/souteze/databaze",
   "@type": "cka.page",
@@ -85,7 +146,7 @@
  },
  "participants": [],
  "participants_custom": null,
- "participation_requests_date": null,
+ "participation_requests_date": "2027-01-15T15:00:00",
  "price_total": null,
  "processor_competitive_conditions_description": null,
  "processor_competitive_conditions_name": null,
@@ -99,10 +160,10 @@
  "submitted_proposals_number": null,
  "text": {
   "content-type": "text/html",
-  "data": "<p><strong>Předmětem soutěže</strong> je návrh na vytvoření autorského uměleckého díla s vodním prvkem (dále také „dílo“), v zadavatelem vymezeném prostoru rozdvojení ulice Česká a ulice Veselá v centru města Brna. Návrh musí respektovat významnost místa (Česká ulice jako hlavní městské korzo je jednou z nejvýznamnějších a nejrušnějších pěších zón v centru města Brna s bohatou historií kulturního dění, viz příloha č. 01). Nový prvek musí být uměleckým dílem, od kterého se očekává vysoká výtvarná úroveň. Návrh musí splňovat požadavek na zachování výtvarné kvality i v zimním období, kdy bude objekt od vodního média odpojen. Je nutné respektovat požadavek trvanlivosti a odolnosti vůči klimatickým vlivům a možným vandalským zásahům. Pojetí včetně materiálové skladby bude ponecháno na kreativitě autora. Mezi funkční požadavky na řešení návrhu/díla patří chlazení okolí, vzduchu a dlážděného povrchu v letních měsících včetně vyvolání efektu vodní mlhy.</p>\n<p><strong>Umělecko-architektonická, otevřená, dvoufázová, projektová soutěž o návrh.</strong></p>\n<p><strong> </strong></p>\n<p/>",
+  "data": "<p><strong>Předmětem soutěže</strong> je urbanisticko-architektonické řešení území mezi Vršovickou ulicí a sídlištěm Vlasta ve Vršovicích v Praze 10. Jádrem území jsou pozemky investora s administrativním objektem bývalého sídla Úřadu městské části Praha 10 na adrese<br/>Vršovická 1429, budova Kulturního domu Eden a související pozemky.</p>\n<p><strong>Soutěž proběhne formou soutěžního workshopu.</strong></p>\n<p><strong>Urbanisticko-architektonická, projektová, dvoufázová, užší, neanonymní.</strong></p>\n<p/>",
   "encoding": "utf-8"
  },
- "title": "Umělecké dílo s vodním prvkem - Česká",
+ "title": "Vršovická 1429",
  "type_by_participation": [],
  "type_by_project": [],
  "type_by_rounding": [],
