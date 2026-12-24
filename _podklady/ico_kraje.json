@@ -9662,5 +9662,75 @@
   "kraj": "Jihočeský",
   "obec": "Bechyně",
   "nazev": "Základní škola Bechyně, Školní 293"
+ },
+ "00244091": {
+  "kraj": "Středočeský",
+  "obec": "Mšec",
+  "nazev": "Městys Mšec"
+ },
+ "00261092": {
+  "kraj": "Liberecký",
+  "obec": "Zahrádky",
+  "nazev": "Obec Zahrádky"
+ },
+ "00284173": {
+  "kraj": "Zlínský",
+  "obec": "Lukov",
+  "nazev": "Obec Lukov"
+ },
+ "00284246": {
+  "kraj": "Zlínský",
+  "obec": "Nedašov",
+  "nazev": "Obec Nedašov"
+ },
+ "00291153": {
+  "kraj": "Zlínský",
+  "obec": "Nedakonice",
+  "nazev": "Obec Nedakonice"
+ },
+ "00495328": {
+  "kraj": "Zlínský",
+  "obec": "Zašová",
+  "nazev": "SEPAS a.s."
+ },
+ "22792830": {
+  "kraj": "Ústecký",
+  "obec": "Žatec",
+  "nazev": "Technická správa města Žatec, s.r.o."
+ },
+ "26873346": {
+  "kraj": "Olomoucký",
+  "obec": "Olomouc",
+  "nazev": "Nemocnice Olomouckého kraje, a.s."
+ },
+ "27128164": {
+  "kraj": "Moravskoslezský",
+  "obec": "Klimkovice",
+  "nazev": "RenoEnergie, a.s."
+ },
+ "29290171": {
+  "kraj": "Zlínský",
+  "obec": "Otrokovice",
+  "nazev": "Teplárna Otrokovice a.s."
+ },
+ "62958283": {
+  "kraj": "Středočeský",
+  "obec": "Vlašim",
+  "nazev": "Technické služby Vlašim s.r.o."
+ },
+ "67439918": {
+  "kraj": "Královéhradecký",
+  "obec": "Dvůr Králové nad Labem",
+  "nazev": "Střední průmyslová škola a Střední odborná škola, Dvůr Králové nad Labem, příspěvková organizace"
+ },
+ "86652052": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Státní ústav radiační ochrany, v. v. i."
+ },
+ "86652079": {
+  "kraj": "Jihomoravský",
+  "obec": "Brno",
+  "nazev": "Ústav výzkumu globální změny AV ČR, v. v. i."
  }
 }
