@@ -9732,5 +9732,30 @@
   "kraj": "Jihomoravský",
   "obec": "Brno",
   "nazev": "Ústav výzkumu globální změny AV ČR, v. v. i."
+ },
+ "00295761": {
+  "kraj": "Vysočina",
+  "obec": "Vojnův Městec",
+  "nazev": "Městys Vojnův Městec"
+ },
+ "00360643": {
+  "kraj": "Ústecký",
+  "obec": "Roudnice nad Labem",
+  "nazev": "Galerie moderního umění v Roudnici nad Labem, příspěvková organizace"
+ },
+ "00653691": {
+  "kraj": "Královéhradecký",
+  "obec": "Bezděkov nad Metují",
+  "nazev": "Obec Bezděkov nad Metují"
+ },
+ "28892950": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "OB klinika a.s."
+ },
+ "43833560": {
+  "kraj": "Jihočeský",
+  "obec": "Ústrašice",
+  "nazev": "Mezinárodní testování drůbeže, státní podnik"
  }
 }
