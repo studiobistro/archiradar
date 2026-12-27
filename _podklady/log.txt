@@ -357,3 +357,15 @@
 2026-12-26 07:37:09  Filtr: ponecháno 381, vyřazeno 1499 (z toho 1889 stavebně znějících je ve vyrazene.csv)
 2026-12-26 07:37:13  data.js: 5607 zakázek, 5.9 MB
 2026-12-26 07:37:13  === Hotovo: 33 nových, celkem 8908 záznamů v databázi ===
+2026-12-27 06:17:47  === Start, stahuji od 2026-12-25 ===
+2026-12-27 06:17:47  TED: celkem 0 oznámení od 2026-12-25
+2026-12-27 06:17:47  TED: vynecháno 0 opravných oznámení
+2026-12-27 06:17:47  TED: staženo 0 (0 s)
+2026-12-27 06:18:13  ČKA: staženo 0 (26 s)
+2026-12-27 06:19:58  Tender arena: staženo 506 (105 s)
+2026-12-27 06:19:58  Profily: ke stažení 2765 profilů (1992 denních)
+2026-12-27 07:42:05  Profily: SELHALO - URLError: <urlopen error timed out>
+2026-12-27 07:42:06  ARES: dohledáno 0 zadavatelů, doplněn kraj u 504 zakázek
+2026-12-27 07:42:06  Filtr: ponecháno 117, vyřazeno 389 (z toho 1763 stavebně znějících je ve vyrazene.csv)
+2026-12-27 07:42:08  data.js: 5607 zakázek, 5.9 MB
+2026-12-27 07:42:08  === Hotovo: 0 nových, celkem 8908 záznamů v databázi ===
