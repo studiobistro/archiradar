@@ -395,3 +395,16 @@
 2026-12-29 08:17:06  Filtr: ponecháno 323, vyřazeno 1394 (z toho 1780 stavebně znějících je ve vyrazene.csv)
 2026-12-29 08:17:09  data.js: 5660 zakázek, 5.9 MB
 2026-12-29 08:17:09  === Hotovo: 51 nových, celkem 8980 záznamů v databázi ===
+2026-12-30 06:27:58  === Start, stahuji od 2026-12-28 ===
+2026-12-30 06:27:58  TED: celkem 438 oznámení od 2026-12-28
+2026-12-30 06:28:05  TED: vynecháno 0 opravných oznámení
+2026-12-30 06:28:05  TED: staženo 438 (7 s)
+2026-12-30 06:28:24  ČKA: staženo 0 (20 s)
+2026-12-30 06:30:23  Tender arena: staženo 510 (119 s)
+2026-12-30 06:30:23  Profily: ke stažení 2971 profilů (2092 denních)
+2026-12-30 07:50:36  Profily: ok 2243, budget 555, HTTP 404 54, HTTP 403 51, HTTP 429 23, xml 21, URLError 16, HTTP 500 5, HTTP 401 1, InvalidURL 1, HTTP 522 1; nedostupné servery: -; tempo Tender arena 11.1 s
+2026-12-30 07:50:36  Profily: staženo 1281 (4813 s)
+2026-12-30 07:50:44  ARES: dohledáno 9 zadavatelů, doplněn kraj u 1721 zakázek
+2026-12-30 07:50:44  Filtr: ponecháno 458, vyřazeno 1771 (z toho 1789 stavebně znějících je ve vyrazene.csv)
+2026-12-30 07:50:48  data.js: 5707 zakázek, 6.0 MB
+2026-12-30 07:50:48  === Hotovo: 65 nových, celkem 9045 záznamů v databázi ===
