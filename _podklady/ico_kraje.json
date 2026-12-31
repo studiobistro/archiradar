@@ -9927,5 +9927,35 @@
   "kraj": "Královéhradecký",
   "obec": "Hostinné",
   "nazev": "Společenství obcí Horní Labe"
+ },
+ "00278203": {
+  "kraj": "Královéhradecký",
+  "obec": "Prosečné",
+  "nazev": "OBEC PROSEČNÉ"
+ },
+ "00288454": {
+  "kraj": "Olomoucký",
+  "obec": "Malé Hradisko",
+  "nazev": "Obec Malé Hradisko"
+ },
+ "09637460": {
+  "kraj": "Ústecký",
+  "obec": "Litoměřice",
+  "nazev": "GL Konstrukce s.r.o."
+ },
+ "27251918": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Obecní dům, a.s."
+ },
+ "47674521": {
+  "kraj": "Olomoucký",
+  "obec": "Přerov",
+  "nazev": "Vodovody a kanalizace Přerov, a.s."
+ },
+ "62331558": {
+  "kraj": "Moravskoslezský",
+  "obec": "Havířov",
+  "nazev": "Gymnázium, Havířov-Město, Komenského 2, příspěvková organizace"
  }
 }
