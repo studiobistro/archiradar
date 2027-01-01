@@ -9957,5 +9957,65 @@
   "kraj": "Moravskoslezský",
   "obec": "Havířov",
   "nazev": "Gymnázium, Havířov-Město, Komenského 2, příspěvková organizace"
+ },
+ "00235636": {
+  "kraj": "Středočeský",
+  "obec": "Plaňany",
+  "nazev": "Městys Plaňany"
+ },
+ "00240036": {
+  "kraj": "Středočeský",
+  "obec": "Bašť",
+  "nazev": "Obec Bašť"
+ },
+ "00242021": {
+  "kraj": "Středočeský",
+  "obec": "Buš",
+  "nazev": "Obec Buš"
+ },
+ "00249521": {
+  "kraj": "Jihočeský",
+  "obec": "Albrechtice nad Vltavou",
+  "nazev": "Obec Albrechtice nad Vltavou"
+ },
+ "00250163": {
+  "kraj": "Jihočeský",
+  "obec": "Tálín",
+  "nazev": "Obec Tálín"
+ },
+ "00250597": {
+  "kraj": "Jihočeský",
+  "obec": "Nebahovy",
+  "nazev": "Obec Nebahovy"
+ },
+ "00253685": {
+  "kraj": "Plzeňský",
+  "obec": "Postřekov",
+  "nazev": "Obec Postřekov"
+ },
+ "00255980": {
+  "kraj": "Plzeňský",
+  "obec": "Plánice",
+  "nazev": "Město Plánice"
+ },
+ "14891239": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Střední průmyslová škola na Proseku"
+ },
+ "22688218": {
+  "kraj": "Liberecký",
+  "obec": "Česká Lípa",
+  "nazev": "Česká membránová platforma, z.s."
+ },
+ "28150244": {
+  "kraj": "Jihočeský",
+  "obec": "České Budějovice",
+  "nazev": "Kulturní a sportovní zařízení města České Budějovice, příspěvková organizace"
+ },
+ "61379425": {
+  "kraj": "Praha",
+  "obec": "Praha",
+  "nazev": "Drážní úřad"
  }
 }
